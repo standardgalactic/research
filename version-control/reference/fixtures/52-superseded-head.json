@@ -1,0 +1,13 @@
+{
+ "expect": 2,
+ "input": {
+  "answers": {
+   "L1": 1,
+   "L2": 2
+  },
+  "n": 3,
+  "w": 2
+ },
+ "kind": "quorum",
+ "name": "superseded-head"
+}

@@ -1,0 +1,97 @@
+{
+ "expect": [
+  false,
+  2
+ ],
+ "input": {
+  "bound": "1/2",
+  "grants": [
+   {
+    "capabilities": [
+     [
+      "narration",
+      "play",
+      "main"
+     ]
+    ],
+    "resource": "w"
+   }
+  ],
+  "log": [
+   {
+    "epoch": 0,
+    "object": "A",
+    "source": [
+     0,
+     100
+    ],
+    "type": "emit"
+   },
+   {
+    "epoch": 0,
+    "object": "B",
+    "source": [
+     100,
+     200
+    ],
+    "type": "emit"
+   },
+   {
+    "epoch": 0,
+    "object": "B",
+    "source": [
+     100,
+     200
+    ],
+    "type": "emit"
+   }
+  ],
+  "plan": [
+   {
+    "asset": "a",
+    "gain_db": 0,
+    "object": "A",
+    "operation": "play",
+    "region": "main",
+    "resource": "w",
+    "role": "narration",
+    "seconds_per_unit": "1/100",
+    "source": [
+     0,
+     100
+    ]
+   },
+   {
+    "asset": "a",
+    "gain_db": 0,
+    "object": "B",
+    "operation": "play",
+    "region": "main",
+    "resource": "w",
+    "role": "narration",
+    "seconds_per_unit": "1/100",
+    "source": [
+     100,
+     200
+    ]
+   },
+   {
+    "asset": "a",
+    "gain_db": 0,
+    "object": "C",
+    "operation": "play",
+    "region": "main",
+    "resource": "w",
+    "role": "narration",
+    "seconds_per_unit": "1/100",
+    "source": [
+     200,
+     300
+    ]
+   }
+  ],
+  "restrictions": []
+ },
+ "kind": "trace",
+ "name": "trace-host-repeat"
+}

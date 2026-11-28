@@ -1,0 +1,28 @@
+{
+ "expect": "ask",
+ "input": {
+  "accepted": [
+   "bit-exact"
+  ],
+  "current": {
+   "composition": "c",
+   "events": "e",
+   "evidence": "bit-exact",
+   "language": "en",
+   "paid": [],
+   "signer": "s",
+   "tracks": "t"
+  },
+  "other": {
+   "composition": "c",
+   "events": "e",
+   "evidence": "binding-only",
+   "language": "en",
+   "paid": [],
+   "signer": "s",
+   "tracks": "t"
+  }
+ },
+ "kind": "substitute",
+ "name": "substitute-unaccepted-evidence"
+}

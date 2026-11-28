@@ -1,0 +1,31 @@
+{
+ "expect": [
+  "x"
+ ],
+ "input": {
+  "result": {
+   "candidates": [
+    {
+     "derivations": [
+      [
+       "d1"
+      ]
+     ],
+     "occurrence": "l"
+    },
+    {
+     "derivations": [
+      []
+     ],
+     "occurrence": "x"
+    }
+   ]
+  },
+  "status": {
+   "d1": "contradicted"
+  },
+  "tests": []
+ },
+ "kind": "eligibility",
+ "name": "contradicted-derivation"
+}

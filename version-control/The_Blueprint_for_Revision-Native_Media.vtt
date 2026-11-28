@@ -1,0 +1,5222 @@
+WEBVTT
+
+00:00.000 --> 00:06.300
+Imagine you click a bookmark to, you know, a brilliant hour-long lecture you saved like a year ago.
+
+00:06.520 --> 00:08.160
+Right. You got it saved for a reason.
+
+00:08.340 --> 00:15.620
+Exactly. You are gearing up to reference this specific argument the speaker made about economics at, say, the 14-minute mark.
+
+00:16.220 --> 00:25.860
+So you click the link, the page loads, and instead of the lecture, you get a blaring 30-second, totally unskippable advertisement for a car insurance company.
+
+00:26.040 --> 00:26.920
+Oh, worst.
+
+00:26.920 --> 00:34.400
+It is. You sit through it, then the screen flashes black, and you were hit with this stark white error message.
+
+00:35.020 --> 00:38.360
+Video unavailable. This content has been deleted by the author.
+
+00:38.680 --> 00:39.000
+Wow.
+
+00:39.280 --> 00:43.360
+Yeah. Your citation is dead. The context is completely gone.
+
+00:43.900 --> 00:52.520
+And your only reward for trying to access it was having an advertisement forcibly injected into your eyeballs by a platform that, frankly, doesn't care about your research.
+
+00:52.860 --> 00:54.980
+Yeah, and the crazy part is this isn't a glitch, right?
+
+00:54.980 --> 00:55.300
+Not at all.
+
+00:55.300 --> 00:59.900
+This is the intended daily reality of the internet we currently inhabit.
+
+01:00.520 --> 01:05.460
+To see the real-world damage of this architecture, you just have to look at how we treat digital history.
+
+01:05.840 --> 01:06.800
+We treat it as disposable.
+
+01:07.360 --> 01:08.860
+Exactly. Completely disposable.
+
+01:09.500 --> 01:15.320
+The platforms hosting our media are designed to optimize for immediate engagement and, well, advertising revenue.
+
+01:15.320 --> 01:21.860
+Not for long-term archival integrity, not for scholarly citation, and definitely not for user control.
+
+01:22.860 --> 01:31.400
+When a creator uploads a piece of media today, they are essentially surrendering it to a machine that views the content merely as bait, basically, to capture user attention.
+
+01:31.400 --> 01:35.400
+And that brings us to our mission today for this deep dive.
+
+01:35.700 --> 01:36.380
+Welcome, by the way.
+
+01:36.840 --> 01:46.180
+Today, we are exploring a dense 60-page technical monograph that was published in November 2026 by an independent researcher known as Flyxion.
+
+01:46.180 --> 01:48.340
+Yeah, a really fascinating document.
+
+01:48.520 --> 01:49.080
+It really is.
+
+01:49.160 --> 02:06.600
+The document is titled Revision-Native Media, and it is essentially a comprehensive blueprint, heavy on cryptographic definitions, temporal mathematics, governance protocols, that proposes completely destroying and rebuilding the architecture of video and audio publishing.
+
+02:06.600 --> 02:07.940
+A total overhaul.
+
+02:08.260 --> 02:14.300
+The goal is to strip authority away from the platforms and give control entirely back to the viewer and the creator.
+
+02:14.960 --> 02:22.740
+We are talking about making media structurally updatable and mathematically eliminating the entire concept of the implanted platform advertisement.
+
+02:23.240 --> 02:31.620
+And the premise Flyxion operates on requires us to, well, first, diagnose the fundamental disease of current media architecture.
+
+02:31.840 --> 02:33.020
+Right. We have to look at what's broken.
+
+02:33.020 --> 02:38.620
+The problem really lies in what we can call the tyranny of the finished file.
+
+02:39.280 --> 02:45.160
+Currently, the entire audio-visual ecosystem relies on a process called multiplexing or muxing.
+
+02:45.380 --> 02:46.080
+Muxing, yeah.
+
+02:46.480 --> 02:58.420
+When a creator finishes editing a video, their software takes the raw visual data, the audio tracks, the subtitles, and it fuses them all together into a single container format like an MP4 file.
+
+02:58.520 --> 02:58.780
+Got it.
+
+02:58.780 --> 03:04.260
+The moment that file is rendered, the relationship between those elements becomes completely fixed.
+
+03:04.680 --> 03:07.880
+They are baked together into a solid block of concrete.
+
+03:08.340 --> 03:09.740
+Okay. Let's unpack this.
+
+03:10.060 --> 03:12.760
+So to use an analogy, it's like baking a cake.
+
+03:12.980 --> 03:14.140
+That's a good way to look at it.
+
+03:14.340 --> 03:14.560
+Right.
+
+03:14.860 --> 03:18.820
+Once the flour, the eggs, and the sugar go into the oven and the cake comes out,
+
+03:19.040 --> 03:23.240
+you cannot simply extract the eggs if you realize they were spoiled.
+
+03:23.240 --> 03:26.820
+You basically have to throw the entire cake in the trash and start from scratch.
+
+03:26.960 --> 03:27.280
+Exactly.
+
+03:27.880 --> 03:30.360
+But why is this a structural problem for the internet?
+
+03:30.580 --> 03:35.820
+I mean, if a creator makes a mistake, shouldn't they just be more careful before they bake the cake and upload it?
+
+03:36.040 --> 03:38.140
+Well, human error is inevitable, right?
+
+03:38.300 --> 03:38.500
+Mm-hmm.
+
+03:38.500 --> 03:42.800
+Especially in long-form speech, educational content, or ongoing journalism.
+
+03:42.800 --> 03:53.900
+If an author publishes a two-hour lecture and later discovers they misspoke a critical date at, say, the 14th minute, their current options are abysmal.
+
+03:54.160 --> 03:55.640
+Because they can't just fix it.
+
+03:55.780 --> 03:56.000
+Right.
+
+03:56.000 --> 04:01.760
+Because the file is a fused, unalterable block, they cannot just swap out that one spoken sentence.
+
+04:02.060 --> 04:06.860
+They can pin a text comment below the video that most viewers will never actually read.
+
+04:07.560 --> 04:10.060
+They can upload a second apology video.
+
+04:10.660 --> 04:17.540
+Or they have to delete the original video entirely, fix the error on their computer, and re-upload a brand new file.
+
+04:17.860 --> 04:19.380
+Which means the URL changes.
+
+04:19.380 --> 04:29.640
+The URL changes, the file identifier changes, and every single link, bookmark, and academic citation pointing to the original video instantly breaks.
+
+04:30.000 --> 04:33.540
+The creator is essentially punished for trying to correct the historical record.
+
+04:33.860 --> 04:34.440
+Wow. Yeah.
+
+04:34.840 --> 04:39.400
+And from the viewer's side, this fused architecture is just as oppressive.
+
+04:39.860 --> 04:47.500
+If you were watching a documentary, but the director mixed the background music way too loud, you cannot isolate the dialogue track to hear the speaker better.
+
+04:47.800 --> 04:48.240
+Nope.
+
+04:48.240 --> 04:51.020
+The audio is a single, flat waveform.
+
+04:51.600 --> 04:55.980
+You are entirely at the mercy of the creator's final mix and the platform's delivery system.
+
+04:56.560 --> 05:04.840
+And Flyxion calls this dynamic the license to hear, which is a deeply unsettling concept once you realize what it actually means.
+
+05:05.000 --> 05:06.320
+It sounds so dystopian.
+
+05:06.760 --> 05:07.720
+It really does.
+
+05:07.720 --> 05:22.740
+The monograph argues that when you open a tab and stream an audio file while you work in another window, you are effectively giving a remote corporate server an open license to splice whatever acoustic material they want directly into your ears.
+
+05:22.900 --> 05:24.120
+Because the file is fused.
+
+05:24.120 --> 05:24.600
+Yes.
+
+05:24.600 --> 05:36.080
+Because the file is fused and the platform controls the delivery pipeline, they can dynamically insert like an audio ad for a mattress company right into the middle of a classical music symphony.
+
+05:36.400 --> 05:37.600
+Oh, that is so jarring.
+
+05:38.180 --> 05:44.120
+But didn't software engineers actually solve a very similar problem decades ago with how code is written and updated?
+
+05:44.120 --> 05:45.320
+They did, yeah.
+
+05:45.680 --> 05:51.600
+In the early days of programming, updating software was just a nightmare of overwritten files and lost histories.
+
+05:52.300 --> 05:55.220
+Then version control systems like Git were invented.
+
+05:55.480 --> 05:56.020
+Git, right.
+
+05:56.360 --> 05:59.980
+Git fundamentally separates the repository from the build.
+
+05:59.980 --> 06:09.500
+The repository is the living history of the project, the individual lines of code, the raw assets, and the meticulous record of who changed what and when.
+
+06:10.300 --> 06:10.660
+And the build.
+
+06:11.180 --> 06:14.920
+The build is just the final compiled software that the end user runs.
+
+06:15.360 --> 06:18.580
+If a developer finds a bug, they don't throw away the entire program.
+
+06:18.880 --> 06:25.160
+They go into the repository, they fix the specific line of code, they document the change, and they generate a new build.
+
+06:25.160 --> 06:33.600
+So Flyxion is proposing we take that exact concept, the Git repository, and apply it to a YouTube video or a podcast.
+
+06:34.160 --> 06:44.060
+Instead of treating a video like a baked cake, we treat it like a box of unbakeable Lego bricks with an incredibly detailed instruction manual that can be updated at any time.
+
+06:44.320 --> 06:45.400
+That's exactly it.
+
+06:46.020 --> 06:50.460
+And to operationalize that, the monograph establishes a strict new technical vocabulary.
+
+06:50.900 --> 06:54.380
+It breaks all media down into four distinct structural layers.
+
+06:54.380 --> 06:56.800
+The foundational layer is the asset.
+
+06:57.240 --> 06:57.700
+Okay, asset.
+
+06:58.100 --> 07:01.540
+An asset is defined as a finite, immutable sequence of bytes.
+
+07:01.980 --> 07:06.160
+It is verified by a cryptographic digest, specifically a SHA-256 hash.
+
+07:06.540 --> 07:14.860
+Okay, for those of us who aren't cryptographers, how does a SHA-256 hash actually guarantee that an asset is immutable?
+
+07:15.300 --> 07:19.800
+Well, a hashing algorithm is a mathematical function that takes any amount of digital data,
+
+07:19.800 --> 07:23.780
+whether it's a one-second sound clip or a 10-gigabyte raw video file.
+
+07:24.380 --> 07:29.520
+And runs it through a complex series of operations to produce a fixed-length string of letters and numbers.
+
+07:29.860 --> 07:30.780
+Like a barcode?
+
+07:31.120 --> 07:31.460
+Exactly.
+
+07:31.940 --> 07:35.000
+That string is the digital fingerprint of that specific data.
+
+07:35.380 --> 07:38.900
+The crucial feature of SHA-256 is the avalanche effect.
+
+07:38.900 --> 07:44.700
+If you take a video file and change exactly one pixel in one frame from blue to slightly dark blue,
+
+07:45.220 --> 07:48.120
+the resulting hash completely and unpredictably changes.
+
+07:48.380 --> 07:49.340
+Wow, just from one pixel?
+
+07:49.680 --> 07:49.940
+Yes.
+
+07:50.600 --> 07:52.680
+Therefore, an asset is a mathematical absolute.
+
+07:53.220 --> 07:59.320
+If the hash matches, you have absolute mathematical certainty that the sequence of bytes has not been altered by even a single bit.
+
+07:59.320 --> 08:05.680
+An asset could be a raw video clip, a font file, an isolated audio track, or a text document.
+
+08:05.940 --> 08:08.920
+So the asset is the raw, untouched LEGO brick.
+
+08:09.220 --> 08:10.500
+It is what it is forever.
+
+08:11.040 --> 08:13.900
+Moving up one level, we have the composition.
+
+08:14.420 --> 08:15.000
+The composition.
+
+08:15.520 --> 08:18.640
+If the assets are the bricks, the composition is the instruction manual.
+
+08:18.640 --> 08:24.600
+It is a structured document that specifies exactly which intervals of which assets are to be presented,
+
+08:24.880 --> 08:29.360
+on which tracks, at which precise temporal moments, and with what transformations.
+
+08:29.880 --> 08:31.140
+So it's not the video itself?
+
+08:31.660 --> 08:31.860
+No.
+
+08:32.280 --> 08:35.120
+A composition doesn't contain any video or audio itself.
+
+08:35.220 --> 08:36.380
+It is purely a recipe.
+
+08:36.980 --> 08:42.740
+It says, take asset A, apply a 10% volume reduction, and play it from second zero to second ten.
+
+08:43.480 --> 08:46.540
+Simultaneously, take asset B and display it visually on the screen.
+
+08:46.540 --> 08:49.280
+Then we arrive at the revision.
+
+08:49.680 --> 08:52.800
+I'm assuming this is where the creator's authority comes into play.
+
+08:52.940 --> 08:53.360
+Exactly.
+
+08:54.340 --> 08:59.640
+A revision is a cryptographically signed record that binds a specific composition to a specific work,
+
+09:00.120 --> 09:02.900
+linking it to its historical predecessors and its lineage.
+
+09:03.240 --> 09:04.360
+Like a signature on a painting.
+
+09:04.860 --> 09:05.300
+Pretty much.
+
+09:05.740 --> 09:09.840
+This is the author using their private cryptographic key to stamp the recipe,
+
+09:10.460 --> 09:15.280
+officially declaring this is the authoritative version of my work at this specific timestamp.
+
+09:15.280 --> 09:20.360
+It proves that the creator, and not a malicious third party, authored these changes.
+
+09:20.740 --> 09:22.800
+And finally, the rendition.
+
+09:23.380 --> 09:25.520
+This must be what I actually see on my screen.
+
+09:25.760 --> 09:26.300
+You got it.
+
+09:26.840 --> 09:30.360
+The rendition is the actual playable experience that your local device,
+
+09:30.500 --> 09:32.480
+your phone, your television, or your laptop,
+
+09:32.960 --> 09:35.020
+renders based on the instructions in the composition.
+
+09:35.780 --> 09:38.260
+Your local software downloads the necessary assets,
+
+09:38.520 --> 09:41.680
+reads the signed recipe, and dynamically builds the media on the fly.
+
+09:41.680 --> 09:46.120
+Here's where it gets really interesting, because by separating all these layers,
+
+09:46.760 --> 09:50.320
+this architecture suddenly unlocks capabilities that seem like, I don't know,
+
+09:50.380 --> 09:52.440
+science fiction compared to what we have today.
+
+09:52.800 --> 09:53.360
+Oh, absolutely.
+
+09:53.880 --> 09:56.680
+The most striking example in the text involves transcripts.
+
+09:57.640 --> 10:03.620
+Flyxion requires that any text associated with speech be separated into three distinct layers.
+
+10:04.280 --> 10:06.400
+First, we have the observed transcript.
+
+10:06.880 --> 10:08.760
+This is the raw acoustic reality.
+
+10:08.760 --> 10:13.180
+It is exactly what was said out loud, complete with every stutter, every um,
+
+10:13.380 --> 10:15.940
+every ah, and every mispronounced word.
+
+10:16.180 --> 10:16.280
+Right.
+
+10:16.380 --> 10:17.280
+The literal audio.
+
+10:17.520 --> 10:17.660
+Right.
+
+10:18.200 --> 10:19.840
+Next, we have the edited transcript.
+
+10:20.560 --> 10:24.200
+This is the cleaned up version for readability, where the stutters are removed,
+
+10:24.360 --> 10:28.060
+but the fundamental meaning remains identical to the acoustic reality.
+
+10:28.520 --> 10:30.720
+And what's fascinating here is the third layer,
+
+10:30.860 --> 10:33.620
+which introduces the concept of continuous mastering.
+
+10:33.620 --> 10:36.120
+This is the authorized script.
+
+10:36.460 --> 10:39.300
+The authorized script is what the author wishes they said,
+
+10:39.500 --> 10:41.860
+or what they intend the passage to say next,
+
+10:42.060 --> 10:44.980
+even if they have not yet recorded the new audio for it.
+
+10:45.240 --> 10:47.480
+Wait, if we separate the audio from the text,
+
+10:47.980 --> 10:50.640
+you're telling me a politician could give a live speech where they
+
+10:50.640 --> 10:52.300
+accidentally say,
+
+10:52.560 --> 10:54.800
+we need to raise taxes on the middle class,
+
+10:55.320 --> 10:56.220
+realize their mistake,
+
+10:56.320 --> 10:58.440
+and then instantly go into their computer and
+
+10:58.440 --> 11:00.700
+correct the authorized script to say,
+
+11:00.860 --> 11:02.720
+we need to lower taxes on the middle class?
+
+11:02.720 --> 11:05.000
+I mean, theoretically, yes.
+
+11:05.700 --> 11:08.620
+Doesn't that just create an Orwellian nightmare where creators can
+
+11:08.620 --> 11:11.140
+secretly rewrite history and pretend they never made a mistake?
+
+11:11.580 --> 11:15.380
+The architecture actually anticipates this exact vulnerability.
+
+11:16.120 --> 11:19.540
+Flyxion enforces a strict rule called textual honesty,
+
+11:19.960 --> 11:21.920
+outlined as requirement 3.3.
+
+11:22.440 --> 11:26.100
+The protocol structurally forbids any conforming client software from
+
+11:26.100 --> 11:31.180
+presenting an edited script or an authorized script as a record of audible speech.
+
+11:31.420 --> 11:32.320
+So they can't hide it.
+
+11:32.320 --> 11:32.720
+Right.
+
+11:33.060 --> 11:34.920
+The system forces complete transparency.
+
+11:35.240 --> 11:37.080
+How does that actually look to the viewer, though?
+
+11:37.580 --> 11:40.100
+If you are watching that politician's speech,
+
+11:40.300 --> 11:44.680
+and the authorized script differs from the observed transcript of the audio currently playing,
+
+11:44.680 --> 11:48.280
+the media player is required to flag that discrepancy visually.
+
+11:48.280 --> 11:49.020
+Oh, interesting.
+
+11:49.020 --> 11:49.500
+Yeah.
+
+11:49.500 --> 11:52.540
+The audio will still play the original mistake, raise taxes.
+
+11:52.960 --> 11:56.900
+The screen will display the new authorized script, lower taxes.
+
+11:57.420 --> 12:00.260
+But the text will be highlighted or annotated by the player,
+
+12:00.500 --> 12:01.820
+clearly indicating to the viewer,
+
+12:02.380 --> 12:04.300
+the author has updated their intent here,
+
+12:04.560 --> 12:06.920
+but the acoustic audio has not yet been replaced.
+
+12:07.280 --> 12:07.520
+Ah.
+
+12:07.520 --> 12:13.260
+So a change to the text cannot be fraudulently disguised as a change to the historical recording.
+
+12:13.700 --> 12:14.180
+Precisely.
+
+12:14.600 --> 12:17.220
+That completely changes the dynamic of consuming information.
+
+12:18.020 --> 12:23.120
+I mean, if a mathematics professor realizes they wrote the wrong formula on the whiteboard during a lecture,
+
+12:23.120 --> 12:25.280
+they don't have to take the video down.
+
+12:25.400 --> 12:25.640
+Nope.
+
+12:25.860 --> 12:27.380
+They update the authorized script today,
+
+12:27.760 --> 12:30.820
+the viewer sees the correction immediately overlaid on the video,
+
+12:31.340 --> 12:34.320
+and the professor can take their time to go back into the studio next week,
+
+12:34.800 --> 12:36.660
+re-record that single sentence of audio,
+
+12:37.320 --> 12:38.520
+upload the new audio asset,
+
+12:38.740 --> 12:42.140
+and publish a new revision that merges the corrected audio with the corrected text.
+
+12:42.140 --> 12:46.000
+And that modularity extends deeply into the acoustic realm as well.
+
+12:46.320 --> 12:50.080
+The monograph introduces definition 3.6, audio stems.
+
+12:50.320 --> 12:50.840
+Audio stems.
+
+12:50.840 --> 12:51.200
+Yeah.
+
+12:51.740 --> 12:57.840
+A stem set is a collection of time-aligned audio assets that are categorized by their acoustic function.
+
+12:58.640 --> 13:01.000
+Instead of a single, fused audio track,
+
+13:01.140 --> 13:03.800
+a video might have four separate stems,
+
+13:04.060 --> 13:04.720
+one for dialogue,
+
+13:05.020 --> 13:05.680
+one for music,
+
+13:05.980 --> 13:07.840
+one for ambient environmental noise,
+
+13:07.960 --> 13:08.900
+and one for sound effects.
+
+13:09.260 --> 13:12.040
+The document includes Formula 3.2 here,
+
+13:12.140 --> 13:13.720
+which looks like linear algebra.
+
+13:13.900 --> 13:16.460
+What is the mathematical mechanism driving this?
+
+13:16.880 --> 13:20.680
+Formula 3.2 dictates how the final audio is generated
+
+13:20.840 --> 13:21.860
+locally on your device.
+
+13:22.340 --> 13:25.660
+It is a linear mixing formula where the final acoustic output
+
+13:25.660 --> 13:28.200
+is the sum of each individual stem,
+
+13:28.700 --> 13:31.060
+multiplied by a viewer-controlled gain function.
+
+13:31.300 --> 13:32.700
+So I have the control.
+
+13:33.140 --> 13:35.780
+Because the assets are delivered to your device independently,
+
+13:36.260 --> 13:38.920
+your device's processor acts as the mixing board.
+
+13:38.920 --> 13:41.500
+So, translate that into my living room.
+
+13:42.180 --> 13:44.640
+I'm watching a massive blockbuster action movie.
+
+13:45.160 --> 13:46.080
+It's two in the morning.
+
+13:46.580 --> 13:48.140
+I live in a thin-walled apartment.
+
+13:48.780 --> 13:51.480
+I desperately want to hear what the characters are whispering.
+
+13:52.020 --> 13:54.160
+But I know the moment the dialogue ends,
+
+13:54.200 --> 13:57.400
+a massive explosion's going to shake the walls and wake up my neighbors.
+
+13:57.620 --> 13:58.640
+A classic problem.
+
+13:58.920 --> 13:59.160
+Right.
+
+14:00.020 --> 14:02.660
+Currently, I am just a hostage to my remote control,
+
+14:02.800 --> 14:04.760
+constantly riding the volume button up and down.
+
+14:04.760 --> 14:06.300
+Under current architecture,
+
+14:06.580 --> 14:09.540
+your only hope is that the director eventually decides to master
+
+14:09.540 --> 14:12.620
+and release a specialized quiet mode or night mix,
+
+14:12.740 --> 14:14.380
+which, let's be real, rarely happens.
+
+14:14.840 --> 14:15.800
+But with stem sets,
+
+14:16.280 --> 14:17.860
+I don't need the director's permission.
+
+14:18.480 --> 14:20.240
+I open the settings on my television,
+
+14:20.760 --> 14:22.360
+locate the specific stem labeled
+
+14:22.360 --> 14:24.120
+Explosions and Heavy Effects,
+
+14:24.460 --> 14:26.220
+and I adjust my local gain function
+
+14:26.220 --> 14:28.660
+to reduce that specific track by 30 decibels.
+
+14:28.880 --> 14:29.180
+Yes.
+
+14:29.180 --> 14:31.780
+The dialogue stem remains at full volume,
+
+14:31.920 --> 14:32.920
+perfectly crisp and clear.
+
+14:33.280 --> 14:36.220
+I am dynamically mixing the movie in real time,
+
+14:36.340 --> 14:36.660
+locally,
+
+14:37.100 --> 14:38.880
+based on my unique acoustic environment.
+
+14:39.700 --> 14:41.840
+The architecture shifts the power of presentation
+
+14:41.840 --> 14:43.260
+from the creator's server
+
+14:43.260 --> 14:45.560
+directly to the viewer's local hardware.
+
+14:46.220 --> 14:47.980
+But, and this is a big but,
+
+14:48.420 --> 14:51.760
+this extreme fluidity introduces a catastrophic problem
+
+14:51.760 --> 14:52.760
+for the nature of the web.
+
+14:53.000 --> 14:53.240
+Right.
+
+14:53.640 --> 14:55.140
+The Citation Survival Guide.
+
+14:55.140 --> 14:58.280
+If a video is constantly being revised,
+
+14:58.500 --> 14:59.900
+like a living Google document,
+
+15:00.540 --> 15:02.640
+if an author is constantly swapping out stems,
+
+15:03.120 --> 15:03.980
+updating scripts,
+
+15:04.340 --> 15:05.620
+deleting awkward pauses,
+
+15:05.800 --> 15:06.800
+and adding new introductions,
+
+15:07.140 --> 15:09.000
+what happens to our bookmarks?
+
+15:09.260 --> 15:09.820
+They break.
+
+15:10.040 --> 15:10.460
+Exactly.
+
+15:11.480 --> 15:14.000
+If I bookmark a profound philosophical point
+
+15:14.000 --> 15:15.420
+at minute 14 today,
+
+15:15.880 --> 15:17.340
+and tomorrow the author deletes
+
+15:17.340 --> 15:18.560
+the first two minutes of the video,
+
+15:18.880 --> 15:20.720
+my bookmark pointing to minute 14
+
+15:20.720 --> 15:21.720
+is now pointing to
+
+15:21.720 --> 15:23.900
+completely different material at minute 12.
+
+15:23.900 --> 15:26.500
+You are describing the crisis of reference decay,
+
+15:26.880 --> 15:28.320
+commonly known as link rot.
+
+15:28.560 --> 15:29.400
+Link rot, right.
+
+15:29.780 --> 15:30.800
+In the current paradigm,
+
+15:31.120 --> 15:32.920
+timestamps are incredibly fragile
+
+15:32.920 --> 15:33.960
+because they are anchored
+
+15:33.960 --> 15:35.900
+to the raw program time of the file.
+
+15:36.420 --> 15:38.220
+The moment the timeline shifts,
+
+15:38.440 --> 15:39.300
+the references break.
+
+15:39.860 --> 15:42.340
+Flyxion solves this through a rigorous mechanism
+
+15:42.340 --> 15:43.680
+called lineage and reference,
+
+15:44.140 --> 15:45.840
+which relies on total accounting.
+
+15:46.280 --> 15:47.120
+Total accounting.
+
+15:47.920 --> 15:50.220
+How does total accounting prevent reference decay?
+
+15:50.440 --> 15:51.940
+Because honestly, it sounds like magic.
+
+15:51.940 --> 15:54.100
+To claim a bookmark can survive a video
+
+15:54.100 --> 15:55.220
+being chopped into pieces,
+
+15:55.380 --> 15:57.040
+rearranged, and spliced back together.
+
+15:57.600 --> 15:58.460
+It is not magic.
+
+15:58.620 --> 16:00.520
+It is meticulous cryptography.
+
+16:01.340 --> 16:03.200
+Requirement 4.3 mandates that
+
+16:03.200 --> 16:05.160
+whenever a creator publishes a new revision,
+
+16:05.520 --> 16:07.800
+they cannot simply upload the new composition
+
+16:07.800 --> 16:08.540
+and walk away.
+
+16:08.860 --> 16:09.540
+No, they can't.
+
+16:09.820 --> 16:11.580
+No, they are forced by the protocol
+
+16:11.580 --> 16:14.440
+to publish a mathematical lineage record.
+
+16:14.880 --> 16:16.960
+This record must explicitly account
+
+16:16.960 --> 16:19.000
+for every single passage of media
+
+16:19.000 --> 16:20.200
+from the previous revision.
+
+16:20.200 --> 16:21.120
+So it's a map.
+
+16:21.500 --> 16:24.000
+It is an exhaustive, machine-readable map.
+
+16:24.580 --> 16:26.660
+Every single millisecond of the previous version
+
+16:26.660 --> 16:28.360
+must be classified as preserved,
+
+16:29.020 --> 16:32.560
+moved, derived, replaced, split, joined,
+
+16:32.660 --> 16:33.660
+or recomposed.
+
+16:33.900 --> 16:34.500
+Wow.
+
+16:34.860 --> 16:36.480
+The protocol is completely unforgiving.
+
+16:37.020 --> 16:39.520
+If a creator tries to delete 10 seconds of video
+
+16:39.520 --> 16:42.200
+without explicitly declaring in the lineage record
+
+16:42.200 --> 16:44.240
+that those 10 seconds were withdrawn,
+
+16:44.720 --> 16:46.960
+the publishing software will throw a fatal error.
+
+16:46.960 --> 16:48.800
+However, the revision will be rejected
+
+16:48.800 --> 16:50.740
+because the accounting does not balance.
+
+16:51.300 --> 16:53.380
+Okay, so the system inherently knows
+
+16:53.380 --> 16:57.800
+that the old minute 14 is now the new minute 12
+
+16:57.800 --> 17:00.320
+because the creator was forced to draw a line
+
+17:00.320 --> 17:01.480
+connecting them in the ledger.
+
+17:02.320 --> 17:05.300
+But it goes deeper than just mapping timestamps, right?
+
+17:05.340 --> 17:07.920
+Because what if the creator maps the lineage perfectly
+
+17:07.920 --> 17:10.340
+but completely changes the context
+
+17:10.340 --> 17:11.240
+of what I bookmarked?
+
+17:11.240 --> 17:15.320
+That is where Flyxion introduces definition 4.9,
+
+17:15.900 --> 17:16.960
+contextual projection.
+
+17:17.900 --> 17:19.560
+When you create a bookmark or a citation
+
+17:19.560 --> 17:21.060
+in revision-native media,
+
+17:21.340 --> 17:23.380
+the system does not just record the time
+
+17:23.380 --> 17:24.800
+and the asset identifier.
+
+17:25.260 --> 17:27.700
+It captures a margin of the media
+
+17:27.700 --> 17:29.580
+surrounding your exact point of interest.
+
+17:30.160 --> 17:30.460
+A margin?
+
+17:30.880 --> 17:31.280
+Yes.
+
+17:31.400 --> 17:33.260
+The default margin is 10 seconds before
+
+17:33.260 --> 17:34.300
+and 10 seconds after.
+
+17:34.540 --> 17:37.440
+It records the exact acoustic, visual,
+
+17:37.660 --> 17:39.480
+and textual context of that moment.
+
+17:39.480 --> 17:41.600
+Why is that 10-second margin necessary?
+
+17:42.100 --> 17:43.300
+I mean, if the system knows
+
+17:43.300 --> 17:45.760
+where the specific words moved,
+
+17:46.120 --> 17:47.760
+why does it care what is around them?
+
+17:48.200 --> 17:51.060
+Because context is the foundation of meaning, right?
+
+17:51.140 --> 17:53.420
+When you click that old link a year later,
+
+17:53.940 --> 17:56.200
+the protocol acts as a forensic investigator.
+
+17:56.600 --> 17:58.140
+It first checks the new lineage map
+
+17:58.140 --> 17:59.940
+to see if your exact bytes survived
+
+17:59.940 --> 18:00.720
+and where they moved.
+
+18:00.840 --> 18:01.000
+Okay.
+
+18:01.160 --> 18:04.340
+But then it projects that original 10-second margin
+
+18:04.340 --> 18:05.540
+onto the new revision
+
+18:05.540 --> 18:08.120
+to see if the surrounding context also survived.
+
+18:08.120 --> 18:09.660
+Based on what it discovers,
+
+18:09.940 --> 18:11.420
+the system provides your media player
+
+18:11.420 --> 18:12.740
+with a summary classification
+
+18:12.740 --> 18:14.880
+before the video even starts playing.
+
+18:15.720 --> 18:17.680
+What are the specific classifications?
+
+18:18.260 --> 18:19.840
+If the system is grading my links,
+
+18:20.080 --> 18:21.220
+what are the possible outcomes?
+
+18:21.680 --> 18:24.260
+Well, if the exact bytes of your citation are present
+
+18:24.260 --> 18:26.960
+and the entire 10-second surrounding context
+
+18:26.960 --> 18:29.500
+is mathematically identical to when you saved it,
+
+18:29.860 --> 18:31.720
+the system reports the link as continued.
+
+18:32.140 --> 18:33.900
+Your citation is perfectly safe.
+
+18:34.300 --> 18:34.600
+Awesome.
+
+18:34.600 --> 18:36.300
+And if it changed?
+
+18:37.220 --> 18:38.520
+If the creator ran the audio
+
+18:38.520 --> 18:40.400
+through a new noise reduction filter,
+
+18:40.720 --> 18:41.620
+changing the raw bytes,
+
+18:41.740 --> 18:44.920
+but the lineage map proves it is the same acoustic event
+
+18:44.920 --> 18:46.580
+and the surrounding timing is identical,
+
+18:46.840 --> 18:48.300
+it flags it as processed.
+
+18:48.800 --> 18:49.060
+Okay.
+
+18:49.100 --> 18:51.120
+Let me push back on this with a worst-case scenario.
+
+18:51.760 --> 18:53.980
+Let's say I give a recorded interview to a journalist.
+
+18:54.480 --> 18:56.400
+During the interview, I explicitly say,
+
+18:56.840 --> 18:58.600
+I would never under any circumstances
+
+18:58.600 --> 18:59.820
+steal money from a charity.
+
+19:00.000 --> 19:00.220
+Okay.
+
+19:00.340 --> 19:01.080
+A strong statement.
+
+19:01.500 --> 19:01.740
+Right.
+
+19:01.740 --> 19:03.480
+But then the journalist goes rogue.
+
+19:04.020 --> 19:05.960
+They publish a new revision of the video
+
+19:05.960 --> 19:08.040
+where they physically cut out the words,
+
+19:08.500 --> 19:10.160
+I would never under any circumstances,
+
+19:10.760 --> 19:12.460
+leaving only the audio of me saying,
+
+19:12.880 --> 19:13.960
+steal money from a charity.
+
+19:14.200 --> 19:14.940
+Oh, that's bad.
+
+19:15.420 --> 19:18.520
+Then they map the lineage perfectly to hide their tracks.
+
+19:19.220 --> 19:21.360
+Does this system just blindly follow the bytes
+
+19:21.360 --> 19:23.660
+and tell viewers that my quote is continued?
+
+19:24.240 --> 19:27.040
+See, this is precisely the kind of editorial manipulation
+
+19:27.040 --> 19:30.180
+that contextual projection is designed to expose.
+
+19:30.180 --> 19:33.220
+In your scenario, the deceptive journalist
+
+19:33.220 --> 19:34.760
+maintained the bytes of your words,
+
+19:34.860 --> 19:36.180
+but they destroyed the context.
+
+19:37.020 --> 19:38.960
+Because of the rules of paired lineage,
+
+19:39.160 --> 19:40.820
+when someone clicks the original link
+
+19:40.820 --> 19:42.500
+to your full exonerating quote,
+
+19:43.020 --> 19:44.600
+the system will compare the margins.
+
+19:45.120 --> 19:47.400
+It will realize that the 10 seconds of audio
+
+19:47.400 --> 19:49.300
+preceding the phrase steal money
+
+19:49.300 --> 19:51.340
+no longer matches the original state.
+
+19:51.480 --> 19:52.720
+It sees the missing words?
+
+19:52.820 --> 19:53.180
+Exactly.
+
+19:53.560 --> 19:55.760
+It will immediately flag that bookmark,
+
+19:55.900 --> 19:56.820
+not as continued,
+
+19:57.060 --> 19:59.400
+but as recontextualized or altered.
+
+19:59.400 --> 20:01.660
+So the system literally interrupts the viewer
+
+20:01.660 --> 20:02.420
+and warns them,
+
+20:02.800 --> 20:04.800
+hey, the specific words you were looking for
+
+20:04.800 --> 20:05.940
+are technically here,
+
+20:06.120 --> 20:08.060
+but the author has fundamentally altered
+
+20:08.060 --> 20:09.100
+what was surrounding them?
+
+20:09.500 --> 20:09.980
+Exactly.
+
+20:10.400 --> 20:11.300
+The bytes survived,
+
+20:11.540 --> 20:13.380
+but the original meaning was manipulated.
+
+20:13.660 --> 20:15.160
+The system makes that manipulation
+
+20:15.160 --> 20:16.940
+mathematically visible to anyone
+
+20:16.940 --> 20:18.680
+trying to follow the historical record.
+
+20:18.920 --> 20:21.140
+To make this incredibly concrete for you,
+
+20:21.300 --> 20:23.040
+let's walk through example 4.17
+
+20:23.040 --> 20:23.840
+for the monograph.
+
+20:24.680 --> 20:27.740
+This hypothetical really cemented the mechanics for me.
+
+20:27.740 --> 20:30.240
+Imagine an original video recording
+
+20:30.240 --> 20:32.300
+is divided into four distinct passages.
+
+20:32.740 --> 20:35.260
+A, B, C, and D.
+
+20:35.460 --> 20:36.440
+Four sequential passages.
+
+20:36.960 --> 20:37.160
+Right.
+
+20:37.700 --> 20:40.480
+The author decides to publish a major new revision.
+
+20:41.160 --> 20:42.640
+They record a brand new introduction
+
+20:42.640 --> 20:44.220
+and stick it at the very beginning.
+
+20:44.740 --> 20:47.080
+They completely re-record passage B
+
+20:47.080 --> 20:48.580
+because they didn't like their tone of voice.
+
+20:49.080 --> 20:50.480
+They take passage C
+
+20:50.480 --> 20:52.980
+and digitally cut out a long, awkward,
+
+20:53.140 --> 20:54.900
+10-second pause in the middle of a sentence.
+
+20:54.900 --> 20:58.880
+And finally, they decide passage D is irrelevant,
+
+20:59.160 --> 21:00.360
+so they delete it entirely.
+
+21:00.600 --> 21:01.480
+Okay, a lot of changes.
+
+21:02.020 --> 21:03.660
+Walk me through exactly what happens
+
+21:03.660 --> 21:05.520
+when a viewer clicks an old bookmark
+
+21:05.520 --> 21:08.160
+in each of those four specific sections.
+
+21:08.460 --> 21:09.840
+Let's analyze them sequentially.
+
+21:10.620 --> 21:12.340
+Suppose a viewer has a bookmark saved
+
+21:12.340 --> 21:13.780
+right in the middle of passage A.
+
+21:14.440 --> 21:16.920
+Because the author inserted a brand new introduction,
+
+21:17.380 --> 21:19.380
+passage A has been pushed later in the timeline.
+
+21:19.520 --> 21:20.200
+Right, shifted.
+
+21:20.200 --> 21:22.380
+The system follows the lineage map,
+
+21:22.760 --> 21:24.500
+locates the bytes, and checks the margin.
+
+21:25.020 --> 21:26.300
+It sees that the new introduction
+
+21:26.300 --> 21:28.500
+is now encroaching on the 10-second margin
+
+21:28.500 --> 21:29.560
+preceding the bookmark.
+
+21:30.300 --> 21:31.540
+Therefore, a mark in A
+
+21:31.540 --> 21:34.400
+is reported to the viewer as recontextualized.
+
+21:34.760 --> 21:35.700
+The text is intact,
+
+21:35.900 --> 21:38.900
+but its position relative to new material has shifted.
+
+21:39.320 --> 21:41.180
+What about the bookmark in passage B?
+
+21:41.840 --> 21:43.760
+The author completely threw away the old audio
+
+21:43.760 --> 21:44.940
+and recorded a new take.
+
+21:45.380 --> 21:47.500
+The original bytes are entirely gone.
+
+21:47.500 --> 21:50.160
+The lineage record explicitly states
+
+21:50.160 --> 21:52.320
+that old B was replaced by new B.
+
+21:52.900 --> 21:55.420
+Therefore, a mark in B is reported as altered.
+
+21:55.860 --> 21:56.640
+Ah, altered.
+
+21:57.180 --> 21:57.520
+Yes.
+
+21:58.040 --> 21:59.340
+The system informs the viewer
+
+21:59.340 --> 22:01.620
+that the specific acoustic moment they cited
+
+22:01.620 --> 22:03.180
+has been entirely overwritten
+
+22:03.180 --> 22:05.260
+and no longer exists in the current revision.
+
+22:05.700 --> 22:06.980
+Now, for passage C,
+
+22:07.400 --> 22:09.660
+where the author just snipped out an awkward silence,
+
+22:10.420 --> 22:13.160
+let's say my bookmark is planted on the exact word
+
+22:13.160 --> 22:16.160
+immediately preceding that deleted pause.
+
+22:16.160 --> 22:19.040
+If the author properly mapped the lineage to indicate
+
+22:19.040 --> 22:21.000
+they simply split and rejoined the audio
+
+22:21.000 --> 22:22.040
+to eliminate dead air,
+
+22:22.520 --> 22:25.720
+the system will flag your bookmark as recontextualized
+
+22:25.720 --> 22:27.320
+because the timing of the words
+
+22:27.320 --> 22:29.120
+surrounding your bookmark has contracted.
+
+22:29.800 --> 22:32.040
+But what if your bookmark was placed
+
+22:32.040 --> 22:34.380
+precisely inside that awkward pause?
+
+22:34.500 --> 22:34.940
+Oh, right.
+
+22:35.540 --> 22:37.120
+I bookmarked the silence itself.
+
+22:37.680 --> 22:39.300
+In that case, your bookmark is altered
+
+22:39.300 --> 22:41.320
+because those specific bytes of silence
+
+22:41.320 --> 22:43.380
+were mathematically excised from the asset.
+
+22:43.380 --> 22:45.900
+And finally, passage D,
+
+22:46.180 --> 22:48.420
+which was completely deleted from the project.
+
+22:48.840 --> 22:51.240
+A mark in D is reported as withdrawn.
+
+22:51.840 --> 22:53.480
+The player transparently tells the viewer,
+
+22:53.940 --> 22:54.920
+the material you cited
+
+22:54.920 --> 22:57.140
+has been deliberately removed by the author.
+
+22:57.340 --> 22:58.060
+That's so clear.
+
+22:58.600 --> 23:01.580
+However, there is a fascinating secondary mechanic here.
+
+23:02.140 --> 23:04.220
+Suppose the author deletes passage D,
+
+23:04.500 --> 23:05.360
+but a year later,
+
+23:05.760 --> 23:08.440
+they reuse a tiny clip from that deleted passage
+
+23:08.440 --> 23:10.140
+in a completely different video montage,
+
+23:10.140 --> 23:12.180
+and they fail to claim any lineage.
+
+23:12.480 --> 23:13.640
+Like they just copy-pasted it.
+
+23:13.880 --> 23:14.200
+Exactly.
+
+23:14.620 --> 23:16.580
+The system's content addressing hashes
+
+23:16.580 --> 23:19.420
+will independently recognize the underlying bytes.
+
+23:19.740 --> 23:22.000
+If someone clicks your old link to passage D,
+
+23:22.180 --> 23:24.200
+the system will search the global repository,
+
+23:24.900 --> 23:26.420
+find those bytes in the new montage,
+
+23:26.660 --> 23:28.540
+and report the link as rediscovered.
+
+23:28.600 --> 23:29.020
+Wow.
+
+23:29.840 --> 23:31.880
+It is as if the media itself possesses
+
+23:31.880 --> 23:35.180
+an infallible memory that cannot be gaslit.
+
+23:35.180 --> 23:38.240
+It tracks the objective truth of the bytes
+
+23:38.240 --> 23:40.620
+and the subjective truth of the context
+
+23:40.620 --> 23:41.740
+entirely separately.
+
+23:42.780 --> 23:44.620
+This relentless pursuit of transparency
+
+23:44.620 --> 23:46.900
+transitions us to the next massive problem
+
+23:46.900 --> 23:47.700
+Flyxion tackles.
+
+23:48.180 --> 23:50.080
+We have established how this architecture
+
+23:50.080 --> 23:52.320
+protects the historical integrity of the video
+
+23:52.320 --> 23:54.580
+from being secretly manipulated by the creator,
+
+23:54.780 --> 23:57.500
+but how do we protect the viewer's attention
+
+23:57.500 --> 23:59.520
+from being strip-mined by the platform
+
+23:59.520 --> 24:00.520
+hosting the video?
+
+24:00.700 --> 24:01.180
+The ads.
+
+24:01.980 --> 24:02.300
+Yes.
+
+24:02.300 --> 24:04.820
+This is the structural war on advertising.
+
+24:05.460 --> 24:07.480
+Flyxion pulls absolutely no punches here.
+
+24:08.100 --> 24:09.420
+They open the section by exploring
+
+24:09.420 --> 24:12.360
+the historical fallacy of corporate slogans.
+
+24:12.600 --> 24:14.220
+They point back to 1998,
+
+24:14.640 --> 24:16.460
+to the original academic paper published
+
+24:16.460 --> 24:18.600
+by Sergey Brin and Larry Page,
+
+24:18.700 --> 24:19.500
+the founders of Google,
+
+24:19.880 --> 24:21.900
+detailing their prototype search engine.
+
+24:22.080 --> 24:23.100
+A very famous paper.
+
+24:23.460 --> 24:23.800
+Very.
+
+24:24.200 --> 24:25.980
+In the appendix of that foundational paper,
+
+24:26.200 --> 24:27.700
+Brin and Page explicitly warned
+
+24:27.700 --> 24:30.060
+that financing a search engine through advertising
+
+24:30.060 --> 24:31.800
+creates a set of incentives
+
+24:31.800 --> 24:33.620
+that are fundamentally at odds
+
+24:33.620 --> 24:34.620
+with serving the user.
+
+24:35.180 --> 24:36.200
+They argued forcefully
+
+24:36.200 --> 24:37.360
+that a true search engine
+
+24:37.360 --> 24:39.520
+must remain in the transparent,
+
+24:39.920 --> 24:40.660
+academic realm
+
+24:40.660 --> 24:42.840
+entirely outside the commercial sphere.
+
+24:43.220 --> 24:45.560
+And we all know the tragic irony
+
+24:45.560 --> 24:46.680
+of how that turned out.
+
+24:47.440 --> 24:49.720
+Google became the most powerful advertising company
+
+24:49.720 --> 24:50.520
+in human history.
+
+24:51.200 --> 24:52.760
+They adopted the famous corporate motto,
+
+24:53.140 --> 24:53.780
+Don't be evil.
+
+24:54.440 --> 24:54.900
+And then,
+
+24:55.020 --> 24:56.040
+as the economic incentives
+
+24:56.040 --> 24:57.220
+of the ad market tightened,
+
+24:57.220 --> 24:59.180
+they quietly buried that phrase
+
+24:59.180 --> 24:59.980
+at the very bottom
+
+24:59.980 --> 25:01.080
+of their code of conduct.
+
+25:02.080 --> 25:03.580
+Flyxion isn't highlighting this history
+
+25:03.580 --> 25:04.840
+just to bash Google, though.
+
+25:05.300 --> 25:07.240
+They are making a profound structural point
+
+25:07.240 --> 25:08.160
+about technology.
+
+25:09.000 --> 25:11.000
+Slogans do not bind institutions.
+
+25:11.780 --> 25:13.560
+Promises are vapor.
+
+25:14.300 --> 25:15.720
+A declaration of ethical intent
+
+25:15.720 --> 25:16.760
+only lasts as long
+
+25:16.760 --> 25:18.700
+as the current board of directors wants it to.
+
+25:19.120 --> 25:20.740
+If you want to prevent a platform
+
+25:20.740 --> 25:22.220
+from abusing your attention,
+
+25:22.620 --> 25:24.740
+you cannot rely on a terms of service agreement
+
+25:24.740 --> 25:25.880
+or a corporate promise.
+
+25:25.880 --> 25:27.980
+You must rely on the structural,
+
+25:28.220 --> 25:29.360
+cryptographic architecture
+
+25:29.360 --> 25:30.960
+that makes the abuse mathematically
+
+25:30.960 --> 25:33.140
+and programmatically impossible to execute.
+
+25:33.720 --> 25:35.700
+So how does Flyxion actually enforce that?
+
+25:35.780 --> 25:38.720
+How do you build a structural war on ads
+
+25:38.720 --> 25:39.720
+into the code itself?
+
+25:40.120 --> 25:41.780
+It begins with invariant one.
+
+25:42.120 --> 25:43.200
+The presentation boundary.
+
+25:43.360 --> 25:44.360
+The presentation boundary.
+
+25:44.800 --> 25:47.580
+The protocol strictly forbids a client device,
+
+25:47.940 --> 25:49.180
+your local video player,
+
+25:49.380 --> 25:52.220
+from rendering any visual or acoustic material
+
+25:52.220 --> 25:54.180
+that is not explicitly authorized
+
+25:54.180 --> 25:56.420
+by the viewer's cryptographic grants.
+
+25:57.320 --> 25:57.920
+In today's web,
+
+25:58.220 --> 25:59.680
+the platform hosting the video
+
+25:59.680 --> 26:01.080
+can simply intercept the stream
+
+26:01.080 --> 26:03.100
+and slide an advertisement into the playlist.
+
+26:03.440 --> 26:03.460
+Right.
+
+26:03.540 --> 26:04.400
+Just inject it.
+
+26:04.900 --> 26:06.640
+Under Revision-Native Media,
+
+26:06.920 --> 26:08.400
+if the ad is not contained
+
+26:08.400 --> 26:10.400
+within the cryptographic composition
+
+26:10.400 --> 26:11.900
+officially signed by the author
+
+26:11.900 --> 26:13.900
+and you, the viewer,
+
+26:14.000 --> 26:15.440
+did not explicitly request it,
+
+26:15.860 --> 26:17.740
+your local player will simply refuse
+
+26:17.740 --> 26:18.780
+to process the bytes.
+
+26:18.780 --> 26:20.960
+So if a massive host,
+
+26:21.120 --> 26:22.000
+let's say YouTube,
+
+26:22.600 --> 26:23.820
+decides they want to experiment
+
+26:23.820 --> 26:25.300
+with server-side ad injection,
+
+26:25.780 --> 26:27.720
+where they physically splice the ad
+
+26:27.720 --> 26:28.720
+into the video feed
+
+26:28.720 --> 26:30.200
+before it reaches my house,
+
+26:30.680 --> 26:31.180
+what happens?
+
+26:31.720 --> 26:33.000
+A conforming media player
+
+26:33.000 --> 26:34.160
+would literally crash
+
+26:34.160 --> 26:36.280
+or immediately throw a security exception.
+
+26:36.520 --> 26:36.820
+Really?
+
+26:37.180 --> 26:37.440
+Yes.
+
+26:38.000 --> 26:39.280
+The player's logic dictates,
+
+26:39.620 --> 26:41.040
+I did not request these bytes,
+
+26:41.260 --> 26:43.360
+and the author's cryptographic signature
+
+26:43.360 --> 26:44.900
+does not validate these bytes.
+
+26:44.900 --> 26:47.020
+It treats the injected advertisement
+
+26:47.020 --> 26:49.040
+as a malicious security violation,
+
+26:49.420 --> 26:50.840
+identical to how it would treat
+
+26:50.840 --> 26:52.400
+a corrupted file or a virus.
+
+26:52.820 --> 26:54.540
+That is an incredible defense mechanism.
+
+26:55.100 --> 26:56.220
+But Flyxion goes further
+
+26:56.220 --> 26:57.440
+with invariants 2 and 3,
+
+26:57.680 --> 26:59.860
+which dictate what the media format itself
+
+26:59.860 --> 27:01.520
+is actually capable of doing.
+
+27:01.820 --> 27:02.120
+Yes.
+
+27:02.240 --> 27:04.080
+This targets the capabilities of the code.
+
+27:04.720 --> 27:05.740
+The programming schema
+
+27:05.740 --> 27:07.080
+of Revision-Native Media
+
+27:07.080 --> 27:08.720
+literally lacks the syntax
+
+27:08.720 --> 27:09.840
+to compel attention.
+
+27:10.420 --> 27:11.460
+There are no instructions
+
+27:11.460 --> 27:13.220
+in the code for unskippable.
+
+27:13.360 --> 27:14.020
+Wow, it's huge.
+
+27:14.020 --> 27:15.440
+There is no command
+
+27:15.440 --> 27:17.080
+for pause prohibition.
+
+27:17.780 --> 27:18.560
+The functions required
+
+27:18.560 --> 27:20.320
+to track your eyeball behavior
+
+27:20.320 --> 27:22.160
+or to send network callbacks
+
+27:22.160 --> 27:23.060
+to a remote server
+
+27:23.060 --> 27:24.280
+to confirm that you watched
+
+27:24.280 --> 27:25.280
+the ad to completion
+
+27:25.280 --> 27:27.300
+simply do not exist in the language.
+
+27:27.500 --> 27:27.820
+Wow.
+
+27:28.020 --> 27:28.760
+If a host attempts
+
+27:28.760 --> 27:30.000
+to inject a tracking pixel
+
+27:30.000 --> 27:30.700
+into the metadata,
+
+27:31.180 --> 27:32.800
+the client rejects the file outright
+
+27:32.800 --> 27:33.600
+because the schema
+
+27:33.600 --> 27:34.840
+is definitively closed.
+
+27:35.040 --> 27:35.300
+Okay.
+
+27:36.160 --> 27:37.560
+I understand how this brilliantly
+
+27:37.560 --> 27:38.540
+blocks the platform
+
+27:38.540 --> 27:39.760
+from injecting ads,
+
+27:40.060 --> 27:41.000
+what the monograph calls
+
+27:41.000 --> 27:41.900
+implanted ads.
+
+27:42.400 --> 27:44.000
+The platform's neutralized.
+
+27:44.020 --> 27:45.400
+But what about the creator?
+
+27:45.780 --> 27:46.700
+Ah, the creator.
+
+27:47.020 --> 27:47.560
+What if the author
+
+27:47.560 --> 27:48.500
+just physically bakes
+
+27:48.500 --> 27:49.360
+a three-minute read
+
+27:49.360 --> 27:50.560
+for a VPN service
+
+27:50.560 --> 27:52.340
+right into the primary video asset?
+
+27:53.020 --> 27:54.260
+That ad is in the composition.
+
+27:54.980 --> 27:56.060
+It is cryptographically
+
+27:56.060 --> 27:57.000
+signed by the author.
+
+27:57.460 --> 27:58.540
+The player will validate it
+
+27:58.540 --> 27:59.380
+and play it.
+
+27:59.660 --> 28:00.620
+This is where Flyxion
+
+28:00.620 --> 28:01.780
+introduces a crucial
+
+28:01.780 --> 28:02.460
+philosophical
+
+28:02.460 --> 28:04.080
+and technical distinction.
+
+28:04.740 --> 28:05.980
+A platform cannot inject
+
+28:05.980 --> 28:07.040
+an ad without your consent.
+
+28:07.380 --> 28:07.980
+But an author
+
+28:07.980 --> 28:08.960
+is entirely free
+
+28:08.960 --> 28:10.260
+to bake promotional material
+
+28:10.260 --> 28:11.400
+into their own work.
+
+28:11.400 --> 28:12.880
+The monograph defines this
+
+28:12.880 --> 28:14.380
+as paid material.
+
+28:14.780 --> 28:15.280
+Paid material.
+
+28:15.520 --> 28:15.720
+Okay.
+
+28:16.220 --> 28:16.900
+The challenge is
+
+28:16.900 --> 28:17.800
+how do you handle it?
+
+28:18.520 --> 28:19.820
+Proposition 6.14
+
+28:19.820 --> 28:20.920
+in the text explores
+
+28:20.920 --> 28:21.820
+the Turing limit
+
+28:21.820 --> 28:22.960
+of contextual analysis.
+
+28:23.500 --> 28:24.160
+It proves that
+
+28:24.160 --> 28:25.120
+a computer algorithm
+
+28:25.120 --> 28:26.460
+cannot reliably detect
+
+28:26.460 --> 28:26.980
+if an author
+
+28:26.980 --> 28:28.460
+was paid to say something.
+
+28:28.680 --> 28:29.300
+That makes perfect
+
+28:29.300 --> 28:30.020
+logical sense.
+
+28:30.420 --> 28:31.040
+I mean, you could have
+
+28:31.040 --> 28:32.460
+two identical video files
+
+28:32.460 --> 28:33.320
+of a creator
+
+28:33.320 --> 28:34.360
+holding up a can of soda
+
+28:34.360 --> 28:34.840
+and smiling.
+
+28:35.340 --> 28:36.420
+The pixels are the same.
+
+28:36.820 --> 28:37.720
+The audio waveform
+
+28:37.720 --> 28:38.500
+is the same.
+
+28:39.160 --> 28:40.400
+But in universe A,
+
+28:40.940 --> 28:41.740
+the creator was paid
+
+28:41.740 --> 28:42.500
+a million dollars
+
+28:42.500 --> 28:43.440
+by the soda company.
+
+28:43.980 --> 28:45.200
+And in universe B,
+
+28:45.740 --> 28:46.460
+the creator just
+
+28:46.460 --> 28:47.960
+genuinely likes the soda.
+
+28:48.200 --> 28:48.500
+Right.
+
+28:49.120 --> 28:50.760
+And AI cannot possibly
+
+28:50.760 --> 28:51.540
+deduce the state
+
+28:51.540 --> 28:52.060
+of the creator's
+
+28:52.060 --> 28:52.500
+bank account
+
+28:52.500 --> 28:53.060
+from the pixels
+
+28:53.060 --> 28:53.680
+on the screen.
+
+28:54.320 --> 28:54.740
+Exactly.
+
+28:55.100 --> 28:56.020
+Because the machine
+
+28:56.020 --> 28:57.180
+cannot differentiate
+
+28:57.180 --> 28:58.820
+between genuine enthusiasm
+
+28:58.820 --> 29:00.100
+and a paid endorsement,
+
+29:00.560 --> 29:01.480
+the protocol cannot
+
+29:01.480 --> 29:02.700
+automatically filter it.
+
+29:03.020 --> 29:03.320
+Instead,
+
+29:03.720 --> 29:04.760
+the architecture relies
+
+29:04.760 --> 29:05.920
+on disclosure.
+
+29:06.200 --> 29:06.560
+Disclosure.
+
+29:06.560 --> 29:07.860
+Authors are required
+
+29:07.860 --> 29:08.980
+to formally declare
+
+29:08.980 --> 29:09.920
+any paid material.
+
+29:10.500 --> 29:11.080
+They must attach
+
+29:11.080 --> 29:12.740
+a cryptographic tag
+
+29:12.740 --> 29:13.720
+to the specific
+
+29:13.720 --> 29:14.560
+temporal passage,
+
+29:14.860 --> 29:16.100
+the visual overlay,
+
+29:16.280 --> 29:17.220
+or the audio track
+
+29:17.220 --> 29:17.920
+that was sponsored.
+
+29:18.200 --> 29:18.740
+And what happens
+
+29:18.740 --> 29:19.440
+if the author plays
+
+29:19.440 --> 29:20.000
+by the rules
+
+29:20.000 --> 29:21.280
+and declares the ad?
+
+29:21.800 --> 29:22.680
+Then we activate
+
+29:22.680 --> 29:23.800
+invariant four,
+
+29:24.240 --> 29:25.220
+viewer refusal.
+
+29:26.020 --> 29:27.300
+Because the advertisement
+
+29:27.300 --> 29:28.420
+is formally tagged
+
+29:28.420 --> 29:29.100
+in the composition,
+
+29:29.600 --> 29:30.880
+the viewer's client software
+
+29:30.880 --> 29:32.060
+can interact with it.
+
+29:32.540 --> 29:33.320
+You can configure
+
+29:33.320 --> 29:34.300
+your player's settings
+
+29:34.300 --> 29:35.340
+to automatically,
+
+29:35.340 --> 29:36.940
+seamlessly skip
+
+29:36.940 --> 29:37.740
+all declared
+
+29:37.740 --> 29:38.500
+paid passages.
+
+29:38.740 --> 29:39.600
+Seamlessly skip them.
+
+29:39.720 --> 29:40.780
+You toggle one switch
+
+29:40.780 --> 29:41.440
+in your preferences
+
+29:41.440 --> 29:42.360
+and you will never
+
+29:42.360 --> 29:43.500
+see a sponsor read again.
+
+29:44.320 --> 29:45.300
+The player's logic
+
+29:45.300 --> 29:46.720
+simply jumps the timeline
+
+29:46.720 --> 29:47.900
+over the tagged section
+
+29:47.900 --> 29:48.380
+instantly.
+
+29:48.680 --> 29:49.020
+Or,
+
+29:49.220 --> 29:51.080
+if the ad is a sponsored graphic
+
+29:51.080 --> 29:52.060
+overlaid on the screen,
+
+29:52.320 --> 29:53.880
+the player just omits
+
+29:53.880 --> 29:55.480
+that specific visual layer
+
+29:55.480 --> 29:56.420
+while the rest of the video
+
+29:56.420 --> 29:57.040
+plays normally.
+
+29:57.400 --> 29:57.660
+Okay,
+
+29:57.760 --> 29:58.900
+I have a massive,
+
+29:59.100 --> 30:00.260
+glaring pushback here
+
+30:00.260 --> 30:01.500
+on behalf of the listener.
+
+30:01.500 --> 30:03.320
+What if the creator
+
+30:03.320 --> 30:03.880
+just lies?
+
+30:04.780 --> 30:05.780
+The economic incentive
+
+30:05.780 --> 30:07.480
+to lie is astronomical.
+
+30:08.220 --> 30:09.560
+What if they do a sneaky,
+
+30:09.780 --> 30:10.860
+undeclared brand deal?
+
+30:11.600 --> 30:12.460
+They talk about a product
+
+30:12.460 --> 30:13.020
+for two minutes,
+
+30:13.300 --> 30:14.160
+they pretend it's organic,
+
+30:14.400 --> 30:15.460
+and they don't declare
+
+30:15.460 --> 30:16.480
+the tag to the system.
+
+30:16.960 --> 30:18.460
+That is a major concern.
+
+30:19.060 --> 30:20.040
+The system is completely
+
+30:20.040 --> 30:20.740
+powerless, right?
+
+30:21.320 --> 30:22.240
+Doesn't this entire
+
+30:22.240 --> 30:23.160
+elegant architecture
+
+30:23.160 --> 30:23.760
+fall apart
+
+30:23.760 --> 30:25.300
+if we just have to rely
+
+30:25.300 --> 30:26.220
+on the honor system
+
+30:26.220 --> 30:26.800
+for creators?
+
+30:26.800 --> 30:28.020
+This raises
+
+30:28.020 --> 30:28.940
+an important question,
+
+30:29.160 --> 30:29.880
+and honestly,
+
+30:30.040 --> 30:30.880
+it's the most critical
+
+30:30.880 --> 30:32.600
+vulnerability in the system,
+
+30:33.140 --> 30:34.220
+and Flyxion addresses
+
+30:34.220 --> 30:34.840
+it head on.
+
+30:35.420 --> 30:36.380
+The protocol does not
+
+30:36.380 --> 30:37.640
+rely on blind trust.
+
+30:38.020 --> 30:38.880
+It relies on
+
+30:38.880 --> 30:39.520
+decentralized,
+
+30:39.920 --> 30:41.060
+independent annotation.
+
+30:41.340 --> 30:42.100
+Like crowdsourcing?
+
+30:42.420 --> 30:43.060
+Exactly.
+
+30:43.320 --> 30:44.460
+It integrates the concept
+
+30:44.460 --> 30:45.720
+of crowdsource tagging
+
+30:45.720 --> 30:46.780
+directly at the
+
+30:46.780 --> 30:48.080
+foundational protocol level.
+
+30:48.580 --> 30:49.660
+This is conceptually
+
+30:49.660 --> 30:50.440
+similar to the
+
+30:50.440 --> 30:51.200
+browser extension
+
+30:51.200 --> 30:52.240
+SponsorBlock
+
+30:52.240 --> 30:53.220
+that exists today
+
+30:53.220 --> 30:54.620
+where users flag ads
+
+30:54.620 --> 30:55.180
+for each other.
+
+30:55.180 --> 30:55.700
+Okay,
+
+30:55.840 --> 30:56.580
+but as a listener,
+
+30:56.580 --> 30:57.160
+I'm thinking,
+
+30:57.720 --> 30:58.480
+isn't this just
+
+30:58.480 --> 30:59.280
+going to turn into
+
+30:59.280 --> 30:59.940
+the worst kind
+
+30:59.940 --> 31:01.200
+of Wikipedia edit wars?
+
+31:01.940 --> 31:02.980
+What stops a malicious
+
+31:02.980 --> 31:03.820
+mob of trolls
+
+31:03.820 --> 31:05.120
+from falsely tagging
+
+31:05.120 --> 31:06.200
+a creator's entire
+
+31:06.200 --> 31:07.260
+educational video
+
+31:07.260 --> 31:08.840
+as a sponsored ad
+
+31:08.840 --> 31:09.420
+just to get it
+
+31:09.420 --> 31:09.980
+auto-skipped
+
+31:09.980 --> 31:11.100
+and bankrupt the creator?
+
+31:11.440 --> 31:12.700
+Because annotations
+
+31:12.700 --> 31:14.020
+are not applied blindly.
+
+31:14.660 --> 31:15.680
+The system utilizes
+
+31:15.680 --> 31:17.220
+cryptographic webs of trust.
+
+31:17.720 --> 31:18.320
+You as a viewer
+
+31:18.320 --> 31:19.220
+don't just accept
+
+31:19.220 --> 31:20.420
+every random tag
+
+31:20.420 --> 31:21.000
+from the internet.
+
+31:21.480 --> 31:22.280
+You subscribe to
+
+31:22.280 --> 31:23.360
+specific trusted
+
+31:23.360 --> 31:24.320
+annotation communities
+
+31:24.320 --> 31:25.660
+or individual auditors
+
+31:25.660 --> 31:26.300
+who have built
+
+31:26.300 --> 31:26.900
+a reputation
+
+31:26.900 --> 31:27.600
+for accuracy.
+
+31:28.340 --> 31:28.720
+Oh, I see.
+
+31:29.080 --> 31:30.420
+If a trusted community
+
+31:30.420 --> 31:31.740
+publishes a signed report
+
+31:31.740 --> 31:32.300
+that says,
+
+31:32.980 --> 31:33.620
+from minute three
+
+31:33.620 --> 31:34.540
+to minute five,
+
+31:34.740 --> 31:35.880
+this creator is engaging
+
+31:35.880 --> 31:36.760
+in an undeclared
+
+31:36.760 --> 31:37.540
+sponsored read,
+
+31:38.000 --> 31:38.940
+your player pulls
+
+31:38.940 --> 31:40.180
+that specific tag in
+
+31:40.180 --> 31:40.980
+and automatically
+
+31:40.980 --> 31:41.940
+skips that section,
+
+31:42.500 --> 31:44.020
+overriding the creator's lie
+
+31:44.020 --> 31:45.040
+based on the authority
+
+31:45.040 --> 31:45.720
+you granted
+
+31:45.720 --> 31:46.620
+to the annotator.
+
+31:47.060 --> 31:47.520
+But wait,
+
+31:47.860 --> 31:49.120
+in today's ecosystem,
+
+31:49.280 --> 31:50.180
+if a creator sees
+
+31:50.180 --> 31:51.060
+that SponsorBlock
+
+31:51.060 --> 31:51.720
+is successfully
+
+31:51.720 --> 31:53.460
+skipping their hidden ad,
+
+31:54.080 --> 31:55.360
+they use a brute force tactic.
+
+31:55.740 --> 31:56.640
+They take the video down,
+
+31:57.240 --> 31:58.520
+trim exactly three seconds
+
+31:58.520 --> 31:59.700
+of silence off the beginning
+
+31:59.700 --> 32:00.800
+and re-upload it.
+
+32:00.900 --> 32:01.760
+A classic move.
+
+32:01.980 --> 32:02.220
+Right.
+
+32:02.440 --> 32:03.860
+All the raw timestamps shift.
+
+32:04.480 --> 32:05.360
+The SponsorBlock tags
+
+32:05.360 --> 32:06.280
+immediately break
+
+32:06.280 --> 32:06.780
+because they're
+
+32:06.780 --> 32:07.960
+pointing to the wrong times.
+
+32:08.300 --> 32:09.380
+And everyone is forced
+
+32:09.380 --> 32:10.360
+to watch the ad again
+
+32:10.360 --> 32:11.320
+until the community
+
+32:11.320 --> 32:12.380
+manually re-tags
+
+32:12.380 --> 32:13.020
+the new video.
+
+32:13.420 --> 32:14.060
+And this is where
+
+32:14.060 --> 32:15.280
+the genius of the architecture
+
+32:15.280 --> 32:16.160
+comes full circle.
+
+32:16.660 --> 32:18.020
+Remember the lineage system
+
+32:18.020 --> 32:18.820
+we discussed earlier?
+
+32:19.140 --> 32:19.500
+The map.
+
+32:19.500 --> 32:20.060
+Yes.
+
+32:20.460 --> 32:21.460
+Because these independent
+
+32:21.460 --> 32:22.980
+annotations are mathematically
+
+32:22.980 --> 32:24.280
+anchored to the exact
+
+32:24.280 --> 32:24.980
+source bytes
+
+32:24.980 --> 32:26.480
+and their specific position
+
+32:26.480 --> 32:27.500
+in the lineage
+
+32:27.500 --> 32:28.420
+rather than the raw
+
+32:28.420 --> 32:29.180
+program time.
+
+32:29.680 --> 32:31.020
+A crowdsourced tag
+
+32:31.020 --> 32:32.620
+identifying a sneaky ad
+
+32:32.620 --> 32:34.000
+is virtually indestructible.
+
+32:34.520 --> 32:35.180
+So if the creator
+
+32:35.180 --> 32:36.220
+trims three seconds
+
+32:36.220 --> 32:36.760
+off the start
+
+32:36.760 --> 32:38.360
+to shift the timestamps...
+
+32:38.360 --> 32:39.200
+The system simply
+
+32:39.200 --> 32:40.900
+references the lineage map.
+
+32:41.140 --> 32:42.140
+It sees that the underlying
+
+32:42.140 --> 32:43.300
+bytes of the advertisement
+
+32:43.300 --> 32:43.940
+were preserved
+
+32:43.940 --> 32:45.460
+and moved three seconds earlier.
+
+32:46.040 --> 32:46.600
+The annotation
+
+32:46.600 --> 32:47.680
+automatically follows
+
+32:47.680 --> 32:48.120
+the bytes
+
+32:48.120 --> 32:49.100
+to their new location.
+
+32:49.100 --> 32:49.680
+Wow.
+
+32:49.960 --> 32:50.660
+The client skips
+
+32:50.660 --> 32:51.280
+the ad anyway.
+
+32:51.560 --> 32:52.180
+The creator cannot
+
+32:52.180 --> 32:53.400
+shake the tag off
+
+32:53.400 --> 32:54.840
+through editorial manipulation.
+
+32:55.680 --> 32:57.720
+That is genuinely incredible.
+
+32:58.300 --> 32:59.240
+It turns what is currently
+
+32:59.240 --> 33:00.560
+an unwinnable game
+
+33:00.560 --> 33:01.240
+of whack-a-mole
+
+33:01.240 --> 33:02.020
+for the viewers
+
+33:02.020 --> 33:03.420
+into a permanent
+
+33:03.420 --> 33:04.900
+structural advantage.
+
+33:05.600 --> 33:05.960
+The community
+
+33:05.960 --> 33:06.920
+will always win
+
+33:06.920 --> 33:07.760
+because the architecture
+
+33:07.760 --> 33:09.040
+permanently preserves
+
+33:09.040 --> 33:09.540
+their labor.
+
+33:10.360 --> 33:10.920
+The deception
+
+33:10.920 --> 33:12.460
+becomes mathematically
+
+33:12.460 --> 33:13.160
+exhausting
+
+33:13.160 --> 33:13.800
+to maintain.
+
+33:14.180 --> 33:14.760
+Precisely.
+
+33:15.340 --> 33:15.880
+The architecture
+
+33:15.880 --> 33:16.640
+makes deception
+
+33:16.640 --> 33:17.280
+expensive
+
+33:17.280 --> 33:18.720
+and transparency
+
+33:18.720 --> 33:19.460
+frictionless.
+
+33:19.780 --> 33:21.020
+Let's shift our focus
+
+33:21.020 --> 33:21.820
+to how this system
+
+33:21.820 --> 33:23.280
+handles active collaboration.
+
+33:24.220 --> 33:25.240
+We have given the viewer
+
+33:25.240 --> 33:26.580
+immense defensive power
+
+33:26.580 --> 33:27.420
+to block ads
+
+33:27.420 --> 33:28.820
+and track historical truth.
+
+33:29.360 --> 33:30.400
+But what if the viewer
+
+33:30.400 --> 33:32.020
+wants to actively contribute
+
+33:32.020 --> 33:32.780
+to the media?
+
+33:33.200 --> 33:34.120
+Let's say I'm watching
+
+33:34.120 --> 33:36.020
+a highly technical documentary
+
+33:36.020 --> 33:37.160
+and I realize
+
+33:37.160 --> 33:37.760
+the subtitles
+
+33:37.760 --> 33:38.900
+for a specific
+
+33:38.900 --> 33:40.040
+foreign language segment
+
+33:40.040 --> 33:41.600
+are completely mistranslated.
+
+33:41.600 --> 33:43.380
+Under current architecture
+
+33:43.380 --> 33:44.360
+your only recourse
+
+33:44.360 --> 33:44.900
+is to leave
+
+33:44.900 --> 33:45.720
+an angry comment
+
+33:45.720 --> 33:46.860
+in the section below
+
+33:46.860 --> 33:47.600
+and hope the creator
+
+33:47.600 --> 33:48.120
+sees it.
+
+33:48.480 --> 33:50.300
+Under revision-native media
+
+33:50.300 --> 33:52.180
+you submit a proposal.
+
+33:52.920 --> 33:54.140
+This is a direct analog
+
+33:54.140 --> 33:55.400
+to a pull request
+
+33:55.400 --> 33:56.520
+on a software platform
+
+33:56.520 --> 33:57.060
+like GitHub.
+
+33:57.660 --> 33:58.520
+You as a viewer
+
+33:58.520 --> 33:59.280
+can utilize
+
+33:59.280 --> 34:00.280
+your local software
+
+34:00.280 --> 34:02.000
+to create a repaired text
+
+34:02.000 --> 34:03.180
+asset for those subtitles.
+
+34:03.640 --> 34:04.680
+Or if you're
+
+34:04.680 --> 34:05.520
+an audio engineer
+
+34:05.520 --> 34:06.380
+you could create
+
+34:06.380 --> 34:08.140
+a noise reduced audio stem
+
+34:08.140 --> 34:09.140
+of a particularly
+
+34:09.140 --> 34:10.100
+windy interview.
+
+34:10.100 --> 34:12.060
+You package this contribution
+
+34:12.060 --> 34:13.080
+and submit it
+
+34:13.080 --> 34:14.000
+cryptographically
+
+34:14.000 --> 34:14.660
+to the author.
+
+34:14.980 --> 34:15.800
+What does the author
+
+34:15.800 --> 34:16.540
+see on their end?
+
+34:17.080 --> 34:18.020
+The author software
+
+34:18.020 --> 34:18.880
+allows them to
+
+34:18.880 --> 34:19.960
+seamlessly preview
+
+34:19.960 --> 34:20.660
+your proposal
+
+34:20.660 --> 34:21.780
+side by side
+
+34:21.780 --> 34:22.540
+with their original
+
+34:22.540 --> 34:23.060
+composition.
+
+34:23.660 --> 34:24.380
+They can instantly
+
+34:24.380 --> 34:25.220
+compare the differences.
+
+34:25.980 --> 34:26.940
+If they recognize
+
+34:26.940 --> 34:27.760
+that your subtitles
+
+34:27.760 --> 34:28.400
+are superior
+
+34:28.400 --> 34:29.660
+they simply click
+
+34:29.660 --> 34:30.180
+accept.
+
+34:30.660 --> 34:31.620
+And it merges directly
+
+34:31.620 --> 34:32.640
+into the official history.
+
+34:33.080 --> 34:33.500
+Exactly.
+
+34:33.960 --> 34:34.520
+The system
+
+34:34.520 --> 34:35.900
+automatically generates
+
+34:35.900 --> 34:36.440
+a new revision.
+
+34:37.120 --> 34:38.100
+And because the entire
+
+34:38.100 --> 34:39.020
+process is
+
+34:39.020 --> 34:40.080
+cryptographically tracked
+
+34:40.080 --> 34:41.600
+you permanently
+
+34:41.600 --> 34:43.060
+retain verifiable
+
+34:43.060 --> 34:44.020
+credit for your
+
+34:44.020 --> 34:45.040
+specific asset
+
+34:45.040 --> 34:45.600
+contribution.
+
+34:45.860 --> 34:46.860
+But you do not
+
+34:46.860 --> 34:47.640
+gain any control
+
+34:47.640 --> 34:48.340
+over the author's
+
+34:48.340 --> 34:49.300
+primary publication.
+
+34:49.900 --> 34:50.520
+But what if the author
+
+34:50.520 --> 34:51.200
+ignores me?
+
+34:51.760 --> 34:52.520
+What if the channel
+
+34:52.520 --> 34:53.440
+has been abandoned
+
+34:53.440 --> 34:54.120
+for years
+
+34:54.120 --> 34:54.640
+or the author
+
+34:54.640 --> 34:55.460
+is just stubborn
+
+34:55.460 --> 34:56.240
+and refuses to
+
+34:56.240 --> 34:56.780
+acknowledge that
+
+34:56.780 --> 34:57.320
+their subtitles
+
+34:57.320 --> 34:57.780
+are broken?
+
+34:58.320 --> 34:59.160
+Then you exercise
+
+34:59.160 --> 35:00.040
+your ultimate right
+
+35:00.040 --> 35:00.900
+within the ecosystem.
+
+35:01.360 --> 35:02.460
+You fork the video.
+
+35:02.940 --> 35:03.780
+You create what
+
+35:03.780 --> 35:04.520
+the monograph calls
+
+35:04.520 --> 35:05.700
+a derivative edition.
+
+35:05.920 --> 35:06.740
+A derivative edition.
+
+35:07.080 --> 35:07.960
+You publish your own
+
+35:07.960 --> 35:08.600
+separate version
+
+35:08.600 --> 35:09.300
+of the composition
+
+35:09.300 --> 35:10.440
+hosted on your own
+
+35:10.440 --> 35:11.380
+server utilizing
+
+35:11.380 --> 35:12.140
+the fixed subtitles.
+
+35:12.920 --> 35:13.580
+Because of the open
+
+35:13.580 --> 35:14.400
+architecture your
+
+35:14.400 --> 35:15.080
+derivative work
+
+35:15.080 --> 35:16.100
+maintains a permanent
+
+35:16.100 --> 35:17.000
+machine readable
+
+35:17.000 --> 35:18.080
+relation to the original.
+
+35:18.720 --> 35:19.460
+You aren't just
+
+35:19.460 --> 35:20.600
+illegally pirating
+
+35:20.600 --> 35:21.180
+their video.
+
+35:21.700 --> 35:22.160
+Your version
+
+35:22.160 --> 35:23.240
+explicitly points
+
+35:23.240 --> 35:24.000
+to their original
+
+35:24.000 --> 35:25.060
+revision as its
+
+35:25.060 --> 35:26.340
+foundational dependency.
+
+35:27.280 --> 35:27.920
+Viewers who care
+
+35:27.920 --> 35:28.460
+about accurate
+
+35:28.460 --> 35:29.460
+translations can
+
+35:29.460 --> 35:30.280
+subscribe to your
+
+35:30.280 --> 35:31.240
+fork instead of
+
+35:31.240 --> 35:31.640
+the original.
+
+35:32.080 --> 35:32.920
+And this inevitably
+
+35:32.920 --> 35:33.940
+leads us to the
+
+35:33.940 --> 35:34.460
+problem of
+
+35:34.460 --> 35:35.120
+synchronization
+
+35:35.120 --> 35:36.080
+which Flyxion
+
+35:36.080 --> 35:36.820
+dedicates chapter
+
+35:36.820 --> 35:37.380
+nine to.
+
+35:37.880 --> 35:38.820
+Because if we have
+
+35:38.820 --> 35:39.540
+all these forks
+
+35:39.540 --> 35:40.540
+and independent
+
+35:40.540 --> 35:41.340
+audio stems
+
+35:41.340 --> 35:42.720
+and crowdsourced
+
+35:42.720 --> 35:43.520
+subtitle tracks
+
+35:43.520 --> 35:44.540
+hosted on dozens
+
+35:44.540 --> 35:45.420
+of different servers
+
+35:45.420 --> 35:46.200
+across the globe
+
+35:46.200 --> 35:47.540
+how do we actually
+
+35:47.540 --> 35:48.260
+play them together?
+
+35:48.920 --> 35:49.840
+The paper refers to
+
+35:49.840 --> 35:51.080
+this as temporal
+
+35:51.080 --> 35:52.000
+correspondence.
+
+35:52.760 --> 35:53.320
+Let's use an
+
+35:53.320 --> 35:54.300
+analogy of physical
+
+35:54.300 --> 35:54.760
+devices.
+
+35:55.480 --> 35:56.100
+Right now getting
+
+35:56.100 --> 35:56.800
+two completely
+
+35:56.800 --> 35:57.960
+separate video files
+
+35:57.960 --> 35:58.700
+on two different
+
+35:58.700 --> 35:59.700
+devices to sync up
+
+35:59.700 --> 36:00.860
+perfectly is virtually
+
+36:00.860 --> 36:01.300
+impossible.
+
+36:01.600 --> 36:02.100
+Yeah there's always
+
+36:02.100 --> 36:02.460
+an echo.
+
+36:02.740 --> 36:03.040
+Exactly.
+
+36:03.040 --> 36:04.300
+But with temporal
+
+36:04.300 --> 36:05.380
+correspondence you
+
+36:05.380 --> 36:06.320
+can define exactly
+
+36:06.320 --> 36:07.280
+how two different
+
+36:07.280 --> 36:08.060
+media timelines
+
+36:08.060 --> 36:09.160
+mathematically relate
+
+36:09.160 --> 36:09.720
+to each other.
+
+36:09.920 --> 36:10.960
+Even if one version
+
+36:10.960 --> 36:11.940
+has extra deleted
+
+36:11.940 --> 36:13.080
+scenes inserted or
+
+36:13.080 --> 36:13.960
+runs at a slightly
+
+36:13.960 --> 36:14.840
+different frame rate.
+
+36:15.280 --> 36:16.140
+So to paint a
+
+36:16.140 --> 36:17.820
+picture this is like
+
+36:17.820 --> 36:18.820
+me watching the
+
+36:18.820 --> 36:19.540
+director's cut of a
+
+36:19.540 --> 36:21.160
+sci-fi movie on my
+
+36:21.160 --> 36:21.760
+main living room
+
+36:21.760 --> 36:22.200
+television.
+
+36:23.340 --> 36:24.220
+Meanwhile my
+
+36:24.220 --> 36:25.020
+tablet is sitting on
+
+36:25.020 --> 36:25.680
+the coffee table
+
+36:25.680 --> 36:26.940
+automatically scrolling
+
+36:26.940 --> 36:28.500
+the original screen
+
+36:28.500 --> 36:29.380
+play text to match
+
+36:29.380 --> 36:29.880
+the dialogue.
+
+36:30.180 --> 36:30.360
+Right.
+
+36:31.120 --> 36:32.300
+And simultaneously I
+
+36:32.300 --> 36:32.900
+have an earpiece
+
+36:32.900 --> 36:33.560
+connected to my
+
+36:33.560 --> 36:35.160
+phone playing a
+
+36:35.160 --> 36:36.840
+fan-made highly
+
+36:36.840 --> 36:37.960
+analytical commentary
+
+36:37.960 --> 36:39.200
+track that is being
+
+36:39.200 --> 36:39.800
+hosted on a
+
+36:39.800 --> 36:40.420
+completely different
+
+36:40.420 --> 36:41.240
+server in Europe.
+
+36:42.200 --> 36:43.280
+And you are telling
+
+36:43.280 --> 36:44.700
+me these three
+
+36:44.700 --> 36:45.680
+devices will never
+
+36:45.680 --> 36:46.420
+drift out of sync.
+
+36:46.920 --> 36:47.980
+They will stay
+
+36:47.980 --> 36:49.040
+locked together with
+
+36:49.040 --> 36:49.760
+millisecond
+
+36:49.760 --> 36:50.260
+precision.
+
+36:50.820 --> 36:51.500
+But how?
+
+36:51.900 --> 36:52.840
+How do you keep
+
+36:52.840 --> 36:53.660
+three independent
+
+36:53.660 --> 36:55.220
+devices pulling data
+
+36:55.220 --> 36:56.220
+from three independent
+
+36:56.220 --> 36:57.460
+servers across the
+
+36:57.460 --> 36:58.780
+world perfectly
+
+36:58.780 --> 36:59.480
+synchronized?
+
+36:59.980 --> 37:01.360
+The monograph outlines
+
+37:01.360 --> 37:02.340
+the mechanism using
+
+37:02.340 --> 37:03.960
+equation 9.5 and the
+
+37:03.960 --> 37:04.980
+network time protocol
+
+37:04.980 --> 37:05.900
+commonly known as
+
+37:05.900 --> 37:06.400
+NTP.
+
+37:06.820 --> 37:07.840
+The challenge of
+
+37:07.840 --> 37:08.740
+syncing devices over
+
+37:08.740 --> 37:09.920
+the internet is network
+
+37:09.920 --> 37:11.160
+latency or delay.
+
+37:11.920 --> 37:12.960
+If your TV sends a
+
+37:12.960 --> 37:13.660
+message to your phone
+
+37:13.660 --> 37:14.880
+saying start playing at
+
+37:14.880 --> 37:16.380
+exactly 12 o'clock it
+
+37:16.380 --> 37:17.320
+takes a fraction of a
+
+37:17.320 --> 37:18.160
+second for that message
+
+37:18.160 --> 37:19.060
+to travel through the
+
+37:19.060 --> 37:19.340
+router.
+
+37:19.860 --> 37:20.440
+By the time the phone
+
+37:20.440 --> 37:22.220
+receives it it is already
+
+37:22.220 --> 37:23.180
+past 12 o'clock.
+
+37:23.400 --> 37:23.600
+Right.
+
+37:24.060 --> 37:24.860
+The delay ruins the
+
+37:24.860 --> 37:25.120
+timing.
+
+37:25.120 --> 37:26.240
+To compensate for
+
+37:26.240 --> 37:27.800
+this NTP relies on the
+
+37:27.800 --> 37:28.820
+exchange of tiny
+
+37:28.820 --> 37:30.000
+time stamped UDP
+
+37:30.000 --> 37:30.580
+packets.
+
+37:31.280 --> 37:32.220
+Device A sends a
+
+37:32.220 --> 37:33.400
+packet to device B
+
+37:33.400 --> 37:34.680
+containing its exact
+
+37:34.680 --> 37:35.380
+current time.
+
+37:35.960 --> 37:37.360
+Device B records the
+
+37:37.360 --> 37:38.880
+exact microsecond it
+
+37:38.880 --> 37:40.220
+receives the packet and
+
+37:40.220 --> 37:41.060
+immediately sends a
+
+37:41.060 --> 37:41.640
+packet back.
+
+37:41.820 --> 37:42.300
+Like a ping.
+
+37:42.700 --> 37:43.000
+Yes.
+
+37:43.880 --> 37:45.160
+By calculating the
+
+37:45.160 --> 37:46.180
+total round trip travel
+
+37:46.180 --> 37:47.060
+time of these messages
+
+37:47.060 --> 37:48.400
+and dividing it in half
+
+37:48.400 --> 37:49.500
+to estimate the one way
+
+37:49.500 --> 37:51.100
+delay the devices can
+
+37:51.100 --> 37:52.400
+continuously calculate the
+
+37:52.400 --> 37:53.540
+exact mathematical
+
+37:53.540 --> 37:55.040
+offset between their
+
+37:55.040 --> 37:55.840
+internal clocks.
+
+37:56.340 --> 37:57.060
+So they are constantly
+
+37:57.060 --> 37:57.980
+pinging each other to
+
+37:57.980 --> 37:58.800
+figure out exactly how
+
+37:58.800 --> 37:59.700
+far apart their internal
+
+37:59.700 --> 38:00.320
+watches are.
+
+38:00.560 --> 38:00.800
+Yes.
+
+38:01.180 --> 38:02.440
+And once they know that
+
+38:02.440 --> 38:03.780
+precise offset they can
+
+38:03.780 --> 38:04.920
+coordinate the playback of
+
+38:04.920 --> 38:05.900
+the media flawlessly
+
+38:05.900 --> 38:07.560
+regardless of network
+
+38:07.560 --> 38:07.860
+jitter.
+
+38:08.800 --> 38:10.520
+However Flyxion embeds a
+
+38:10.520 --> 38:11.360
+critical security
+
+38:11.360 --> 38:12.460
+limitation into this
+
+38:12.460 --> 38:12.900
+process.
+
+38:13.360 --> 38:14.760
+Synchronization is always
+
+38:14.760 --> 38:15.640
+subordinate to the
+
+38:15.640 --> 38:16.340
+viewer's local
+
+38:16.340 --> 38:16.940
+authorization.
+
+38:17.660 --> 38:18.760
+Meaning what exactly?
+
+38:19.140 --> 38:19.740
+What is the threat
+
+38:19.740 --> 38:19.980
+there?
+
+38:20.460 --> 38:21.600
+The threat is that a
+
+38:21.600 --> 38:22.680
+malicious synchronized
+
+38:22.680 --> 38:23.700
+stream could attempt to
+
+38:23.700 --> 38:24.560
+hijack your primary
+
+38:24.560 --> 38:25.020
+display.
+
+38:25.040 --> 38:26.960
+Imagine that fan-made
+
+38:26.960 --> 38:28.160
+commentary track tries to
+
+38:28.160 --> 38:29.240
+execute a command to
+
+38:29.240 --> 38:30.560
+force a sponsored pop-up
+
+38:30.560 --> 38:31.640
+graphic onto your main
+
+38:31.640 --> 38:32.400
+television screen.
+
+38:32.420 --> 38:32.900
+That was sneaky.
+
+38:33.480 --> 38:33.840
+Very.
+
+38:34.540 --> 38:35.960
+Because synchronization is
+
+38:35.960 --> 38:37.160
+subordinate to local
+
+38:37.160 --> 38:38.660
+authority your television
+
+38:38.660 --> 38:39.640
+will intercept that
+
+38:39.640 --> 38:41.320
+command, check its own
+
+38:41.320 --> 38:42.460
+local permission grants,
+
+38:42.840 --> 38:44.000
+realize that you did not
+
+38:44.000 --> 38:45.320
+authorize the commentary
+
+38:45.320 --> 38:46.560
+track to manipulate the
+
+38:46.560 --> 38:47.680
+visual layer and
+
+38:47.680 --> 38:48.920
+aggressively reject the
+
+38:48.920 --> 38:49.220
+payload.
+
+38:49.500 --> 38:50.660
+The devices remain
+
+38:50.660 --> 38:51.800
+perfectly in sync
+
+38:51.800 --> 38:53.260
+temporally but the
+
+38:53.260 --> 38:54.380
+malicious visual injection
+
+38:54.380 --> 38:54.980
+is blocked.
+
+38:54.980 --> 38:56.620
+You remain sovereign over
+
+38:56.620 --> 38:57.780
+your presentation boundary.
+
+38:58.280 --> 38:59.000
+That level of granular
+
+38:59.000 --> 39:00.660
+control opens up so many
+
+39:00.660 --> 39:01.600
+profound use cases,
+
+39:01.760 --> 39:02.440
+particularly regarding
+
+39:02.440 --> 39:02.980
+accessibility.
+
+39:03.920 --> 39:04.360
+Think about the
+
+39:04.360 --> 39:04.840
+implications.
+
+39:05.720 --> 39:06.880
+An accessibility addition
+
+39:06.880 --> 39:08.140
+like a visual track that
+
+39:08.140 --> 39:08.900
+has been mathematically
+
+39:08.900 --> 39:09.960
+processed to reduce
+
+39:09.960 --> 39:10.720
+flashing lights for
+
+39:10.720 --> 39:13.000
+viewers with epilepsy or a
+
+39:13.000 --> 39:14.160
+highly simplified wording
+
+39:14.160 --> 39:15.140
+track for cognitive
+
+39:15.140 --> 39:16.540
+accessibility can be
+
+39:16.540 --> 39:17.360
+generated by anyone.
+
+39:17.360 --> 39:19.060
+Yes, truly anyone.
+
+39:19.540 --> 39:20.460
+They do not have to wait
+
+39:20.460 --> 39:21.760
+for the original publisher
+
+39:21.760 --> 39:23.700
+to care or to find the
+
+39:23.700 --> 39:24.440
+budget to hire a
+
+39:24.440 --> 39:24.780
+specialist.
+
+39:25.160 --> 39:26.380
+A non-profit organization
+
+39:26.380 --> 39:28.140
+could simply publish the
+
+39:28.140 --> 39:29.340
+reduced flashing visual
+
+39:29.340 --> 39:30.900
+asset, map the temporal
+
+39:30.900 --> 39:31.840
+correspondence to the
+
+39:31.840 --> 39:32.960
+original video's timeline,
+
+39:33.380 --> 39:34.540
+and anyone in the world
+
+39:34.540 --> 39:35.820
+who needs it can just run
+
+39:35.820 --> 39:37.060
+that specific visual layer
+
+39:37.060 --> 39:37.960
+alongside the original
+
+39:37.960 --> 39:38.360
+audio.
+
+39:38.880 --> 39:41.140
+It entirely decentralizes the
+
+39:41.140 --> 39:42.360
+power to make media safe
+
+39:42.360 --> 39:43.240
+and accessible for
+
+39:43.240 --> 39:44.180
+marginalized viewers.
+
+39:44.180 --> 39:45.920
+Okay, this all sounds like
+
+39:45.920 --> 39:48.180
+a beautiful utopian dream,
+
+39:48.460 --> 39:49.780
+but we need to address
+
+39:49.780 --> 39:50.740
+the economic friction.
+
+39:51.400 --> 39:52.600
+Server space is not free.
+
+39:53.380 --> 39:54.920
+Bandwidth, especially for
+
+39:54.920 --> 39:56.440
+4K video, is incredibly
+
+39:56.440 --> 39:56.960
+expensive.
+
+39:57.580 --> 39:58.820
+If there are absolutely no
+
+39:58.820 --> 40:00.140
+ads, if there's literally
+
+40:00.140 --> 40:01.340
+no structural mechanism
+
+40:01.340 --> 40:02.620
+for a platform to force
+
+40:02.620 --> 40:03.720
+an advertisement into my
+
+40:03.720 --> 40:05.460
+eyeballs, who is paying
+
+40:05.460 --> 40:06.400
+for the hard drives
+
+40:06.400 --> 40:07.860
+storing this massive,
+
+40:08.160 --> 40:09.360
+infinitely revisionable
+
+40:09.360 --> 40:10.440
+web of video history?
+
+40:11.140 --> 40:12.920
+Flyxion is relentlessly
+
+40:12.920 --> 40:14.100
+pragmatic about the
+
+40:14.100 --> 40:14.500
+economics.
+
+40:15.220 --> 40:16.620
+In Chapter 11, the
+
+40:16.620 --> 40:17.800
+monograph outlines the
+
+40:17.800 --> 40:18.400
+cost equation.
+
+40:19.120 --> 40:20.920
+Formula 11.1 calculates
+
+40:20.920 --> 40:21.920
+the raw transmission
+
+40:21.920 --> 40:23.020
+cost for the host.
+
+40:23.940 --> 40:25.100
+It is essentially the
+
+40:25.100 --> 40:26.340
+baseline price per byte of
+
+40:26.340 --> 40:27.900
+data, multiplied by the
+
+40:27.900 --> 40:28.820
+number of retrievals,
+
+40:29.460 --> 40:30.360
+multiplied by the file
+
+40:30.360 --> 40:31.840
+size, minus whatever
+
+40:31.840 --> 40:32.880
+portion of the data is
+
+40:32.880 --> 40:33.980
+supplied by peer-to-peer
+
+40:33.980 --> 40:35.160
+sharing among users.
+
+40:35.660 --> 40:37.520
+So it strips away all the
+
+40:37.520 --> 40:38.720
+advertising metrics and
+
+40:38.720 --> 40:40.520
+boils it down to raw data
+
+40:40.520 --> 40:40.980
+economics.
+
+40:40.980 --> 40:41.460
+Yes.
+
+40:41.460 --> 40:43.740
+And Flyxion establishes a
+
+40:43.740 --> 40:45.400
+hard, non-negotiable rule
+
+40:45.400 --> 40:46.220
+for this ecosystem.
+
+40:47.180 --> 40:48.120
+Hosts must charge
+
+40:48.120 --> 40:49.720
+transparently for storage
+
+40:49.720 --> 40:50.160
+and bandwidth.
+
+40:50.680 --> 40:51.660
+This is defined as a
+
+40:51.660 --> 40:52.660
+resource charge.
+
+40:53.260 --> 40:54.500
+If you upload a gigabyte of
+
+40:54.500 --> 40:56.240
+data, you pay a fraction of a
+
+40:56.240 --> 40:57.020
+cent for the space it
+
+40:57.020 --> 40:57.500
+occupies.
+
+40:58.180 --> 40:59.520
+What a conforming host
+
+40:59.520 --> 41:00.860
+cannot do under any
+
+41:00.860 --> 41:02.480
+circumstances is operate
+
+41:02.480 --> 41:04.060
+on an attention charge
+
+41:04.060 --> 41:04.420
+model.
+
+41:04.760 --> 41:05.640
+All right, break that
+
+41:05.640 --> 41:06.580
+distinction down for me.
+
+41:07.060 --> 41:08.160
+Resource charge versus
+
+41:08.160 --> 41:08.920
+attention charge.
+
+41:08.920 --> 41:10.380
+An attention charge is the
+
+41:10.380 --> 41:11.480
+economic model of YouTube,
+
+41:11.880 --> 41:12.780
+TikTok, or Instagram.
+
+41:13.240 --> 41:14.560
+They do not charge a creator
+
+41:14.560 --> 41:15.740
+money to upload a video.
+
+41:16.000 --> 41:16.920
+The storage appears free.
+
+41:17.700 --> 41:18.420
+But it's not free.
+
+41:19.000 --> 41:19.260
+Right.
+
+41:19.760 --> 41:21.000
+Instead, they charge the
+
+41:21.000 --> 41:22.160
+system by extracting the
+
+41:22.160 --> 41:23.500
+viewer's attention, selling
+
+41:23.500 --> 41:24.800
+that attention to third-party
+
+41:24.800 --> 41:26.660
+advertisers, and utilizing
+
+41:26.660 --> 41:28.060
+the viewing data to build
+
+41:28.060 --> 41:29.800
+massive, invasive behavioral
+
+41:29.800 --> 41:31.240
+profiles on every single
+
+41:31.240 --> 41:31.540
+user.
+
+41:31.880 --> 41:33.520
+The platform acts as an
+
+41:33.520 --> 41:34.080
+attention broker.
+
+41:34.800 --> 41:35.920
+Flyxion dictates that a
+
+41:35.920 --> 41:37.360
+conforming, revision-native
+
+41:37.360 --> 41:39.180
+host cannot operate this
+
+41:39.180 --> 41:39.380
+way.
+
+41:40.000 --> 41:40.960
+Okay, so how must they
+
+41:40.960 --> 41:41.240
+operate?
+
+41:41.860 --> 41:42.780
+They must charge for the
+
+41:42.780 --> 41:44.260
+actual physical resources
+
+41:44.260 --> 41:45.500
+supplied, storage,
+
+41:45.680 --> 41:46.960
+computation, and network
+
+41:46.960 --> 41:47.340
+transit.
+
+41:48.100 --> 41:48.760
+Furthermore, they are
+
+41:48.760 --> 41:49.680
+strictly prohibited from
+
+41:49.680 --> 41:50.680
+using the metering or
+
+41:50.680 --> 41:51.680
+billing process to
+
+41:51.680 --> 41:52.740
+secretly construct a
+
+41:52.740 --> 41:53.940
+behavioral viewing history
+
+41:53.940 --> 41:54.480
+of the user.
+
+41:54.860 --> 41:55.880
+Let me push back on this
+
+41:55.880 --> 41:56.760
+because this sounds like
+
+41:56.760 --> 41:57.680
+massive friction.
+
+41:58.260 --> 41:58.940
+We are talking about
+
+41:58.940 --> 41:59.940
+users and creators
+
+41:59.940 --> 42:01.000
+actually having to pay
+
+42:01.000 --> 42:02.100
+for hosting out of
+
+42:02.100 --> 42:03.880
+pocket, like a utility
+
+42:03.880 --> 42:04.180
+bill.
+
+42:04.180 --> 42:05.540
+You pay for your water,
+
+42:06.080 --> 42:07.720
+your electricity, and
+
+42:07.720 --> 42:08.660
+your video hosting.
+
+42:09.360 --> 42:10.280
+Doesn't that immediately
+
+42:10.280 --> 42:11.380
+price out independent,
+
+42:11.580 --> 42:12.840
+low-income creators who
+
+42:12.840 --> 42:13.780
+currently rely on the
+
+42:13.780 --> 42:15.000
+free model of YouTube to
+
+42:15.000 --> 42:15.600
+share their art?
+
+42:15.940 --> 42:17.400
+It introduces upfront
+
+42:17.400 --> 42:18.320
+friction, yes.
+
+42:18.820 --> 42:20.440
+But the long-term cost of
+
+42:20.440 --> 42:22.780
+the free model is total
+
+42:22.780 --> 42:24.020
+platform capture and the
+
+42:24.020 --> 42:24.700
+loss of creative
+
+42:24.700 --> 42:25.160
+independence.
+
+42:25.540 --> 42:27.100
+To mitigate the risk of a
+
+42:27.100 --> 42:28.460
+new tech giant swooping
+
+42:28.460 --> 42:30.120
+into this ecosystem, offering
+
+42:30.120 --> 42:31.780
+free hosting to undercut
+
+42:31.780 --> 42:33.520
+everyone, and capturing this
+
+42:33.520 --> 42:34.640
+open system all over
+
+42:34.640 --> 42:36.360
+again, Flyxion proposes
+
+42:36.360 --> 42:38.260
+10 inviolable rules in
+
+42:38.260 --> 42:38.800
+Chapter 12.
+
+42:39.260 --> 42:40.680
+We discuss the invariants
+
+42:40.680 --> 42:42.060
+regarding advertising, but
+
+42:42.060 --> 42:43.960
+invariant 6 and invariant
+
+42:43.960 --> 42:45.120
+10 are the economic
+
+42:45.120 --> 42:45.780
+firewalls.
+
+42:46.400 --> 42:46.820
+Let's start with
+
+42:46.820 --> 42:47.660
+invariant 6.
+
+42:48.000 --> 42:49.260
+Portable identity.
+
+42:49.920 --> 42:50.700
+Portable identity
+
+42:50.700 --> 42:51.780
+guarantees that your
+
+42:51.780 --> 42:53.140
+entire digital presence,
+
+42:53.440 --> 42:54.580
+your audience, your
+
+42:54.580 --> 42:56.100
+revision history, your
+
+42:56.100 --> 42:57.280
+inbound links, and your
+
+42:57.280 --> 42:58.620
+cryptographic keys is
+
+42:58.620 --> 42:59.840
+completely portable and
+
+42:59.840 --> 43:00.860
+independent of any
+
+43:00.860 --> 43:01.600
+specific host.
+
+43:01.880 --> 43:02.640
+Okay, so I can just
+
+43:02.640 --> 43:02.940
+leave.
+
+43:02.940 --> 43:03.540
+Exactly.
+
+43:04.040 --> 43:04.860
+If your current hosting
+
+43:04.860 --> 43:05.880
+provider raises their
+
+43:05.880 --> 43:07.220
+storage prices, or you
+
+43:07.220 --> 43:07.900
+simply don't like their
+
+43:07.900 --> 43:09.100
+service, you can take
+
+43:09.100 --> 43:10.200
+your entire cryptographic
+
+43:10.200 --> 43:11.320
+history and move it to a
+
+43:11.320 --> 43:12.740
+competing host tomorrow.
+
+43:13.180 --> 43:14.040
+Because the links are
+
+43:14.040 --> 43:15.360
+resolved via cryptographic
+
+43:15.360 --> 43:16.500
+identifiers rather than
+
+43:16.500 --> 43:18.860
+static URLs, every single
+
+43:18.860 --> 43:19.860
+citation on the internet
+
+43:19.860 --> 43:20.940
+pointing to your videos
+
+43:20.940 --> 43:21.980
+will seamlessly and
+
+43:21.980 --> 43:23.080
+instantly resolve to the
+
+43:23.080 --> 43:23.540
+new host.
+
+43:23.780 --> 43:24.440
+You don't leave your
+
+43:24.440 --> 43:25.340
+subscribers behind.
+
+43:25.640 --> 43:26.240
+You don't break the
+
+43:26.240 --> 43:27.000
+internet's reference
+
+43:27.000 --> 43:27.440
+matrix.
+
+43:27.880 --> 43:28.320
+Exactly.
+
+43:28.720 --> 43:30.280
+The host has zero leverage
+
+43:30.280 --> 43:31.400
+to trap you because they do
+
+43:31.400 --> 43:32.300
+not own your identity.
+
+43:32.300 --> 43:33.960
+And invariant 10?
+
+43:34.860 --> 43:36.240
+The rule is titled no
+
+43:36.240 --> 43:37.700
+withheld local capability.
+
+43:38.180 --> 43:39.200
+This is perhaps the most
+
+43:39.200 --> 43:40.820
+brilliant defense against
+
+43:40.820 --> 43:41.800
+rent-seeking behavior.
+
+43:42.120 --> 43:43.220
+It dictates that a
+
+43:43.220 --> 43:44.520
+software program cannot
+
+43:44.520 --> 43:45.980
+artificially restrict and
+
+43:45.980 --> 43:47.060
+charge you for a
+
+43:47.060 --> 43:48.280
+computational feature that
+
+43:48.280 --> 43:49.800
+your local device is
+
+43:49.800 --> 43:50.900
+already capable of
+
+43:50.900 --> 43:51.260
+performing.
+
+43:51.540 --> 43:52.180
+Give me an example.
+
+43:52.760 --> 43:54.340
+For example, if you want to
+
+43:54.340 --> 43:55.860
+cache a video for offline
+
+43:55.860 --> 43:57.480
+playback, or if you want to
+
+43:57.480 --> 43:58.700
+turn your screen off and just
+
+43:58.700 --> 43:59.940
+listen to the audio track
+
+43:59.940 --> 44:01.380
+like a podcast, or if you
+
+44:01.380 --> 44:02.160
+want to speed up the
+
+44:02.160 --> 44:04.540
+playback to 1.5x, your
+
+44:04.540 --> 44:05.400
+smartphone already
+
+44:05.400 --> 44:06.340
+possesses the raw
+
+44:06.340 --> 44:07.420
+computational power to
+
+44:07.420 --> 44:08.440
+execute those commands
+
+44:08.440 --> 44:08.880
+locally.
+
+44:08.880 --> 44:09.460
+Oh wow.
+
+44:09.800 --> 44:10.880
+That is a direct shot
+
+44:10.880 --> 44:11.820
+fired at current
+
+44:11.820 --> 44:12.520
+platforms that
+
+44:12.520 --> 44:13.480
+artificially disable
+
+44:13.480 --> 44:14.540
+background playback on
+
+44:14.540 --> 44:15.600
+your phone and then
+
+44:15.600 --> 44:16.800
+demand a $15 a month
+
+44:16.800 --> 44:17.940
+premium subscription just
+
+44:17.940 --> 44:18.940
+to turn the feature back
+
+44:18.940 --> 44:19.240
+on.
+
+44:19.480 --> 44:20.000
+Precisely.
+
+44:20.220 --> 44:21.540
+If the open source code
+
+44:21.540 --> 44:22.360
+is running on your
+
+44:22.360 --> 44:24.180
+physical device and your
+
+44:24.180 --> 44:25.100
+processor is doing the
+
+44:25.100 --> 44:26.380
+math, the application
+
+44:26.380 --> 44:27.700
+cannot artificially cripple
+
+44:27.700 --> 44:28.720
+that local functionality
+
+44:28.720 --> 44:29.840
+just to extract rent
+
+44:29.840 --> 44:30.220
+from you.
+
+44:30.480 --> 44:31.680
+So how is this actually
+
+44:31.680 --> 44:32.340
+enforced?
+
+44:32.580 --> 44:33.480
+Because anyone can write
+
+44:33.480 --> 44:34.220
+a piece of software.
+
+44:34.780 --> 44:35.580
+A massive corporation
+
+44:35.580 --> 44:36.820
+could easily build a
+
+44:36.820 --> 44:38.200
+proprietary, beautifully
+
+44:38.200 --> 44:39.760
+designed app on top of
+
+44:39.760 --> 44:41.540
+this open protocol, charge
+
+44:41.540 --> 44:43.040
+users $5 to download it,
+
+44:43.280 --> 44:44.460
+and secretly build in
+
+44:44.460 --> 44:45.460
+tracking pixels anyway.
+
+44:45.720 --> 44:46.120
+They could.
+
+44:46.480 --> 44:47.660
+But Flyxion leverages
+
+44:47.660 --> 44:49.020
+trademark law as a
+
+44:49.020 --> 44:49.920
+governance mechanism.
+
+44:50.180 --> 44:51.120
+You can build whatever
+
+44:51.120 --> 44:52.520
+proprietary app you want,
+
+44:52.520 --> 44:54.180
+but you can only utilize
+
+44:54.180 --> 44:56.160
+the official revision-native
+
+44:56.160 --> 44:57.520
+media conformance mark,
+
+44:57.700 --> 44:58.900
+which functions as a
+
+44:58.900 --> 45:00.080
+vital public seal of
+
+45:00.080 --> 45:01.380
+approval if your software
+
+45:01.380 --> 45:03.300
+passes a rigorous open
+
+45:03.300 --> 45:04.800
+source public test suite,
+
+45:05.100 --> 45:05.800
+proving it does not
+
+45:05.800 --> 45:07.220
+violate any of the 10
+
+45:07.220 --> 45:07.940
+invariants.
+
+45:08.680 --> 45:09.780
+So it relies on the
+
+45:09.780 --> 45:10.740
+trademark to enforce
+
+45:10.740 --> 45:11.360
+good behavior.
+
+45:11.880 --> 45:12.860
+If a corporation builds
+
+45:12.860 --> 45:13.820
+an app that passes the
+
+45:13.820 --> 45:14.920
+tests, they get the
+
+45:14.920 --> 45:15.120
+seal.
+
+45:15.540 --> 45:16.880
+If they later update the
+
+45:16.880 --> 45:17.940
+app to secretly track
+
+45:17.940 --> 45:19.380
+users, the community
+
+45:19.380 --> 45:20.880
+discovers it, they fail the
+
+45:20.880 --> 45:22.080
+test suite, and they
+
+45:22.080 --> 45:23.340
+legally lose the right
+
+45:23.340 --> 45:24.240
+to use the trademark.
+
+45:24.760 --> 45:25.060
+Right.
+
+45:25.620 --> 45:26.980
+They can still exist in the
+
+45:26.980 --> 45:28.440
+market, but users will
+
+45:28.440 --> 45:29.860
+immediately see the missing
+
+45:29.860 --> 45:31.240
+conformance mark and know
+
+45:31.240 --> 45:32.260
+they are utilizing an
+
+45:32.260 --> 45:33.920
+untrusted, predatory
+
+45:33.920 --> 45:34.360
+client.
+
+45:35.080 --> 45:35.980
+The transparency is
+
+45:35.980 --> 45:37.080
+enforced by the market
+
+45:37.080 --> 45:37.940
+recognizing the
+
+45:37.940 --> 45:38.240
+trademark.
+
+45:38.920 --> 45:40.100
+So what does this all
+
+45:40.100 --> 45:40.340
+mean?
+
+45:40.740 --> 45:41.880
+If we pull all the way
+
+45:41.880 --> 45:42.940
+back and look at the
+
+45:42.940 --> 45:44.500
+macro implications of
+
+45:44.500 --> 45:45.860
+this, does a
+
+45:45.860 --> 45:47.400
+specification like this
+
+45:47.400 --> 45:48.760
+actually possess the
+
+45:48.760 --> 45:49.700
+power to kill the
+
+45:49.700 --> 45:51.020
+massive, entrenched
+
+45:51.020 --> 45:52.300
+video platforms we use
+
+45:52.300 --> 45:52.600
+today?
+
+45:52.600 --> 45:54.560
+Or is this destined to
+
+45:54.560 --> 45:55.980
+remain a niche ideological
+
+45:55.980 --> 45:58.120
+tool for privacy nerds
+
+45:58.120 --> 45:58.920
+and cryptographers?
+
+45:58.920 --> 46:00.580
+The historical reality of
+
+46:00.580 --> 46:01.920
+technology is that open
+
+46:01.920 --> 46:03.740
+protocols rarely kill
+
+46:03.740 --> 46:04.700
+entrenched platforms
+
+46:04.700 --> 46:05.060
+overnight.
+
+46:05.920 --> 46:07.060
+But what revision-native
+
+46:07.060 --> 46:08.920
+media does is profoundly
+
+46:08.920 --> 46:10.340
+alter the balance of power
+
+46:10.340 --> 46:12.160
+by reducing the cost of
+
+46:12.160 --> 46:13.740
+exit to near absolute zero.
+
+46:13.960 --> 46:15.040
+The cost of exit?
+
+46:15.120 --> 46:15.340
+Yes.
+
+46:15.960 --> 46:16.920
+Historically, digital
+
+46:16.920 --> 46:18.020
+platforms follow a
+
+46:18.020 --> 46:19.060
+predictable life cycle.
+
+46:19.560 --> 46:20.780
+They start out generous to
+
+46:20.780 --> 46:22.340
+attract users and once
+
+46:22.340 --> 46:23.240
+they achieve monopoly
+
+46:23.240 --> 46:24.260
+power, they become
+
+46:24.260 --> 46:24.640
+abusive.
+
+46:25.280 --> 46:26.180
+They increase the ad
+
+46:26.180 --> 46:27.280
+load, they squeeze
+
+46:27.280 --> 46:28.720
+creators' revenue, and
+
+46:28.720 --> 46:29.480
+they manipulate the
+
+46:29.480 --> 46:30.760
+algorithm because they
+
+46:30.760 --> 46:31.720
+know you cannot leave.
+
+46:31.960 --> 46:32.560
+Right, because everything
+
+46:32.560 --> 46:33.340
+is tied to them.
+
+46:33.680 --> 46:34.560
+Your audience is trapped
+
+46:34.560 --> 46:35.240
+in their database.
+
+46:35.760 --> 46:37.020
+Your citations are trapped
+
+46:37.020 --> 46:37.820
+on their URLs.
+
+46:38.480 --> 46:39.540
+The switching costs are
+
+46:39.540 --> 46:40.880
+too agonizingly high.
+
+46:41.100 --> 46:41.960
+But under this
+
+46:41.960 --> 46:43.560
+architecture, leaving is
+
+46:43.560 --> 46:44.500
+as simple as copying
+
+46:44.500 --> 46:45.960
+your cryptographic keys to
+
+46:45.960 --> 46:46.800
+a new server directory.
+
+46:46.880 --> 46:47.200
+Exactly.
+
+46:48.060 --> 46:49.640
+When the cost of exit is
+
+46:49.640 --> 46:50.700
+zero, platform
+
+46:50.700 --> 46:51.460
+platforms are forced to
+
+46:51.460 --> 46:51.740
+behave.
+
+46:52.240 --> 46:53.340
+They actually have to
+
+46:53.340 --> 46:54.240
+compete on providing
+
+46:54.240 --> 46:55.420
+superior infrastructure,
+
+46:56.160 --> 46:57.560
+faster bandwidth, better
+
+46:57.560 --> 46:59.260
+compression, more elegant
+
+46:59.260 --> 47:01.500
+discovery interfaces, rather
+
+47:01.500 --> 47:02.600
+than competing on how
+
+47:02.600 --> 47:03.920
+effectively they can hold
+
+47:03.920 --> 47:05.200
+your digital life hostage.
+
+47:05.580 --> 47:06.780
+It's a massive paradigm
+
+47:06.780 --> 47:07.120
+shift.
+
+47:07.640 --> 47:08.800
+We are moving from a world
+
+47:08.800 --> 47:10.200
+where video is viewed as
+
+47:10.200 --> 47:12.220
+a finished, fused file owned
+
+47:12.220 --> 47:14.180
+by a corporate platform to a
+
+47:14.180 --> 47:15.180
+world where video is a
+
+47:15.180 --> 47:16.560
+fluid, mathematically
+
+47:16.560 --> 47:18.320
+verifiable history owned
+
+47:18.320 --> 47:19.560
+permanently by the creator
+
+47:19.560 --> 47:21.500
+and controlled granularly by
+
+47:21.500 --> 47:21.940
+the viewer.
+
+47:22.520 --> 47:23.680
+It is the difference between
+
+47:23.680 --> 47:25.460
+staring at a static painting
+
+47:25.460 --> 47:26.700
+in a corporate museum where
+
+47:26.700 --> 47:27.740
+you aren't even allowed to
+
+47:27.740 --> 47:29.160
+touch the frame versus
+
+47:29.160 --> 47:30.760
+participating in a living,
+
+47:31.040 --> 47:32.520
+collaborative ecosystem where
+
+47:32.520 --> 47:34.140
+the history of every single
+
+47:34.140 --> 47:35.200
+brushstroke is completely
+
+47:35.200 --> 47:36.740
+transparent and you are
+
+47:36.740 --> 47:37.740
+empowered to bring your own
+
+47:37.740 --> 47:39.040
+lighting to view it.
+
+47:39.380 --> 47:40.440
+It really forces you to
+
+47:40.440 --> 47:41.660
+evaluate how much of our
+
+47:41.660 --> 47:43.680
+daily digital life is simply
+
+47:43.680 --> 47:45.540
+rented from platforms that
+
+47:45.540 --> 47:46.640
+could completely change the
+
+47:46.640 --> 47:48.320
+rules or the algorithm or the
+
+47:48.320 --> 47:49.300
+business model tomorrow.
+
+47:49.600 --> 47:51.040
+We are building our entire
+
+47:51.040 --> 47:52.600
+cultural history on rented
+
+47:52.600 --> 47:55.460
+land with leased bricks and
+
+47:55.460 --> 47:56.840
+this specification is finally
+
+47:56.840 --> 47:58.440
+offering a structural mechanism
+
+47:58.440 --> 47:59.380
+to own the bricks.
+
+48:00.100 --> 48:01.260
+Truly owning them, yes.
+
+48:01.600 --> 48:02.700
+I want to leave you, our
+
+48:02.700 --> 48:04.020
+listener, with a final
+
+48:04.020 --> 48:05.180
+provocative thought to
+
+48:05.180 --> 48:06.420
+ponder, something that really
+
+48:06.420 --> 48:07.960
+struck me after spending hours
+
+48:07.960 --> 48:09.240
+digesting this architecture.
+
+48:09.920 --> 48:11.640
+If every piece of media we
+
+48:11.640 --> 48:13.020
+consume becomes infinitely
+
+48:13.020 --> 48:15.560
+revisionable, if the first draft
+
+48:15.560 --> 48:17.060
+of history is constantly being
+
+48:17.060 --> 48:18.620
+polished, fact-checked,
+
+48:18.740 --> 48:20.260
+corrected, and seamlessly
+
+48:20.260 --> 48:21.560
+updated by creators and
+
+48:21.560 --> 48:23.600
+crowdsourced proposals, what
+
+48:23.600 --> 48:24.520
+happens to our collective
+
+48:24.520 --> 48:24.880
+memory?
+
+48:25.920 --> 48:27.220
+If the media technically never
+
+48:27.220 --> 48:29.040
+forgets, but is always in a
+
+48:29.040 --> 48:30.260
+state of flux and improvement,
+
+48:30.940 --> 48:32.520
+how will we culturally remember
+
+48:32.520 --> 48:34.440
+what was actually said in the
+
+48:34.440 --> 48:36.060
+heat of the messy, unedited
+
+48:36.060 --> 48:36.440
+moment?
+
+48:36.960 --> 48:38.600
+A fascinating paradox regarding
+
+48:38.600 --> 48:40.340
+the nature of truth and memory
+
+48:40.340 --> 48:41.140
+to leave them with.
+
+48:41.560 --> 48:43.100
+Thank you so much for joining us on
+
+48:43.100 --> 48:44.720
+this deep dive into revision
+
+48:44.720 --> 48:45.420
+native media.
+
+48:46.180 --> 48:47.080
+Keep questioning the
+
+48:47.080 --> 48:48.120
+architecture around here.
+

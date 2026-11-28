@@ -1,0 +1,145 @@
+{
+ "expect": {
+  "parts": [
+   {
+    "candidates": [
+     "l"
+    ],
+    "from": [
+     "0",
+     "1"
+    ],
+    "to": [
+     "13",
+     "2"
+    ]
+   },
+   {
+    "candidates": [],
+    "from": [
+     "13",
+     "2"
+    ],
+    "to": [
+     "10",
+     "1"
+    ]
+   }
+  ],
+  "sample_coverage": [
+   "13",
+   "20"
+  ],
+  "summary": "Fragmented"
+ },
+ "input": {
+  "reference": {
+   "parts": [
+    {
+     "asset": "a",
+     "end": 10,
+     "occurrence": "k",
+     "passage": "P",
+     "position": 0
+    }
+   ],
+   "revision": "r1"
+  },
+  "target": "r2",
+  "world": {
+   "assets": {
+    "a": 100,
+    "b": 100,
+    "c": 100
+   },
+   "derivations": {
+    "d": {
+     "from": "a",
+     "segments": [
+      [
+       [
+        0,
+        10
+       ],
+       [
+        "1/4",
+        "61/4"
+       ]
+      ]
+     ],
+     "to": "b"
+    }
+   },
+   "revisions": {
+    "r1": {
+     "derivations": [],
+     "lineage": {},
+     "occurrences": {
+      "k": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        10
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [],
+     "passages": {
+      "P": [
+       "k"
+      ]
+     },
+     "work": "w"
+    },
+    "r2": {
+     "derivations": [
+      "d"
+     ],
+     "lineage": {
+      "r1": {
+       "edges": [
+        [
+         "P",
+         "P",
+         "derived"
+        ]
+       ],
+       "occurrences": [
+        [
+         "k",
+         "l"
+        ]
+       ]
+      }
+     },
+     "occurrences": {
+      "l": {
+       "asset": "b",
+       "role": "narration",
+       "source": [
+        0,
+        10
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [
+      "r1"
+     ],
+     "passages": {
+      "P": [
+       "l"
+      ]
+     },
+     "work": "w"
+    }
+   }
+  }
+ },
+ "kind": "interval",
+ "name": "fractional-boundary"
+}

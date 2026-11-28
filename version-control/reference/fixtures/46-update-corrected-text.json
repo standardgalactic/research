@@ -1,0 +1,56 @@
+{
+ "expect": true,
+ "input": {
+  "grant": {
+   "resource": "w",
+   "update_classes": [
+    "media",
+    "treatment",
+    "text",
+    "constitutive"
+   ]
+  },
+  "revisions": {
+   "r1": {
+    "occurrences": {
+     "k": {
+      "asset": "a",
+      "role": "narration",
+      "source": [
+       0,
+       100
+      ],
+      "start": 0,
+      "text": [
+       "teh"
+      ],
+      "track": "main"
+     }
+    },
+    "parents": []
+   },
+   "r2": {
+    "occurrences": {
+     "k": {
+      "asset": "a",
+      "role": "narration",
+      "source": [
+       0,
+       100
+      ],
+      "start": 0,
+      "text": [
+       "the"
+      ],
+      "track": "main"
+     }
+    },
+    "parents": [
+     "r1"
+    ]
+   }
+  }
+ },
+ "kind": "update",
+ "name": "update-corrected-text"
+}

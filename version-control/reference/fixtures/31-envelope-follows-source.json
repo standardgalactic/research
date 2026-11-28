@@ -1,0 +1,78 @@
+{
+ "expect": [
+  false,
+  true,
+  true
+ ],
+ "input": {
+  "events": [
+   {
+    "asset": "a",
+    "gain_db": 0,
+    "object": "k",
+    "operation": "play",
+    "region": "main",
+    "resource": "w",
+    "role": "narration",
+    "source": [
+     100,
+     200
+    ],
+    "start": 900
+   },
+   {
+    "asset": "a",
+    "gain_db": -30,
+    "object": "k",
+    "operation": "play",
+    "region": "main",
+    "resource": "w",
+    "role": "narration",
+    "source": [
+     100,
+     200
+    ],
+    "start": 900
+   },
+   {
+    "asset": "a",
+    "gain_db": 0,
+    "object": "k",
+    "operation": "play",
+    "region": "main",
+    "resource": "w",
+    "role": "narration",
+    "source": [
+     0,
+     100
+    ],
+    "start": 100
+   }
+  ],
+  "grants": [
+   {
+    "capabilities": [
+     [
+      "narration",
+      "play",
+      "main"
+     ]
+    ],
+    "resource": "w"
+   }
+  ],
+  "restrictions": [
+   {
+    "asset": "a",
+    "gain_db": -30,
+    "kind": "attenuate",
+    "source": [
+     100,
+     200
+    ]
+   }
+  ]
+ },
+ "kind": "permitted",
+ "name": "envelope-follows-source"
+}

@@ -1,0 +1,39 @@
+{
+ "expect": false,
+ "input": {
+  "controller": true,
+  "event": {
+   "asset": "a",
+   "gain_db": 0,
+   "object": "k",
+   "operation": "play",
+   "paid": true,
+   "region": "main",
+   "resource": "w",
+   "role": "narration",
+   "source": [
+    0,
+    100
+   ]
+  },
+  "grants": [
+   {
+    "capabilities": [
+     [
+      "narration",
+      "play",
+      "main"
+     ]
+    ],
+    "resource": "w"
+   }
+  ],
+  "restrictions": [
+   {
+    "kind": "exclude-paid"
+   }
+  ]
+ },
+ "kind": "remote",
+ "name": "controller-cannot-override"
+}

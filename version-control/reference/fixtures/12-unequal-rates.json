@@ -1,0 +1,117 @@
+{
+ "expect": {
+  "coherent_selections": 0,
+  "duration_coverage": [
+   "1",
+   "2"
+  ],
+  "sample_coverage": [
+   "6",
+   "7"
+  ],
+  "summary": "Fragmented"
+ },
+ "input": {
+  "reference": {
+   "parts": [
+    {
+     "asset": "a",
+     "end": 48000,
+     "occurrence": "k",
+     "passage": "P",
+     "position": 0
+    },
+    {
+     "asset": "b",
+     "end": 8000,
+     "occurrence": "m",
+     "passage": "P",
+     "position": 0
+    }
+   ],
+   "revision": "r1"
+  },
+  "target": "r2",
+  "world": {
+   "assets": {
+    "a": 48000,
+    "b": 8000
+   },
+   "derivations": {},
+   "revisions": {
+    "r1": {
+     "derivations": [],
+     "lineage": {},
+     "occurrences": {
+      "k": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        48000
+       ],
+       "start": 0,
+       "track": "main"
+      },
+      "m": {
+       "asset": "b",
+       "role": "narration",
+       "source": [
+        0,
+        8000
+       ],
+       "start": 1,
+       "track": "main"
+      }
+     },
+     "parents": [],
+     "passages": {
+      "P": [
+       "k",
+       "m"
+      ]
+     },
+     "work": "w"
+    },
+    "r2": {
+     "derivations": [],
+     "lineage": {
+      "r1": {
+       "edges": [
+        [
+         "P",
+         "P",
+         "preserved"
+        ]
+       ],
+       "occurrences": []
+      }
+     },
+     "occurrences": {
+      "k": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        48000
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [
+      "r1"
+     ],
+     "passages": {
+      "P": [
+       "k"
+      ]
+     },
+     "work": "w"
+    }
+   }
+  }
+ },
+ "kind": "interval",
+ "name": "unequal-rates"
+}

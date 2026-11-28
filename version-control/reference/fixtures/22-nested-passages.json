@@ -1,0 +1,136 @@
+{
+ "expect": {
+  "candidates": [
+   {
+    "attributes": [
+     "context",
+     "occurrence",
+     "source"
+    ],
+    "derivations": [
+     []
+    ],
+    "occurrence": "s",
+    "position": [
+     "200",
+     "1"
+    ]
+   }
+  ],
+  "descendants": [
+   "Sentence"
+  ],
+  "summary": "Continued"
+ },
+ "input": {
+  "reference": {
+   "asset": "a",
+   "occurrence": "s",
+   "passage": "Sentence",
+   "position": 200,
+   "revision": "r1"
+  },
+  "target": "r2",
+  "world": {
+   "assets": {
+    "a": 100,
+    "b": 100,
+    "c": 100,
+    "d": 100,
+    "z": 100
+   },
+   "derivations": {},
+   "revisions": {
+    "r1": {
+     "derivations": [],
+     "lineage": {},
+     "occurrences": {
+      "s": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        500
+       ],
+       "start": 20,
+       "track": "main"
+      },
+      "t": {
+       "asset": "b",
+       "role": "narration",
+       "source": [
+        0,
+        4000
+       ],
+       "start": 25,
+       "track": "main"
+      }
+     },
+     "parents": [],
+     "passages": {
+      "Section": [
+       "s",
+       "t"
+      ],
+      "Sentence": [
+       "s"
+      ]
+     },
+     "work": "w"
+    },
+    "r2": {
+     "derivations": [],
+     "lineage": {
+      "r1": {
+       "edges": [
+        [
+         "Sentence",
+         "Sentence",
+         "preserved"
+        ]
+       ],
+       "occurrences": []
+      }
+     },
+     "occurrences": {
+      "s": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        500
+       ],
+       "start": 20,
+       "track": "main"
+      },
+      "t": {
+       "asset": "b",
+       "role": "narration",
+       "source": [
+        0,
+        3000
+       ],
+       "start": 25,
+       "track": "main"
+      }
+     },
+     "parents": [
+      "r1"
+     ],
+     "passages": {
+      "Section": [
+       "s",
+       "t"
+      ],
+      "Sentence": [
+       "s"
+      ]
+     },
+     "work": "w"
+    }
+   }
+  }
+ },
+ "kind": "resolve",
+ "name": "nested-passages"
+}

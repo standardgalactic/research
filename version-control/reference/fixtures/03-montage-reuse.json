@@ -1,0 +1,101 @@
+{
+ "expect": {
+  "candidates": [
+   {
+    "attributes": [
+     "source"
+    ],
+    "derivations": [
+     []
+    ],
+    "occurrence": "m",
+    "position": [
+     "500",
+     "1"
+    ]
+   }
+  ],
+  "descendants": [],
+  "ended_at": [
+   "r2"
+  ],
+  "summary": "Rediscovered"
+ },
+ "input": {
+  "reference": {
+   "asset": "a",
+   "occurrence": "k",
+   "passage": "P",
+   "position": 500,
+   "revision": "r1"
+  },
+  "target": "r2",
+  "world": {
+   "assets": {
+    "a": 100,
+    "b": 100,
+    "c": 100,
+    "d": 100,
+    "z": 100
+   },
+   "derivations": {},
+   "revisions": {
+    "r1": {
+     "derivations": [],
+     "lineage": {},
+     "occurrences": {
+      "k": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        3000
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [],
+     "passages": {
+      "P": [
+       "k"
+      ]
+     },
+     "work": "w"
+    },
+    "r2": {
+     "derivations": [],
+     "lineage": {
+      "r1": {
+       "edges": [],
+       "occurrences": []
+      }
+     },
+     "occurrences": {
+      "m": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        400,
+        600
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [
+      "r1"
+     ],
+     "passages": {
+      "M": [
+       "m"
+      ]
+     },
+     "work": "w"
+    }
+   }
+  }
+ },
+ "kind": "resolve",
+ "name": "montage-reuse"
+}

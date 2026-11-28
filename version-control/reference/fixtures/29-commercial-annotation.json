@@ -1,0 +1,12 @@
+{
+ "expect": false,
+ "input": {
+  "attributes": [
+   "source",
+   "occurrence"
+  ],
+  "basis": "function"
+ },
+ "kind": "migrate",
+ "name": "commercial-annotation"
+}

@@ -1,0 +1,27 @@
+{
+ "expect": "reinstatement",
+ "input": {
+  "current": "r2",
+  "new": "r1",
+  "revisions": {
+   "r1": {
+    "composition": "X",
+    "parents": []
+   },
+   "r2": {
+    "composition": "Y",
+    "parents": [
+     "r1"
+    ]
+   },
+   "r3": {
+    "composition": "X",
+    "parents": [
+     "r2"
+    ]
+   }
+  }
+ },
+ "kind": "head",
+ "name": "backwards-to-ancestor"
+}

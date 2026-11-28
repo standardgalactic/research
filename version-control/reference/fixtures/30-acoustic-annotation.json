@@ -1,0 +1,11 @@
+{
+ "expect": true,
+ "input": {
+  "attributes": [
+   "source"
+  ],
+  "basis": "acoustic"
+ },
+ "kind": "migrate",
+ "name": "acoustic-annotation"
+}

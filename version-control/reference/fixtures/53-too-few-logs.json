@@ -1,0 +1,12 @@
+{
+ "expect": "unknown",
+ "input": {
+  "answers": {
+   "L1": 1
+  },
+  "n": 3,
+  "w": 2
+ },
+ "kind": "quorum",
+ "name": "too-few-logs"
+}

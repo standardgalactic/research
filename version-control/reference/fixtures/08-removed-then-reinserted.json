@@ -1,0 +1,131 @@
+{
+ "expect": {
+  "candidates": [
+   {
+    "attributes": [
+     "source"
+    ],
+    "derivations": [
+     []
+    ],
+    "occurrence": "k",
+    "position": [
+     "500",
+     "1"
+    ]
+   }
+  ],
+  "descendants": [],
+  "ended_at": [
+   "mid"
+  ],
+  "summary": "Rediscovered"
+ },
+ "input": {
+  "reference": {
+   "asset": "a",
+   "occurrence": "k",
+   "passage": "P",
+   "position": 500,
+   "revision": "r1"
+  },
+  "target": "r2",
+  "world": {
+   "assets": {
+    "a": 100,
+    "b": 100,
+    "c": 100,
+    "d": 100,
+    "z": 100
+   },
+   "derivations": {},
+   "revisions": {
+    "mid": {
+     "derivations": [],
+     "lineage": {
+      "r1": {
+       "edges": [],
+       "occurrences": []
+      }
+     },
+     "occurrences": {
+      "y": {
+       "asset": "b",
+       "role": "narration",
+       "source": [
+        0,
+        100
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [
+      "r1"
+     ],
+     "passages": {
+      "Y": [
+       "y"
+      ]
+     },
+     "work": "w"
+    },
+    "r1": {
+     "derivations": [],
+     "lineage": {},
+     "occurrences": {
+      "k": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        3000
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [],
+     "passages": {
+      "P": [
+       "k"
+      ]
+     },
+     "work": "w"
+    },
+    "r2": {
+     "derivations": [],
+     "lineage": {
+      "mid": {
+       "edges": [],
+       "occurrences": []
+      }
+     },
+     "occurrences": {
+      "k": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        3000
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [
+      "mid"
+     ],
+     "passages": {
+      "P": [
+       "k"
+      ]
+     },
+     "work": "w"
+    }
+   }
+  }
+ },
+ "kind": "resolve",
+ "name": "removed-then-reinserted"
+}

@@ -1,0 +1,101 @@
+{
+ "expect": {
+  "coherent_selections": 0,
+  "sample_coverage": [
+   "1",
+   "1"
+  ],
+  "summary": "Fragmented"
+ },
+ "input": {
+  "reference": {
+   "parts": [
+    {
+     "asset": "a",
+     "end": 3000,
+     "occurrence": "k",
+     "passage": "P",
+     "position": 0
+    }
+   ],
+   "revision": "r1"
+  },
+  "target": "r2",
+  "world": {
+   "assets": {
+    "a": 100,
+    "b": 100,
+    "c": 100
+   },
+   "derivations": {},
+   "revisions": {
+    "r1": {
+     "derivations": [],
+     "lineage": {},
+     "occurrences": {
+      "k": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        3000
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [],
+     "passages": {
+      "P": [
+       "k"
+      ]
+     },
+     "work": "w"
+    },
+    "r2": {
+     "derivations": [],
+     "lineage": {
+      "r1": {
+       "edges": [],
+       "occurrences": []
+      }
+     },
+     "occurrences": {
+      "x": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        1500,
+        3000
+       ],
+       "start": 0,
+       "track": "main"
+      },
+      "y": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        1500
+       ],
+       "start": 15,
+       "track": "main"
+      }
+     },
+     "parents": [
+      "r1"
+     ],
+     "passages": {
+      "X": [
+       "x",
+       "y"
+      ]
+     },
+     "work": "w"
+    }
+   }
+  }
+ },
+ "kind": "interval",
+ "name": "locally-unique-incoherent"
+}

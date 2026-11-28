@@ -1,0 +1,223 @@
+{
+ "expect": {
+  "candidates": [
+   {
+    "attributes": [
+     "occurrence",
+     "source"
+    ],
+    "derivations": [
+     []
+    ],
+    "occurrence": "c1",
+    "position": [
+     "500",
+     "1"
+    ]
+   }
+  ],
+  "descendants": [
+   "C1",
+   "C2"
+  ],
+  "summary": "Recontextualized"
+ },
+ "input": {
+  "reference": {
+   "asset": "c",
+   "occurrence": "kc",
+   "passage": "C",
+   "position": 500,
+   "revision": "r1"
+  },
+  "target": "r2",
+  "world": {
+   "assets": {
+    "a": 100,
+    "b": 100,
+    "c": 100,
+    "d": 100,
+    "z": 100
+   },
+   "derivations": {},
+   "revisions": {
+    "r1": {
+     "derivations": [],
+     "lineage": {},
+     "occurrences": {
+      "ka": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        2000
+       ],
+       "start": 0,
+       "track": "main"
+      },
+      "kb": {
+       "asset": "b",
+       "role": "narration",
+       "source": [
+        0,
+        2000
+       ],
+       "start": 20,
+       "track": "main"
+      },
+      "kc": {
+       "asset": "c",
+       "role": "narration",
+       "source": [
+        0,
+        2000
+       ],
+       "start": 40,
+       "track": "main"
+      },
+      "kd": {
+       "asset": "d",
+       "role": "narration",
+       "source": [
+        0,
+        2000
+       ],
+       "start": 60,
+       "track": "main"
+      }
+     },
+     "parents": [],
+     "passages": {
+      "A": [
+       "ka"
+      ],
+      "B": [
+       "kb"
+      ],
+      "C": [
+       "kc"
+      ],
+      "D": [
+       "kd"
+      ]
+     },
+     "work": "w"
+    },
+    "r2": {
+     "derivations": [],
+     "lineage": {
+      "r1": {
+       "edges": [
+        [
+         "A",
+         "A",
+         "preserved"
+        ],
+        [
+         "B",
+         "B2",
+         "replaced"
+        ],
+        [
+         "C",
+         "C1",
+         "split"
+        ],
+        [
+         "C",
+         "C2",
+         "split"
+        ]
+       ],
+       "occurrences": [
+        [
+         "kc",
+         "c1"
+        ],
+        [
+         "kc",
+         "c2"
+        ]
+       ]
+      }
+     },
+     "occurrences": {
+      "b2": {
+       "asset": "z",
+       "role": "narration",
+       "source": [
+        500,
+        2500
+       ],
+       "start": 25,
+       "track": "main"
+      },
+      "c1": {
+       "asset": "c",
+       "role": "narration",
+       "source": [
+        0,
+        900
+       ],
+       "start": 45,
+       "track": "main"
+      },
+      "c2": {
+       "asset": "c",
+       "role": "narration",
+       "source": [
+        1100,
+        2000
+       ],
+       "start": 54,
+       "track": "main"
+      },
+      "i": {
+       "asset": "z",
+       "role": "narration",
+       "source": [
+        0,
+        500
+       ],
+       "start": 0,
+       "track": "main"
+      },
+      "ka": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        2000
+       ],
+       "start": 5,
+       "track": "main"
+      }
+     },
+     "parents": [
+      "r1"
+     ],
+     "passages": {
+      "A": [
+       "ka"
+      ],
+      "B2": [
+       "b2"
+      ],
+      "C1": [
+       "c1"
+      ],
+      "C2": [
+       "c2"
+      ],
+      "I": [
+       "i"
+      ]
+     },
+     "work": "w"
+    }
+   }
+  }
+ },
+ "kind": "resolve",
+ "name": "example-split-with-edge"
+}

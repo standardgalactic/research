@@ -1,0 +1,155 @@
+{
+ "expect": {
+  "coherent_selections": 0,
+  "parts": [
+   {
+    "candidates": [
+     "k"
+    ],
+    "from": [
+     "0",
+     "1"
+    ],
+    "to": [
+     "1000",
+     "1"
+    ]
+   },
+   {
+    "candidates": [
+     "k"
+    ],
+    "from": [
+     "1000",
+     "1"
+    ],
+    "to": [
+     "3000",
+     "1"
+    ]
+   }
+  ],
+  "summary": "Fragmented",
+  "witnessed_selections": 0
+ },
+ "input": {
+  "reference": {
+   "parts": [
+    {
+     "asset": "a",
+     "end": 3000,
+     "occurrence": "k",
+     "passage": "P",
+     "position": 0
+    }
+   ],
+   "revision": "r1"
+  },
+  "target": "r2",
+  "world": {
+   "assets": {
+    "a": 100
+   },
+   "derivations": {},
+   "revisions": {
+    "mid": {
+     "derivations": [],
+     "lineage": {
+      "r1": {
+       "edges": [
+        [
+         "P",
+         "P",
+         "preserved"
+        ]
+       ],
+       "occurrences": []
+      }
+     },
+     "occurrences": {
+      "k": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        1000
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [
+      "r1"
+     ],
+     "passages": {
+      "P": [
+       "k"
+      ]
+     },
+     "work": "w"
+    },
+    "r1": {
+     "derivations": [],
+     "lineage": {},
+     "occurrences": {
+      "k": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        3000
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [],
+     "passages": {
+      "P": [
+       "k"
+      ]
+     },
+     "work": "w"
+    },
+    "r2": {
+     "derivations": [],
+     "lineage": {
+      "mid": {
+       "edges": [
+        [
+         "P",
+         "P",
+         "replaced"
+        ]
+       ],
+       "occurrences": []
+      }
+     },
+     "occurrences": {
+      "k": {
+       "asset": "a",
+       "role": "narration",
+       "source": [
+        0,
+        3000
+       ],
+       "start": 0,
+       "track": "main"
+      }
+     },
+     "parents": [
+      "mid"
+     ],
+     "passages": {
+      "P": [
+       "k"
+      ]
+     },
+     "work": "w"
+    }
+   }
+  }
+ },
+ "kind": "interval",
+ "name": "trimmed-then-restored"
+}

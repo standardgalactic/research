@@ -1,5 +1,11 @@
 # Research
 
+[Revision Native Media](https://standardgalactic.github.io/research/version-control/revision-native-media.pdf)
+
+* [The Blueprint for Revision-Native Media](https://standardgalactic.github.io/research/version-control/)
+
+* [What if Video Worked Like Git](https://github.com/standardgalactic/research/blob/main/version-control/what-if-video-worked-like-git.md) — *Blog Post*
+
 [Corporate Authorship and Verification Externalities in Automated Mathematical Research](https://standardgalactic.github.io/research/mathematical-claims.pdf)
 
 * [The Hidden Labor Behind AI Math](https://standardgalactic.github.io/research/audioscope.html)

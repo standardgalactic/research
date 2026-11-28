@@ -1,0 +1,50 @@
+{
+ "expect": false,
+ "input": {
+  "grant": {
+   "resource": "w",
+   "update_classes": [
+    "media",
+    "treatment",
+    "text",
+    "constitutive"
+   ]
+  },
+  "revisions": {
+   "r1": {
+    "occurrences": {
+     "k": {
+      "asset": "a",
+      "role": "narration",
+      "source": [
+       0,
+       100
+      ],
+      "start": 0,
+      "track": "main"
+     }
+    },
+    "parents": []
+   },
+   "r2": {
+    "occurrences": {
+     "k": {
+      "asset": "a",
+      "role": "narration",
+      "source": [
+       0,
+       100
+      ],
+      "start": 0,
+      "track": "overlay"
+     }
+    },
+    "parents": [
+     "r1"
+    ]
+   }
+  }
+ },
+ "kind": "update",
+ "name": "update-new-track"
+}
