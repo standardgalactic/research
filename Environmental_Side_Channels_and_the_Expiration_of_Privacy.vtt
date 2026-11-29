@@ -1,0 +1,2161 @@
+WEBVTT
+
+00:00.000 --> 00:02.880
+Imagine you have a completely blank video file.
+
+00:03.320 --> 00:04.440
+Just totally black, right?
+
+00:04.600 --> 00:06.760
+Exactly. Just dead, uninformative pixels.
+
+00:07.680 --> 00:12.540
+The date is September 8th, and the location is, well, just somewhere in the continental United States.
+
+00:12.960 --> 00:15.940
+You hit play, and visually you get absolutely nothing.
+
+00:16.100 --> 00:18.120
+No street signs, no sunlight, just nothing.
+
+00:18.480 --> 00:18.660
+Right.
+
+00:19.100 --> 00:21.160
+But the only clue you have is the audio.
+
+00:21.340 --> 00:28.660
+It's this faint, like, barely perceptible hum of a propeller aircraft flying somewhere way in the background.
+
+00:28.660 --> 00:30.380
+Which most people would just ignore.
+
+00:30.640 --> 00:31.000
+Exactly.
+
+00:31.600 --> 00:47.340
+But in November 2026, there was this YouTube creator who goes by Colsto, and they took that one completely blank file, analyzed that faint acoustic hum, and pinpointed the exact location of the camera out of a landmass of over 3 million square miles.
+
+00:47.760 --> 00:51.660
+I mean, it is basically the ultimate locked room mystery for the digital age.
+
+00:51.740 --> 00:52.500
+It really is.
+
+00:52.500 --> 00:57.600
+Because we usually think of a security camera recording as this, you know, confined frame.
+
+00:57.600 --> 01:02.180
+Like, the event is either happening inside the borders of the screen, or it just isn't.
+
+01:02.240 --> 01:04.020
+Yeah. If you can't see it, it's not there.
+
+01:04.160 --> 01:08.120
+Right. But this demonstration completely shatters that concept.
+
+01:08.700 --> 01:12.060
+The hum of that airplane was historically just ambient garbage.
+
+01:12.600 --> 01:16.680
+I mean, it's the kind of static a video compression algorithm might literally try to scrub out.
+
+01:17.200 --> 01:20.260
+It meant absolutely nothing to the person who originally set up that camera.
+
+01:21.160 --> 01:22.620
+Welcome to this deep dive.
+
+01:22.800 --> 01:26.560
+Today, we are completely rewiring how you think about the data you create.
+
+01:26.560 --> 01:38.300
+I'm your host, and our exploration today is based on a massive, highly influential November 2026 paper by the independent researcher Flyxion, and it's titled The Retrospective Collapse of Anonymity.
+
+01:38.920 --> 01:42.420
+It's a heavy title, but a brilliant paper. I'm glad to be here to break this down with you.
+
+01:42.500 --> 01:49.340
+Absolutely, because our mission for this deep dive is to really unpack this terrifying yet kind of awe-inspiring reality.
+
+01:49.340 --> 01:57.380
+We're looking at how an unchanged record from the past, like something sitting dormant on a hard drive for years, can suddenly expose our deepest secrets today.
+
+01:57.540 --> 02:02.600
+And it's simply because of new tools and new data that didn't even exist when the recording was made.
+
+02:03.040 --> 02:08.720
+Yeah, the paper essentially describes a structural failure of everything we thought we understood about anonymity.
+
+02:08.820 --> 02:09.040
+Right.
+
+02:09.040 --> 02:16.060
+We are moving from a world where data is a static picture to a world where data is this continuously evolving puzzle.
+
+02:16.680 --> 02:20.640
+Like, privacy is no longer just about the information you actively choose to hide.
+
+02:20.800 --> 02:25.460
+It is entirely about the hidden physical relationships between scattered pieces of data.
+
+02:25.640 --> 02:33.060
+Okay, let's unpack this, because to truly understand how this collapse happens, we have to start with the sheer mechanical ingenuity of Colsto's video.
+
+02:33.320 --> 02:34.860
+Oh, the engineering behind it is incredible.
+
+02:34.860 --> 02:43.160
+Right. We need to look at how a location is literally extracted from background noise, which means diving into the actual physics of the invisible map.
+
+02:43.740 --> 02:49.800
+The creator used the Doppler effect, but they applied it in a way that requires some intense mathematical precision.
+
+02:50.100 --> 02:52.020
+Yeah, it's not just basic high school science here.
+
+02:52.140 --> 02:53.020
+No, not at all.
+
+02:53.660 --> 02:57.980
+When I was looking at the formula that Flyxion details in the paper, you know, the Doppler equation,
+
+02:57.980 --> 03:07.340
+it's formulated as the observed frequency equals the source frequency divided by one plus the radial velocity over the speed of sound.
+
+03:07.580 --> 03:10.000
+Right. Which sounds like alphabet soup to most people.
+
+03:10.160 --> 03:10.480
+Exactly.
+
+03:11.400 --> 03:15.060
+But if we translate that out of textbook physics and into the real world,
+
+03:15.200 --> 03:19.180
+we are basically just looking at the geometry of sound waves getting compressed.
+
+03:19.580 --> 03:21.680
+The geometry is absolutely the key here.
+
+03:21.680 --> 03:25.500
+So, think about when you stand in your backyard and you listen to a plane pass overhead.
+
+03:26.300 --> 03:32.240
+The pitch of the sound you hear at any specific moment, which the equation calls the observed frequency,
+
+03:32.560 --> 03:35.860
+that's not the true pitch the plane's engine is actually making.
+
+03:36.100 --> 03:37.380
+Right, because of the delay.
+
+03:37.800 --> 03:38.180
+Exactly.
+
+03:39.100 --> 03:42.060
+That sound was generated at an earlier moment way up in the sky.
+
+03:42.520 --> 03:46.140
+And because sound takes time to travel through the air, there's a delay.
+
+03:46.820 --> 03:49.520
+During that delay, the aircraft is still moving.
+
+03:49.520 --> 03:53.480
+And the crucial variable there is that radial velocity, right?
+
+03:53.880 --> 03:54.120
+Yes.
+
+03:54.280 --> 03:56.920
+Because the plane isn't just moving across a flat map.
+
+03:57.020 --> 04:00.500
+It's moving relative to your exact position on the ground.
+
+04:00.620 --> 04:05.920
+Like, it's either flying toward you or it's flying away from you along your specific line of sight.
+
+04:06.240 --> 04:09.520
+And that compression of the sound waves creates a highly specific curve.
+
+04:09.820 --> 04:14.340
+As the plane flies toward you, it's essentially chasing its own sound waves.
+
+04:14.880 --> 04:17.360
+It's squishing them together, which raises the frequency.
+
+04:17.660 --> 04:18.600
+It sounds higher pitched.
+
+04:18.600 --> 04:19.000
+Right.
+
+04:19.680 --> 04:24.500
+And as it passes and flies away, those waves get stretched out and the pitch drops.
+
+04:25.200 --> 04:30.520
+The overall size of that frequency fall, like the total difference between a highest pitch and the lowest pitch,
+
+04:30.760 --> 04:32.820
+that's what constrains the speed of the aircraft.
+
+04:33.160 --> 04:38.900
+So a faster plane will produce a much more dramatic total shift in pitch than a slow one.
+
+04:39.100 --> 04:39.580
+Exactly.
+
+04:40.220 --> 04:42.840
+And the shape of the curve tells you how close it got, right?
+
+04:42.840 --> 04:48.420
+If I'm looking at a spectrogram, which is, you know, just a visual graph charting those frequencies over time,
+
+04:48.420 --> 04:55.040
+a plane flying directly over my head will show a really abrupt, steep drop in pitch as it crosses over.
+
+04:55.240 --> 04:56.460
+Yes, right at the zenith.
+
+04:56.700 --> 05:00.860
+But if it's miles away on the horizon, the pitch drops very slowly and gradually.
+
+05:01.220 --> 05:04.300
+Which means the audio file isn't just capturing a sound anymore.
+
+05:04.860 --> 05:07.920
+It is capturing a precise geometric relationship.
+
+05:07.920 --> 05:13.640
+From the shape of that curve on the spectrogram, you can extract the exact speed of the plane relative to the camera
+
+05:13.640 --> 05:16.140
+and the exact distance of its closest approach.
+
+05:16.580 --> 05:17.300
+That's wild.
+
+05:17.620 --> 05:17.940
+It is.
+
+05:18.360 --> 05:23.160
+But as Flyxion notes, one plane provides a pretty limited amount of information.
+
+05:23.400 --> 05:23.680
+Right.
+
+05:23.760 --> 05:25.000
+It doesn't give you a GPS coordinate.
+
+05:25.000 --> 05:25.480
+No.
+
+05:25.980 --> 05:31.500
+If you have the speed and the closest approach distance of just a single flight, you don't get a point on a map.
+
+05:31.840 --> 05:36.740
+You get this wide hyperbola, like a sweeping curve of possible locations on the ground
+
+05:36.740 --> 05:40.360
+where a camera could have experienced that specific Doppler shift.
+
+05:40.720 --> 05:46.560
+So you narrow it down from the whole continent, but you are still looking at like thousands of possibilities along that flight path.
+
+05:46.780 --> 05:47.020
+Thousands.
+
+05:47.440 --> 05:53.160
+Which is why the timeline in the Colsto video is so incredibly specific and why they needed a second plane.
+
+05:53.160 --> 06:00.500
+The creator managed to find a very specific 920 second window in the recording where two separate flyover events occurred.
+
+06:00.880 --> 06:02.140
+Two intersecting hyperbolas.
+
+06:02.400 --> 06:02.680
+Right.
+
+06:02.840 --> 06:09.920
+You take the sweeping curve of possible locations from the first plane and you overlay the curve from the second plane that flew by, what, 15 minutes later?
+
+06:10.400 --> 06:14.700
+And the place where those two lines cross massively reduces the candidate locations.
+
+06:14.980 --> 06:20.060
+But even after finding that intersection, they still had about 70,000 candidate locations.
+
+06:20.080 --> 06:21.160
+That's still a massive number.
+
+06:21.160 --> 06:27.620
+Yeah. 70,000 spots in the U.S. where a camera could have heard those two planes at those specific relative speeds.
+
+06:28.040 --> 06:35.080
+But the mechanism they use to reduce those 70,000 locations down to 15,000 is what I find most fascinating.
+
+06:35.300 --> 06:36.320
+This is the genius part.
+
+06:36.540 --> 06:40.240
+Right. They didn't look for more sound. They used the absolute absence of sound.
+
+06:40.340 --> 06:43.520
+Yeah. The application of negative evidence here is just brilliant.
+
+06:43.520 --> 06:46.580
+And it relies entirely on the completeness of the reference data.
+
+06:47.280 --> 06:53.120
+So, planes use a system called ADS-B, which broadcasts their flight position reports constantly.
+
+06:53.400 --> 06:55.760
+So, it's a public database of where every plane is?
+
+06:56.080 --> 06:56.500
+Exactly.
+
+06:57.080 --> 07:02.840
+It provides an objective historical record of where almost every aircraft was at any given second.
+
+07:02.840 --> 07:11.760
+So, the creator can run a computational simulation for all 70,000 spots if the algorithm looks at candidate location A.
+
+07:12.140 --> 07:21.100
+It can check the ADS-B data and say, okay, during this exact 920-second window, did any other planes fly near location A?
+
+07:21.180 --> 07:21.360
+Right.
+
+07:21.360 --> 07:28.400
+And if the flight data shows, say, a massive cargo plane flew directly over location A at the 500th second mark.
+
+07:28.660 --> 07:34.060
+Then the security camera located at point A would possess the acoustic trace of that cargo plane. It would have to.
+
+07:34.220 --> 07:39.660
+But when the creator looked back at the actual audio file, that third plane just wasn't there.
+
+07:39.840 --> 07:41.540
+The audio was blank at that timestamp.
+
+07:41.700 --> 07:41.900
+Yeah.
+
+07:42.340 --> 07:45.120
+Therefore, location A is mathematically eliminated.
+
+07:45.120 --> 07:49.200
+The absence of a sound becomes hard, irrefutable evidence.
+
+07:49.400 --> 07:56.880
+And by running this negative filter across all 70,000 spots, they knocked out 55,000 false positives.
+
+07:57.380 --> 07:58.680
+That is just mind-blowing.
+
+07:58.980 --> 07:59.360
+It is.
+
+07:59.760 --> 08:01.420
+It leaves 15,000 locations.
+
+08:01.760 --> 08:08.640
+And from there, they scored the modeled acoustic curves of the remaining spots against the actual messy spectrogram from the video.
+
+08:08.980 --> 08:11.780
+And one location scored massively higher than all the rest.
+
+08:12.300 --> 08:13.100
+The camera was found.
+
+08:13.600 --> 08:14.500
+The camera was found.
+
+08:14.500 --> 08:14.800
+Yep.
+
+08:15.120 --> 08:18.060
+But I want to introduce a reality check here.
+
+08:18.180 --> 08:22.380
+Because when I first read this, my immediate thought was about scalability.
+
+08:23.180 --> 08:28.680
+The creator, Colsto, took months of development, massive data files, extensive custom computation.
+
+08:28.680 --> 08:38.060
+And they specifically chose propeller planes because the blade-pass frequency creates a very distinct, readable harmonic signature compared to, like, a jet engine.
+
+08:38.480 --> 08:38.580
+Right.
+
+08:38.860 --> 08:40.980
+A jet is much harder to read acoustically like this.
+
+08:40.980 --> 08:45.380
+So, for you, the listener, is this really a scalable threat?
+
+08:45.820 --> 08:49.660
+Is some algorithm going to geolocate every random video on your phone tomorrow?
+
+08:50.240 --> 08:58.420
+Well, Flyxion addresses the practicality of this by analyzing an independent public report published by a researcher named Bonitz in 2026.
+
+08:59.680 --> 09:06.600
+Bonitz basically wanted to check the underlying physics and test this reconstruction method on simulated worlds to see its actual limits.
+
+09:06.600 --> 09:10.020
+So, testing it with real-world noise.
+
+09:10.340 --> 09:10.780
+Exactly.
+
+09:11.140 --> 09:12.720
+They modeled realistic errors.
+
+09:12.920 --> 09:19.300
+Things like wind shear, temperature variations that actually affect the speed of sound, and slight engine RPM changes.
+
+09:19.300 --> 09:22.960
+The messy, real-world stuff that ruins clean equations.
+
+09:23.520 --> 09:25.660
+So, what did the Bonitz report actually find?
+
+09:26.060 --> 09:30.960
+Bonitz found that with two flyovers, the method is highly effective even with real-world noise.
+
+09:31.240 --> 09:38.160
+They were able to place a simulated observer within 85 to 465 meters in five out of six trials.
+
+09:38.760 --> 09:38.860
+Wow.
+
+09:39.000 --> 09:39.760
+That's pretty close.
+
+09:40.080 --> 09:40.220
+Yeah.
+
+09:40.520 --> 09:43.740
+And in the sixth trial, the error was 830 meters.
+
+09:44.100 --> 09:46.500
+So, with two planes, it absolutely works.
+
+09:46.500 --> 09:56.400
+However, when Bonitz tried the simulation with only a single flyover and then expanded the time window to a full hour, the computational challenge just exploded.
+
+09:56.620 --> 09:57.540
+You got too complex?
+
+09:57.820 --> 09:58.020
+Yeah.
+
+09:58.320 --> 09:59.440
+The method failed entirely.
+
+09:59.900 --> 10:02.540
+It couldn't rank the true flight first in any of the trials.
+
+10:02.540 --> 10:03.060
+Okay.
+
+10:03.240 --> 10:12.280
+So, the takeaway there is that this requires massive computation, highly favorable conditions, and very specific reference data.
+
+10:12.840 --> 10:14.700
+It's a bespoke attack.
+
+10:14.700 --> 10:18.520
+It's not some push-button mass surveillance tool you can buy off the shelf.
+
+10:19.420 --> 10:30.940
+But even if it's bespoke, the philosophical implication is terrifying because the signal, that Doppler curve of the propeller, was physically present in the file from the very millisecond the camera recorded it.
+
+10:31.100 --> 10:31.400
+Right.
+
+10:31.760 --> 10:33.420
+The camera was installed to watch a driveway.
+
+10:34.160 --> 10:36.920
+The aircraft was transmitting its position to avoid mid-air collisions.
+
+10:37.480 --> 10:41.520
+They were doing entirely unrelated jobs, serving entirely unrelated purposes.
+
+10:41.520 --> 10:46.060
+What's fascinating here is that they accidentally collaborated to pinpoint a location.
+
+10:46.740 --> 10:47.860
+The record never changed.
+
+10:48.340 --> 10:52.560
+The audio file was exactly the same in 2026 as it was on the day it was recorded.
+
+10:53.240 --> 10:53.340
+Yeah.
+
+10:53.340 --> 11:01.040
+The physical reality of the event was always trapped in the bits, just waiting for the right external data and the right algorithm to decode it.
+
+11:01.040 --> 11:10.260
+And if an airplane's hum can reveal a location out of thin air, we really have to ask what other invisible fingerprints are baked into our daily records.
+
+11:10.800 --> 11:17.080
+Which leads directly to two organizing concepts that Flyxion introduces as a framework for this whole phenomenon.
+
+11:17.700 --> 11:20.460
+The environmental side channels and later measurements.
+
+11:20.460 --> 11:21.060
+Yes.
+
+11:21.460 --> 11:26.760
+Let's ground those terms because they are essential for understanding how our data travels through time.
+
+11:27.380 --> 11:33.040
+An environmental side channel is a trace of the surroundings that a record captures incidentally, right?
+
+11:33.080 --> 11:36.380
+Like completely by accident alongside its intended content.
+
+11:36.600 --> 11:36.740
+Yeah.
+
+11:36.800 --> 11:42.540
+And it permits an inference only when you compare it with a model or with data external to the record.
+
+11:42.540 --> 11:46.180
+So the aircraft noise is the perfect environmental side channel.
+
+11:46.440 --> 11:53.340
+The camera intended to capture the visual of the porch, but incidentally, it captured the acoustic trace of the sky above it.
+
+11:53.540 --> 11:53.840
+Exactly.
+
+11:54.520 --> 11:57.240
+And a later measurement is the extraction technique.
+
+11:58.100 --> 12:04.100
+It's a quantity derived from an existing record using a method that practically didn't even exist when the record was made.
+
+12:04.280 --> 12:04.520
+Right.
+
+12:04.520 --> 12:12.580
+So applying that Doppler analysis against ADS-B flight databases in 2026 to a recording from years earlier, that is a later measurement.
+
+12:12.980 --> 12:17.500
+And neither of these concepts requires the recording instrument to actually change.
+
+12:17.640 --> 12:22.440
+Like your phone camera from five years ago doesn't retroactively upgrade its hardware.
+
+12:22.740 --> 12:23.960
+No, it's the exact same file.
+
+12:24.580 --> 12:29.980
+The expansion lies entirely in the repertoire of measurements that an analyst can perform on the output today.
+
+12:30.480 --> 12:34.060
+We are just constantly expanding what can be measured from the past.
+
+12:34.060 --> 12:40.980
+Flyxion gives some examples of these side channels that really highlight how the environment is constantly pulsing through our devices.
+
+12:41.340 --> 12:50.940
+Let's talk about Electrical Network Frequency Analysis, or ENF, because this shows that the power grid is literally leaving a timestamp on almost everything we record.
+
+12:51.540 --> 12:54.080
+Oh, ENF is a highly robust forensic tool.
+
+12:55.200 --> 13:03.460
+So the alternating current power grid, you know, the electricity running through the walls of your house right now, it operates at a nominal frequency.
+
+13:03.460 --> 13:07.100
+Like 60 hertz in the United States or 50 hertz in Europe.
+
+13:07.280 --> 13:07.340
+Right.
+
+13:07.880 --> 13:10.040
+But that frequency is never perfectly stable.
+
+13:11.000 --> 13:21.280
+As demand on the power grid rises and falls throughout the day, like when millions of people turn on their air conditioners or when industrial plants power down, the generators have to adjust.
+
+13:21.820 --> 13:23.280
+And that causes fluctuations.
+
+13:23.660 --> 13:23.900
+Yes.
+
+13:24.320 --> 13:26.800
+It causes the frequency to fluctuate microscopically.
+
+13:26.800 --> 13:31.800
+It might dip to 59.98 hertz and then spike up to 60.02.
+
+13:32.560 --> 13:37.780
+So it's essentially a heartbeat for the power grid, and it's constantly changing second by second.
+
+13:38.340 --> 13:50.700
+And the side channel happens because audio and video equipment plugged into the wall, or honestly even battery-powered equipment placed near electrical wires, will pick up electromagnetic interference from those subtle fluctuations.
+
+13:51.100 --> 13:55.020
+Yeah, that fluctuating frequency just gets baked right into the background hum of the audio recording.
+
+13:55.020 --> 14:03.240
+And forensic experts maintain massive databases that track the actual, real-world fluctuations of the power grid for years.
+
+14:03.480 --> 14:03.600
+Right.
+
+14:03.780 --> 14:14.060
+So by extracting the ENF hum from an audio file and sliding it along the historical database of the power grid's frequency, they can find the exact moment the two waveforms match up perfectly.
+
+14:14.260 --> 14:14.960
+Which is incredible.
+
+14:14.960 --> 14:22.440
+It allows them to authenticate recordings, prove they haven't been spliced or edited, and pinpoint the exact time and date they were made.
+
+14:23.160 --> 14:31.280
+So you could record a completely silent video in your living room, strip all the metadata off the file, change the creation date, and post it anonymously online.
+
+14:31.820 --> 14:38.120
+But the file still secretly contains a microscopic record of the local power grid's fluctuations during that exact hour.
+
+14:38.500 --> 14:40.480
+You inadvertently captured a timestamp.
+
+14:40.780 --> 14:41.160
+We did.
+
+14:41.160 --> 14:51.760
+But audio is only half the battle, because when we look at what Flyxion details about video, specifically Eulerian video magnification, the implications get incredibly intimate.
+
+14:52.300 --> 14:59.340
+Eulerian magnification is a computational technique that just forces us to rethink what a pixel actually contains.
+
+14:59.480 --> 14:59.580
+Yeah.
+
+15:00.020 --> 15:06.860
+It takes a standard video and amplifies minute temporal changes that are completely invisible to the naked human eye.
+
+15:07.240 --> 15:08.280
+Like a heartbeat.
+
+15:08.280 --> 15:08.940
+Exactly.
+
+15:10.060 --> 15:13.180
+When your heart beats, blood rushes into the capillaries in your face.
+
+15:13.800 --> 15:19.660
+This causes an incredibly subtle microscopic change in the way your skin reflects ambient light.
+
+15:20.400 --> 15:26.640
+The RGB values of the pixels covering your face shift infinitesimally with every single pulse.
+
+15:27.020 --> 15:32.700
+If I look at you sitting across from me right now, I can't see your face flashing red with every heartbeat.
+
+15:32.700 --> 15:37.380
+No, the change is way too small for the human visual system to process.
+
+15:38.100 --> 15:48.380
+But a standard digital camera captures the numerical pixel values and Eulerian magnification algorithms use spatial decomposition to isolate the pixels of a person's skin.
+
+15:48.380 --> 15:56.380
+And then mathematically amplify those microscopic color shifts over time until they are visually obvious or mathematically readable.
+
+15:57.020 --> 16:04.420
+They can literally pull a highly accurate medical pulse signal, your heart rate, out of standard compressed video footage.
+
+16:04.940 --> 16:10.560
+It is turning a decade old webcam video into a remote medical monitor retroactively.
+
+16:10.560 --> 16:11.920
+It's insane.
+
+16:12.420 --> 16:18.740
+And if reading a pulse from a pixel is wild, the visual microphone concept Flyxion mentions pushes the boundary even further.
+
+16:18.800 --> 16:24.140
+Yeah, the visual microphone leverages the fact that sound is simply pressure waves traveling through the air.
+
+16:24.660 --> 16:29.040
+When those waves hit objects, they cause those objects to vibrate microscopically.
+
+16:29.260 --> 16:30.940
+Like a glass of water on a desk.
+
+16:31.380 --> 16:31.780
+Exactly.
+
+16:31.980 --> 16:33.200
+Or an empty bag of chips.
+
+16:33.380 --> 16:34.820
+Or the leaf of a house plant.
+
+16:34.820 --> 16:41.680
+So if sound waves hit a plant leaf, the leaf is physically moving in response to the pressure of the voice in the room.
+
+16:41.900 --> 16:42.160
+Yes.
+
+16:42.660 --> 16:52.520
+And if you have a video of that house plant filmed at a high enough frame rate, usually utilizing the rolling shutter effect of modern CMOS sensors to capture thousands of partial frames per second,
+
+16:53.200 --> 16:58.360
+you can use similar magnification algorithms to track the microscopic vibrations of the leaf.
+
+16:58.660 --> 16:58.980
+Wow.
+
+16:58.980 --> 17:05.720
+You can take the physical movement of the leaf, analyze the frequency of the vibration, and translate it back into audio.
+
+17:06.360 --> 17:11.000
+You can reconstruct spoken conversations from a completely silent video of a plant sitting in a room.
+
+17:11.740 --> 17:14.480
+It's almost like buying a beautiful landscape painting, right?
+
+17:14.720 --> 17:21.500
+You hang it up in your house for 30 years because you like the scenery, and then someone comes along with a futuristic biological scanner.
+
+17:21.720 --> 17:21.900
+Right.
+
+17:22.340 --> 17:23.040
+It's a great analogy.
+
+17:23.040 --> 17:32.940
+They scanned the painting and somehow managed to extract the original painter's DNA from a single microscopic skin cell that got trapped in the brushstrokes back in the studio.
+
+17:33.340 --> 17:39.580
+You thought you bought a picture, a visual representation, but you actually bought a biological record.
+
+17:39.900 --> 17:40.160
+Yes.
+
+17:40.680 --> 17:47.560
+The physical structure of the record, the paint, the trapped cell, the pixel, the audio hum, none of that ever changed.
+
+17:47.880 --> 17:50.480
+What changed was the instrumentation applied to it.
+
+17:50.740 --> 17:51.140
+Exactly.
+
+17:51.140 --> 17:57.380
+An inventory of what an archive appears to hold visually does not settle what can actually be learned from it later.
+
+17:58.080 --> 18:01.620
+We are storing artifacts of physical events, not just images.
+
+18:02.060 --> 18:06.640
+I really want you, the listener, to think about the old videos sitting on your phone right now.
+
+18:06.780 --> 18:08.600
+You know, the ones from 5 or 10 years ago.
+
+18:09.400 --> 18:12.520
+Videos of your living room, a street corner, a birthday party.
+
+18:13.680 --> 18:18.920
+What physical realities are trapped in the background pixels and the audio fuzz of those files?
+
+18:19.260 --> 18:19.940
+It's a scary thought.
+
+18:19.940 --> 18:22.720
+You thought you were just saving a memory of your friends laughing.
+
+18:23.540 --> 18:34.580
+But what microscopic vibrations, what power grid fluctuations, what ambient acoustic reflections are sitting in those files just waiting for the algorithms of the 2030s to be able to read them?
+
+18:34.980 --> 18:42.780
+Because if old records contain these unread physical traces, we have to completely redefine our understanding of what it means for data to be anonymous.
+
+18:42.780 --> 18:46.040
+Right. Privacy cannot be a property of a file anymore.
+
+18:46.520 --> 18:47.860
+It has to be a relationship.
+
+18:48.600 --> 18:57.740
+And to understand the math of exposure here, we need to dive into Proposition 1 from Flyxion's paper, which demonstrates the mathematical failure of assessing privacy separately.
+
+18:57.740 --> 19:04.000
+The paper grounds this in a classic problem from information theory involving the XOR logical operation.
+
+19:04.180 --> 19:04.880
+The exclusive OR.
+
+19:05.100 --> 19:08.080
+Right. We are looking at how information combines.
+
+19:08.800 --> 19:10.680
+Let's establish a scenario around a secret.
+
+19:11.000 --> 19:12.340
+We'll call this secret Q.
+
+19:12.840 --> 19:20.560
+It's a discrete attribute a person has a strong interest in withholding, like a location, medical status, or an identity.
+
+19:20.820 --> 19:22.160
+Okay, so Q is the secret.
+
+19:22.160 --> 19:27.020
+And we also have a disclosed record, data set A, like an audio recording.
+
+19:27.500 --> 19:33.100
+And we have an auxiliary body of data, data set B, like the ADS-B flight tracking archive.
+
+19:33.520 --> 19:39.760
+The fundamental question is, how much information do data set A and data set B give us about the secret Q?
+
+19:40.260 --> 19:49.140
+To measure this, information theory uses the concept of mutual information, which calculates the average reduction in uncertainty about a secret when you observe a data set.
+
+19:49.140 --> 20:00.980
+Our intuition, and frankly, the way most privacy regulations operate today, tells us that if data set A is perfectly safe on its own, and data set B is perfectly safe on its own, then you have nothing to worry about.
+
+20:01.480 --> 20:05.300
+Right. If neither data set is a threat individually, they can't be a threat together.
+
+20:05.560 --> 20:06.920
+Zero plus zero equals zero.
+
+20:07.300 --> 20:09.520
+That's how we are taught to assess risk.
+
+20:09.520 --> 20:14.960
+But Flyxion proves this is mathematically false using the XOR logic gate.
+
+20:15.620 --> 20:21.300
+Let's play this out as an interactive thought experiment using coin flips, because I think that helps ground the math.
+
+20:22.040 --> 20:24.780
+Let's say the secret Q is a random coin flip.
+
+20:25.180 --> 20:26.560
+Heads is one, tails is zero.
+
+20:27.220 --> 20:30.980
+Okay, and data set A is another completely independent random coin flip.
+
+20:31.320 --> 20:35.280
+It has absolutely zero physical or logical relationship to the secret Q.
+
+20:35.700 --> 20:35.940
+Right.
+
+20:35.940 --> 20:41.740
+So if I show you the result of data set A, does it tell you anything about whether Q is heads or tails?
+
+20:42.320 --> 20:43.100
+Absolutely not.
+
+20:43.180 --> 20:44.960
+They are totally independent events.
+
+20:45.180 --> 20:48.860
+Knowing data set A reduces my uncertainty about Q by exactly zero.
+
+20:49.140 --> 20:50.440
+The mutual information is zero.
+
+20:51.020 --> 20:51.520
+Exactly.
+
+20:51.880 --> 20:53.860
+Now we introduce data set B.
+
+20:54.520 --> 21:00.920
+We create data set B by combining data set A and the secret Q using the XOR rule.
+
+21:01.300 --> 21:01.820
+Okay.
+
+21:01.820 --> 21:09.640
+The XOR rule dictates that if A and Q are the same, so both heads or both tails, data set B is zero.
+
+21:10.240 --> 21:12.940
+If A and Q are different, data set B is one.
+
+21:13.500 --> 21:21.140
+Because data set A and the secret Q are both perfectly random, data set B also ends up looking like a completely random coin flip.
+
+21:21.260 --> 21:21.520
+Yes.
+
+21:21.520 --> 21:25.940
+It is equally likely to be zero or one, regardless of what Q actually is.
+
+21:26.360 --> 21:32.240
+So if you just hand me data set B in isolation and ask me to guess the secret Q, I still have no idea.
+
+21:32.680 --> 21:34.360
+Data set B looks entirely random.
+
+21:34.600 --> 21:37.180
+So your uncertainty about Q is still not reduced.
+
+21:38.080 --> 21:41.480
+The mutual information of B alone is also zero.
+
+21:41.480 --> 21:42.120
+Right.
+
+21:42.460 --> 21:49.660
+But the crux of the chain rule in information theory is that information about a secret provided by two data sets must be assessed together.
+
+21:50.040 --> 21:57.700
+If you possess data set A and you also possess data set B, you can perfectly reverse the XOR operation.
+
+21:58.500 --> 22:01.320
+You simply XOR data set A and data set B together.
+
+22:01.980 --> 22:05.100
+And the result is exactly the secret Q.
+
+22:05.520 --> 22:06.000
+Wow.
+
+22:06.000 --> 22:09.840
+Data set A told you zero, data set B told you zero.
+
+22:10.180 --> 22:13.560
+Together, they give you 100% of the information.
+
+22:13.860 --> 22:15.260
+They completely reveal the secret.
+
+22:15.800 --> 22:18.520
+Zero plus zero equals everything.
+
+22:19.220 --> 22:22.040
+The whole is infinitely greater than the sum of its parts.
+
+22:22.200 --> 22:22.580
+Exactly.
+
+22:22.580 --> 22:29.020
+Which proves that a privacy test that inspects data sets individually will falsely certify them as safe.
+
+22:29.600 --> 22:32.920
+The anonymity of a data set is entirely relative.
+
+22:32.920 --> 22:38.660
+It is relative to the computational budget and the auxiliary data available at that specific time.
+
+22:39.180 --> 22:40.920
+Flyxion calls this Proposition 3.
+
+22:41.620 --> 22:43.400
+The non-persistence of anonymity.
+
+22:44.020 --> 22:52.420
+A record that is completely anonymous today, stripped of all identifying metadata and deemed perfectly safe by regulators, can cease to be anonymous tomorrow.
+
+22:52.940 --> 22:54.840
+Not because the record was altered or hacked.
+
+22:55.120 --> 22:55.340
+No.
+
+22:55.780 --> 22:59.160
+Simply because data set B was published somewhere else on the internet.
+
+22:59.160 --> 23:07.360
+But wait, if an algorithm takes these two seemingly useless data sets and perfectly reverses the logic to figure out my secret location,
+
+23:07.700 --> 23:12.000
+it almost feels like the algorithm is, well, creating new information about me.
+
+23:12.100 --> 23:15.880
+Like, is the AI hallucinating a truth into existence?
+
+23:16.380 --> 23:21.100
+That is a very common misconception, especially as machine learning models become more opaque.
+
+23:21.100 --> 23:26.180
+But Flyxion uses a fundamental rule of information theory to correct this.
+
+23:26.840 --> 23:28.960
+The data processing inequality.
+
+23:29.740 --> 23:31.020
+Okay, what does that state?
+
+23:31.800 --> 23:38.720
+This theorem states that an algorithm, no matter how advanced, cannot generate new information out of thin air.
+
+23:39.380 --> 23:45.920
+A function applied to the available data cannot exceed the mutual information contained within the data itself.
+
+23:45.920 --> 23:49.880
+So, the algorithm isn't a magician pulling a rabbit out of a hat.
+
+23:50.100 --> 23:52.360
+It's just a key turning a lock.
+
+23:52.480 --> 23:52.840
+Exactly.
+
+23:53.420 --> 23:57.560
+It cannot add information about the secret that is absent from data set A and B combined.
+
+23:58.240 --> 24:05.260
+All an algorithm can do is make information usable that was previously trapped in a form no one could feasibly exploit.
+
+24:05.740 --> 24:10.660
+The data, the physical truth of the event, was always there in the bits.
+
+24:11.340 --> 24:13.620
+The math just finally decoded it.
+
+24:13.620 --> 24:16.480
+So, here's where it gets really interesting.
+
+24:16.960 --> 24:22.200
+Because if we accept that the data is always there, just waiting for future math to unlock it,
+
+24:22.320 --> 24:26.640
+we have to ask why these massive institutions have the data sets in the first place.
+
+24:26.740 --> 24:28.420
+Yeah, that's the multi-billion dollar question.
+
+24:29.120 --> 24:31.800
+It perfectly explains something that has baffled me for years.
+
+24:32.180 --> 24:34.760
+Why companies and governments never delete anything.
+
+24:35.280 --> 24:39.000
+They hoard exabytes of data that seem completely useless right now.
+
+24:39.000 --> 24:43.040
+Blurry background video, muffled audio, fragmented location pings.
+
+24:43.580 --> 24:45.200
+But they know the math is coming.
+
+24:46.000 --> 24:48.260
+The hoarding is mathematically incentivized.
+
+24:48.800 --> 24:55.880
+This moves us into the economic heart of Flyxion's paper, focusing on the concept of inferential option value.
+
+24:55.880 --> 25:05.740
+The realization that future algorithms can unlock past secrets perfectly explains the modern institutional obsession with data retention.
+
+25:06.580 --> 25:11.720
+An institution doesn't need to know what a record will reveal in order to see a reason to keep it.
+
+25:12.240 --> 25:15.260
+The uncertainty itself has immense financial value.
+
+25:15.260 --> 25:19.020
+Because it operates exactly like a financial option on the future.
+
+25:19.880 --> 25:27.720
+Flyxion breaks down the valuation equation that institutions use, whether consciously or unconsciously, when deciding whether to keep a file.
+
+25:28.320 --> 25:31.440
+We can understand the concept without getting bogged down in all the algebra.
+
+25:31.660 --> 25:32.000
+Absolutely.
+
+25:32.000 --> 25:46.780
+The value of keeping a piece of data today is equal to the expected future payoff of analyzing it tomorrow, minus the cost of executing that analysis tomorrow, and then minus the cost of storing the data from today until tomorrow.
+
+25:47.060 --> 25:51.220
+Expected payoff, minus analysis cost, minus storage cost.
+
+25:51.900 --> 25:59.560
+And over the last two decades, the cost of cold storage on servers like AWS has just plummeted to fractions of a cent per gigabyte.
+
+25:59.560 --> 26:01.740
+So the cost of storage is virtually zero.
+
+26:01.940 --> 26:02.140
+Right.
+
+26:02.500 --> 26:05.380
+But the terror lies in the asymmetry of this calculation.
+
+26:06.120 --> 26:12.080
+The equation contains a maximum function, meaning the institution maximizes between zero and the potential profit.
+
+26:12.640 --> 26:16.300
+The institution holding the data only faces the minuscule cost of storage.
+
+26:16.760 --> 26:17.020
+Yeah.
+
+26:17.380 --> 26:25.340
+If a future analysis technique is invented, but it turns out to be unprofitable or useless for their specific goals, they simply choose not to run the analysis.
+
+26:26.040 --> 26:28.560
+Their loss is capped entirely at the cost of the hard drive space.
+
+26:28.560 --> 26:30.700
+They basically buy a lottery ticket for a penny.
+
+26:31.180 --> 26:33.140
+But what about the person in the recording?
+
+26:33.580 --> 26:38.060
+What about you, the listener, whose dormant data is just sitting on that server waiting to be mined?
+
+26:38.660 --> 26:42.440
+This is the critical flaw in the economic model of the digital age.
+
+26:42.940 --> 26:51.540
+The harm to the recorded person, which Flyxion labels as L sub T of A in the math, is completely absent from the institution's calculation.
+
+26:51.880 --> 26:53.040
+They don't factor it in at all.
+
+26:53.040 --> 26:53.440
+No.
+
+26:53.980 --> 27:10.600
+If a future analysis reveals a highly sensitive medical condition, from the Eulerian magnification of a video of your face, and that revelation results in higher insurance premiums or job loss for you, the institution does not factor your harm into their retention decision today.
+
+27:10.600 --> 27:12.880
+They only look at their potential upside.
+
+27:13.300 --> 27:13.560
+Exactly.
+
+27:14.460 --> 27:18.160
+The recorded person absorbs all the risk, but has no right of refusal.
+
+27:18.720 --> 27:20.280
+The subject absorbs the risk.
+
+27:20.560 --> 27:23.160
+The holder absorbs the option value.
+
+27:23.540 --> 27:32.340
+If we connect this to the bigger picture, this answers a foundational question raised by Shoshana Zuboff, the scholar who wrote extensively on surveillance capitalism.
+
+27:32.760 --> 27:33.040
+Right.
+
+27:33.140 --> 27:34.220
+Her work is essential here.
+
+27:34.220 --> 27:38.540
+Zuboff constantly asks, who decides what is derived from data?
+
+27:38.700 --> 27:40.340
+Who actually holds the authority?
+
+27:41.460 --> 27:48.300
+Flyxion's economic model proves that the decision of power isn't made when the algorithm is run in 2030.
+
+27:49.160 --> 27:55.820
+The decision of power is made today, the moment a company decides to pay the server costs to keep a file.
+
+27:55.820 --> 28:05.480
+Because by choosing to retain the data based on inferential option value, they unilaterally seize the right to exploit any future mathematical breakthrough against you.
+
+28:05.960 --> 28:08.760
+It is an indefinite reservation of the right to analyze you.
+
+28:09.220 --> 28:15.380
+But as Flyxion points out, the threat model extends far beyond giant tech institutions hoarding your data on a corporate server.
+
+28:16.100 --> 28:20.520
+Sometimes, the puzzle pieces that break your anonymity come from complete strangers.
+
+28:20.940 --> 28:24.880
+Yeah, this introduces Proposition 4 in the paper, disclosure by others.
+
+28:24.880 --> 28:28.700
+It expands the academic concept of interdependent privacy.
+
+28:29.080 --> 28:31.440
+Let's go back to the aircraft example to see how this works.
+
+28:31.860 --> 28:32.040
+Okay.
+
+28:32.800 --> 28:39.880
+If you have audio of an airplane and you run the Doppler analysis, you only know its relative speed and its distance from the microphone.
+
+28:40.180 --> 28:41.880
+You have a relative geometry.
+
+28:42.380 --> 28:42.660
+Right.
+
+28:42.860 --> 28:45.860
+But a relative geometry isn't an absolute location on a map.
+
+28:45.860 --> 28:55.700
+As Flyxion mentions, if you translate, rotate, or reflect the entire configuration in an idealized model, the predicted sound remains completely unchanged.
+
+28:56.020 --> 28:58.220
+You need something to pin it to the globe.
+
+28:58.880 --> 29:00.520
+You need what the paper calls an anchor.
+
+29:00.800 --> 29:01.040
+Yes.
+
+29:01.900 --> 29:03.580
+Suppose you record a video in your backyard.
+
+29:04.220 --> 29:05.980
+You are incredibly privacy conscious.
+
+29:06.340 --> 29:08.840
+You carefully strip all the EXIF metadata.
+
+29:09.340 --> 29:10.240
+You use a VPN.
+
+29:10.240 --> 29:12.600
+You post it completely anonymously.
+
+29:13.040 --> 29:14.760
+You believe you are perfectly safe.
+
+29:15.280 --> 29:16.140
+You've done everything right.
+
+29:16.860 --> 29:25.040
+But suppose a neighbor down the street records a video of their dog at the exact same time, and they happen to capture the sound of the same airplane passing overhead.
+
+29:25.580 --> 29:27.460
+And the neighbor doesn't care about privacy at all.
+
+29:27.580 --> 29:31.540
+They post the video to social media, and they geotag their exact location.
+
+29:32.080 --> 29:36.120
+Their recording, with its known absolute position, becomes the anchor.
+
+29:36.120 --> 29:46.900
+By comparing the acoustic trace in your anonymous video with the acoustic trace in their geotagged video, an analyst can remove the ambiguity of wind, terrain, and rotation.
+
+29:47.280 --> 29:47.580
+Wow.
+
+29:47.880 --> 29:53.580
+The neighbor's recording locks the shared physical event, the passing airplane, to the absolute globe.
+
+29:54.140 --> 29:58.900
+And by doing so, it secretly locks your anonymous recording to the absolute globe as well.
+
+29:59.580 --> 30:00.820
+Wow, that is so cool.
+
+30:01.180 --> 30:04.000
+It's almost like playing a massive multiplayer game of Sudoku.
+
+30:04.420 --> 30:04.980
+Exactly.
+
+30:04.980 --> 30:09.240
+You have your little square on the board, and you are absolutely determined to keep it blank.
+
+30:10.000 --> 30:11.860
+You have perfect operational security.
+
+30:12.040 --> 30:13.520
+You refuse to write your numbers down.
+
+30:13.760 --> 30:15.060
+But it just doesn't matter.
+
+30:15.700 --> 30:24.600
+Because if everyone around you, your neighbors, strangers on the street, passing cars, if they all fill in their squares, your blank space becomes mathematically obvious.
+
+30:24.820 --> 30:27.460
+The structure of the board dictates what your number has to be.
+
+30:27.920 --> 30:31.400
+Your neighbor's location tag ruins your carefully curated anonymity.
+
+30:31.400 --> 30:35.640
+The blank square is deduced not by examining the square, but by examining everything around it.
+
+30:36.140 --> 30:44.540
+Researchers like Biczók and Chia were writing about interdependent privacy back in 2013, usually in the context of shared contacts or genetic data.
+
+30:44.680 --> 30:44.880
+Right.
+
+30:44.880 --> 30:48.220
+Like if your sibling takes a DNA test, they expose part of your DNA.
+
+30:48.620 --> 30:49.060
+Exactly.
+
+30:49.060 --> 30:53.920
+But environmental traces take interdependent privacy to a much more pervasive level.
+
+30:53.920 --> 30:55.940
+You don't need to share an account with a neighbor.
+
+30:56.260 --> 30:57.360
+You don't need to know them.
+
+30:57.760 --> 30:59.780
+You don't even need to be in their video.
+
+31:00.160 --> 31:04.980
+You only need to have recorded the effects of a common physical event at roughly the same time.
+
+31:04.980 --> 31:09.200
+This is exactly why so much of the privacy advice we hear today feels so hollow.
+
+31:09.820 --> 31:12.860
+We are constantly told that privacy is an individual responsibility.
+
+31:13.300 --> 31:14.300
+Check your privacy settings.
+
+31:14.440 --> 31:15.060
+Don't overshare.
+
+31:15.200 --> 31:16.320
+Turn off location services.
+
+31:16.520 --> 31:17.560
+It's all on the user.
+
+31:17.820 --> 31:23.300
+But what Flyxion is showing us is that individual restraint is mathematically insufficient to protect you.
+
+31:23.300 --> 31:31.160
+Frameworks that blame the user for oversharing fundamentally misunderstand how environmental traces and relational privacy actually work.
+
+31:31.480 --> 31:32.900
+You can do everything right.
+
+31:33.260 --> 31:37.620
+And a stranger walking past your house can expose you just by recording the ambient noise.
+
+31:38.100 --> 31:40.000
+It completely reframes the whole debate.
+
+31:40.500 --> 31:40.940
+It does.
+
+31:41.520 --> 31:46.460
+And if our pasts can be infinitely mined and our anonymity stripped away by our neighbors,
+
+31:46.460 --> 31:53.020
+the implications multiply exponentially when authorities start using this architecture not just to look backward,
+
+31:53.360 --> 31:55.880
+but to try and predict what a person will do in the future.
+
+31:56.400 --> 31:56.660
+Yeah.
+
+31:57.440 --> 31:59.000
+This is where it gets very heavy.
+
+31:59.480 --> 32:02.740
+Now, I want to add a quick caveat for you, the listener.
+
+32:03.420 --> 32:07.480
+Flyxion's paper wades into the highly debated space of predictive policing here.
+
+32:08.100 --> 32:11.700
+And we are strictly looking at the mathematical and sociological models today.
+
+32:11.800 --> 32:14.760
+We are not taking a political stance on law enforcement methodology.
+
+32:14.760 --> 32:17.800
+Right. We are just looking at the math of prediction.
+
+32:18.460 --> 32:18.720
+Exactly.
+
+32:19.380 --> 32:25.540
+But the statistical traps Flyxion outlines are universally applicable to any system trying to forecast human behavior.
+
+32:26.000 --> 32:28.460
+The mathematics here are highly consequential.
+
+32:29.360 --> 32:33.220
+Flyxion draws a very sharp distinction between retrospective geolocation,
+
+32:33.840 --> 32:37.220
+which reconstructs a physical event that actually happened in the past,
+
+32:37.600 --> 32:39.420
+and predictive forecasting.
+
+32:39.800 --> 32:40.200
+Right.
+
+32:40.200 --> 32:46.960
+Because a claim that someone will commit an offense in the future concerns conduct that has not occurred.
+
+32:47.600 --> 32:50.940
+It depends on later circumstances, choices, and random encounters.
+
+32:51.760 --> 32:55.100
+To illustrate the immense difficulty of predicting human lives,
+
+32:55.720 --> 33:00.900
+Flyxion cites a major 2020 study published in the Proceedings of the National Academy of Sciences
+
+33:00.900 --> 33:03.120
+by Salganik and colleagues.
+
+33:03.120 --> 33:06.060
+This was the Fragile Families Challenge, right?
+
+33:06.200 --> 33:06.460
+Yes.
+
+33:06.780 --> 33:09.080
+It was a massive scientific collaboration.
+
+33:09.860 --> 33:16.840
+160 teams of data scientists were given access to incredibly rich longitudinal cohort data.
+
+33:17.380 --> 33:21.040
+Deep, detailed information about thousands of families over 15 years.
+
+33:21.480 --> 33:23.960
+They had thousands of variables on each person.
+
+33:23.960 --> 33:27.440
+The goal was to predict six specific life outcomes.
+
+33:28.060 --> 33:36.180
+Child GPA, child grit, household eviction, material hardship, caregiver layoff, and participation in job training.
+
+33:36.720 --> 33:39.980
+The teams used every advanced machine learning technique available.
+
+33:40.500 --> 33:41.880
+And what was the result?
+
+33:42.160 --> 33:46.400
+The study found that even the absolute best predictive models were highly inaccurate.
+
+33:47.160 --> 33:53.500
+The most complex machine learning algorithms barely improved on a simple, basic, linear regression guess.
+
+33:53.500 --> 33:57.440
+So all that data didn't actually help predict human behavior.
+
+33:57.940 --> 34:01.680
+While the Fragile Families Study didn't test police crime forecasting directly,
+
+34:01.820 --> 34:07.660
+it serves as this massive peer-reviewed warning against the assumption that simply having more data
+
+34:07.660 --> 34:12.840
+and more elaborate algorithms will magically make individual human lives foreseeable.
+
+34:13.100 --> 34:13.480
+Exactly.
+
+34:13.660 --> 34:17.220
+But predictive policing algorithms are deployed in cities all over the world.
+
+34:17.220 --> 34:20.880
+If they aren't actually predicting individual behavior accurately,
+
+34:20.880 --> 34:24.220
+what is the mathematical flaw driving them?
+
+34:24.540 --> 34:28.200
+Flyxion highlights a statistical trap known as the base rate fallacy,
+
+34:28.700 --> 34:30.000
+specifically regarding rarity.
+
+34:30.540 --> 34:32.900
+Let's walk through the math on this because it's crucial.
+
+34:33.300 --> 34:34.440
+Okay. Lay it out for us.
+
+34:34.600 --> 34:39.220
+Suppose you have an algorithm designed to flag individuals who will commit a specific rare act.
+
+34:39.700 --> 34:42.720
+The proportion of the population that will actually commit this act
+
+34:42.720 --> 34:45.180
+is represented by the variable rho.
+
+34:45.180 --> 34:49.180
+Because the act is rare, rho is a very small number.
+
+34:50.040 --> 34:54.920
+Let's say rho is 0.001, meaning 1 in 1,000 people will commit the act.
+
+34:55.460 --> 34:57.340
+Okay. So it's a very small base rate.
+
+34:57.580 --> 34:59.540
+And no algorithm is perfect, right?
+
+34:59.600 --> 35:01.440
+It will have a false positive rate.
+
+35:01.620 --> 35:01.840
+Right.
+
+35:02.280 --> 35:06.440
+Let's give the algorithm the benefit of the doubt and say it correctly leaves innocent people
+
+35:06.440 --> 35:08.440
+unflagged 99% of the time.
+
+35:08.440 --> 35:10.800
+It only has a 1% error rate.
+
+35:11.640 --> 35:16.920
+To a layperson, an algorithm with a 99% specificity rate sounds incredibly accurate.
+
+35:17.320 --> 35:22.120
+But apply that 1% error rate to a population of 100,000 people.
+
+35:23.060 --> 35:31.860
+Out of 100,000 people, the 1 in 1,000 base rate means there are 100 people who will truly commit the act.
+
+35:32.480 --> 35:34.200
+The algorithm flags them.
+
+35:35.100 --> 35:36.100
+Okay. But what about the rest?
+
+35:36.100 --> 35:41.880
+The algorithm also processes the 99,900 innocent people.
+
+35:42.880 --> 35:48.740
+With a 1% false positive rate, it incorrectly flags 999 of them.
+
+35:49.400 --> 35:53.920
+So the system spits out a list of 1,099 flagged individuals.
+
+35:54.360 --> 35:59.780
+100 are true positives and 999 are completely innocent false positives.
+
+36:00.180 --> 36:00.540
+Yes.
+
+36:00.540 --> 36:07.020
+Out of every 11 people the algorithm tells you to investigate, 10 of them are completely innocent.
+
+36:07.020 --> 36:15.640
+The vast, overwhelming majority of people flagged by the system will be innocent, simply because the underlying behavior is rare compared to the false positive rate.
+
+36:16.040 --> 36:16.420
+Exactly.
+
+36:17.540 --> 36:23.300
+A group rate, however well estimated by a machine, does not show which of its members will act.
+
+36:23.300 --> 36:28.000
+And this statistical flaw doesn't just produce bad lists.
+
+36:28.480 --> 36:34.020
+It feeds into what researcher Danielle Ensign described in 2018 as runaway feedback loops.
+
+36:34.020 --> 36:37.080
+Oh, the feedback loops are where the system really breaks down.
+
+36:37.080 --> 36:44.060
+The math actively loops back on itself and self-justifies its own errors based on where investigators focus their attention.
+
+36:44.580 --> 36:53.800
+The loop starts when the algorithm, based on historical data or an algorithmic score, tells police to look closely at a specific neighborhood or a specific group of people.
+
+36:53.800 --> 36:56.520
+Right. The algorithm says, go look over here.
+
+36:56.740 --> 37:00.820
+The police follow the computer's output and go heavily scrutinize that area.
+
+37:01.060 --> 37:06.980
+Now, because they are looking so intensely with the microscope, they inevitably find baseline infractions.
+
+37:07.380 --> 37:09.900
+Minor offenses, broken taillights, loitering.
+
+37:10.140 --> 37:18.000
+These are things that happen everywhere, in every neighborhood, but are only recorded when police are actively present and looking for them.
+
+37:18.000 --> 37:28.580
+And those new records of minor infractions, which were only discovered because the police were sent there by the flawed algorithm, are then fed back into the algorithm's database as fresh data.
+
+37:29.180 --> 37:34.160
+The algorithm processes this new data and effectively says, look at all this crime we found.
+
+37:34.280 --> 37:35.580
+The predictive model was right.
+
+37:35.840 --> 37:37.000
+Yes, it self-validates.
+
+37:37.360 --> 37:42.620
+It then updates its weights and tells the police to go back to the exact same place with even more resources.
+
+37:42.900 --> 37:44.440
+It's a mathematical echo chamber.
+
+37:44.440 --> 37:53.820
+However, Flyxion makes a really interesting distinction here between self-confirming measurement and Robert Merton's concept of a self-fulfilling prophecy.
+
+37:54.960 --> 37:57.560
+Yeah, self-confirming measurement is the loop we just described.
+
+37:58.380 --> 38:00.400
+The actual conduct of the people hasn't changed.
+
+38:00.760 --> 38:03.820
+The underlying rate of baseline infractions is the same everywhere.
+
+38:04.600 --> 38:07.920
+But unequal observation produces unequal records.
+
+38:08.620 --> 38:11.480
+The records falsely confirm the algorithm's bias.
+
+38:12.180 --> 38:13.440
+And Merton's concept is different.
+
+38:13.440 --> 38:18.540
+Yes, Merton's self-fulfilling prophecy is a stronger sociological effect.
+
+38:19.140 --> 38:28.340
+That occurs when the intense surveillance, the repeated stops, and the exclusion actually alter a person's opportunities and change their future behavior for the worse.
+
+38:28.880 --> 38:30.840
+The prophecy creates the reality.
+
+38:30.840 --> 38:32.960
+This raises an important question.
+
+38:33.600 --> 38:44.960
+How does the collapse of anonymity, like the environmental side channels and later measurements we spent the first half of this deep dive talking about, how does that specifically make this predictive policing loop worse?
+
+38:45.620 --> 38:48.700
+Because it arms the feedback loop with retrospective justification.
+
+38:48.700 --> 38:59.180
+If an algorithm flags you as suspicious today, based on a flawed predictive score fueled by the base rate fallacy, investigators don't just watch you going forward.
+
+39:00.140 --> 39:05.340
+Because anonymity is collapsed, they can now retroactively search your entire digital history.
+
+39:05.340 --> 39:09.640
+They can apply new, later measurements to your old archived records.
+
+39:10.440 --> 39:12.860
+They can mine the background noise of your past.
+
+39:13.140 --> 39:19.040
+They can run a Doppler analysis on a security video from three years ago to prove you were near a specific location.
+
+39:19.600 --> 39:26.040
+They can pull apart the acoustic background of your old videos to reconstruct your past associations and find minor acts.
+
+39:26.040 --> 39:32.100
+And they can use those newly discovered historical facts to justify the original algorithmic suspicion.
+
+39:33.200 --> 39:35.420
+But Flyxion argues this is a logical fallacy, right?
+
+39:35.560 --> 39:38.640
+Discoveries made because of a score cannot validate the score.
+
+39:39.100 --> 39:39.520
+Exactly.
+
+39:40.080 --> 39:50.880
+If you only deployed the massive computational resources to search my past because the algorithm flagged me, finding something in my past doesn't mean the algorithm successfully predicted my future.
+
+39:51.340 --> 39:55.920
+It just means you subjected me to a level of scrutiny that you didn't apply to my neighbor.
+
+39:56.040 --> 40:01.940
+The forecast should not supply the individual suspicion needed to reopen a person's entire archive.
+
+40:02.160 --> 40:03.280
+It's a massive overreach.
+
+40:04.020 --> 40:09.640
+If our past can be infinitely mined, if our anonymity can be destroyed by the anchors our neighbors upload,
+
+40:09.940 --> 40:14.220
+and our future falsely predicted by runaway feedback loops fueled by historical hoarding,
+
+40:14.640 --> 40:16.820
+how does society actually fight back?
+
+40:17.100 --> 40:21.680
+Because the old rules of privacy, the idea of just keeping things out of the frame, are clearly dud.
+
+40:21.880 --> 40:23.940
+The old frameworks are completely obsolete.
+
+40:23.940 --> 40:31.400
+To address this, Flyxion points to Shoshana Zuboff's 2026 arguments regarding surveillance capitalism.
+
+40:32.260 --> 40:37.320
+Zuboff argues that our current framework of data protection intervenes way too late in the process.
+
+40:37.780 --> 40:38.100
+How so?
+
+40:38.460 --> 40:46.260
+Current privacy laws generally focus on how data is stored, moved, anonymized, or sold after it has already been collected.
+
+40:46.260 --> 40:51.680
+But Zuboff argues that the critical moment of power is the extraction itself.
+
+40:52.240 --> 40:55.860
+When a company asks for your consent to record a video, you look at the prompt and think,
+
+40:56.200 --> 40:58.140
+okay, I consent to them seeing my face.
+
+40:58.460 --> 41:04.160
+But you cannot possibly consent to a pulse measurement algorithm that hasn't been invented yet.
+
+41:04.440 --> 41:04.820
+Exactly.
+
+41:04.820 --> 41:11.020
+Consent given in view of the evident contents of a recording provides weak, almost meaningless grounds
+
+41:11.020 --> 41:13.480
+for every later use of its hidden structure.
+
+41:13.480 --> 41:18.660
+You can't consent to the futuristic biological scanner reading your DNA from the landscape painting
+
+41:18.660 --> 41:21.360
+because you didn't know the scanner existed when you bought the art.
+
+41:21.660 --> 41:21.780
+Right.
+
+41:22.580 --> 41:28.680
+To solve this, Flyxion's paper proposes Principle 1 as a foundational normative commitment.
+
+41:29.460 --> 41:33.180
+It states simply, capability does not confer permission.
+
+41:33.360 --> 41:33.980
+I love that.
+
+41:33.980 --> 41:40.040
+Just because an institution can extract a fact using new math does not mean they are authorized to do so.
+
+41:40.640 --> 41:42.600
+Technical capability is just physics.
+
+41:43.140 --> 41:45.080
+It is not a moral or legal mandate.
+
+41:45.320 --> 41:45.440
+Right.
+
+41:45.600 --> 41:51.200
+Now, clicking I agree on a terms of service pop-up is treated like a blank check for any future capability.
+
+41:51.880 --> 41:56.580
+To enforce Principle 1, Flyxion argues we have to separate permission into distinct stages.
+
+41:57.280 --> 42:00.560
+The paper details five distinct permissions that must be treated separately.
+
+42:00.840 --> 42:02.500
+The first is acquisition.
+
+42:02.500 --> 42:05.460
+Permission to make or obtain the record in the first place.
+
+42:06.260 --> 42:08.060
+Second is inference.
+
+42:08.560 --> 42:13.500
+Permission to apply a specific method to derive a particular attribute from that record.
+
+42:13.600 --> 42:14.880
+That separation is vital.
+
+42:15.260 --> 42:17.260
+Permission to record my face is acquisition.
+
+42:17.760 --> 42:23.200
+Permission to extract my pulse from that video using Eulerian magnification is inference.
+
+42:23.200 --> 42:26.440
+Those are two totally different legal and ethical boundaries.
+
+42:26.660 --> 42:26.960
+Exactly.
+
+42:26.960 --> 42:29.100
+The third permission is retention.
+
+42:29.260 --> 42:32.160
+Permission to keep the source file or the inferred results.
+
+42:32.960 --> 42:34.100
+Fourth is dissemination.
+
+42:34.460 --> 42:36.020
+Who is allowed to receive this data?
+
+42:36.740 --> 42:40.180
+And fifth, and perhaps most importantly, is consequential action.
+
+42:40.960 --> 42:44.640
+Permission to actually use that inferred data to make a decision affecting the person,
+
+42:44.640 --> 42:48.480
+like surveillance, arrest, denial of insurance, or exclusion.
+
+42:48.480 --> 42:52.700
+So, permission at one stage cannot automatically carry into the next.
+
+42:52.700 --> 42:57.440
+Permission to estimate a location using audio during an emergency search and rescue operation
+
+42:57.440 --> 43:04.040
+does not include permission to retain that location, publish it, or feed it into a predictive policing algorithm.
+
+43:04.040 --> 43:04.740
+Exactly right.
+
+43:05.220 --> 43:07.980
+But how do you actually enforce that institutionally?
+
+43:07.980 --> 43:11.580
+If a police department or a tech giant has the data and the math,
+
+43:11.900 --> 43:15.440
+how do we stop them from just running the inference silently on their own servers?
+
+43:16.040 --> 43:20.240
+Flyxion points to a few institutional controls and legal precedents that can be adapted.
+
+43:20.840 --> 43:25.400
+The paper heavily references the U.S. Supreme Court case Carpenter v. United States.
+
+43:26.000 --> 43:31.080
+In that 2018 case, the court ruled that the government generally requires a warrant
+
+43:31.080 --> 43:33.820
+to access historical cell site location records.
+
+43:34.040 --> 43:36.080
+Because it reveals too much over time.
+
+43:36.200 --> 43:36.360
+Right.
+
+43:36.360 --> 43:41.600
+The court recognized that aggregating historical data paints an intimate portrait of a life
+
+43:41.600 --> 43:47.060
+that requires a higher standard of judicial authorization than just requesting a basic business record.
+
+43:47.900 --> 43:50.780
+So, applying that logic to audio forensics,
+
+43:50.860 --> 43:55.160
+if you want to run a Doppler analysis on a year's worth of security camera footage
+
+43:55.160 --> 43:57.320
+to track someone's historical movements,
+
+43:57.700 --> 44:00.880
+you should need a specific warrant just for the inference,
+
+44:01.140 --> 44:03.740
+not just for obtaining the raw audio file.
+
+44:03.740 --> 44:04.220
+Exactly.
+
+44:05.220 --> 44:07.980
+The paper also discusses the Mosaic Theory,
+
+44:08.380 --> 44:12.540
+which stems from cases like United States v. Jones, regarding GPS tracking.
+
+44:13.500 --> 44:19.320
+It is a legal idea suggesting that courts should assess a sequence of government acts as a whole search,
+
+44:19.680 --> 44:23.040
+rather than just looking at each individual data pool in isolation.
+
+44:23.480 --> 44:24.540
+So, looking at the big picture.
+
+44:24.780 --> 44:25.040
+Right.
+
+44:25.040 --> 44:29.320
+Even though the Mosaic Theory isn't fully settled law across the board,
+
+44:29.320 --> 44:34.280
+the ethical case Flyxion makes is that we must govern combined inferences.
+
+44:34.980 --> 44:39.780
+A series of seemingly harmless data measurements can combine to form an unconstitutional search.
+
+44:39.780 --> 44:42.660
+So, what does this all mean for you, the listener?
+
+44:43.180 --> 44:46.200
+What is the practical takeaway for how we handle data going forward?
+
+44:46.820 --> 44:50.020
+It means that the standard privacy practice of data minimization,
+
+44:50.260 --> 44:53.060
+which usually just means deleting old files after a few years,
+
+44:53.380 --> 44:55.380
+has to evolve drastically.
+
+44:56.380 --> 45:01.220
+Minimization must be applied not just to raw files, but to the facts derived from them.
+
+45:01.220 --> 45:07.020
+Yes, if a search or an inference is authorized, it must be strictly limited in time and area.
+
+45:07.960 --> 45:13.620
+Unrelated results, the side channels that don't pertain to the specific warrant must be discarded immediately.
+
+45:13.780 --> 45:14.840
+They can't just hoard them.
+
+45:15.120 --> 45:15.340
+No.
+
+45:15.820 --> 45:21.300
+And every instance of an algorithm pulling an inference must be logged in a way that an independent reviewer can audit.
+
+45:21.820 --> 45:25.120
+Because if we don't build these firewalls between capability and permission,
+
+45:25.800 --> 45:29.540
+every improvement in mathematical analysis will silently reduce our rights,
+
+45:29.540 --> 45:31.400
+without us even knowing it's happening.
+
+45:32.240 --> 45:36.300
+We have covered a staggering amount of ground today on this deep dive.
+
+45:36.860 --> 45:39.000
+Let's synthesize the journey we just took.
+
+45:39.480 --> 45:43.980
+We started with the locked room mystery of geolocating a single camera
+
+45:43.980 --> 45:49.760
+using nothing but the physical geometry of sound waves, the Doppler effect, and propeller aircraft.
+
+45:50.220 --> 45:51.240
+Which still blows my mind.
+
+45:52.000 --> 45:57.080
+We explored how the environment is constantly baking physical traces into our digital files
+
+45:57.080 --> 46:01.560
+through environmental side channels, like power grid ENF fluctuations
+
+46:01.560 --> 46:06.020
+and the microscopic pixel color shifts of Eulerian magnification.
+
+46:06.700 --> 46:09.340
+We broke down the relational math of privacy,
+
+46:10.000 --> 46:15.140
+proving through the XOR logic gate that two completely harmless, random-looking data sets
+
+46:15.140 --> 46:21.580
+can combine to perfectly expose the secret, rendering the concept of permanent anonymity obsolete.
+
+46:21.580 --> 46:25.100
+We examined the asymmetric economics of data hoarding,
+
+46:25.300 --> 46:29.860
+where institutions keep everything because the inferential option value costs them almost nothing,
+
+46:29.980 --> 46:32.420
+but risks everything for the recorded person.
+
+46:32.860 --> 46:38.400
+We talked about interdependent privacy and how we are all becoming sensors for each other,
+
+46:38.640 --> 46:43.660
+where a neighbor's geotagged video acts as an anchor that destroys your anonymity,
+
+46:44.200 --> 46:47.040
+just like filling in a blank square on a massive Sudoku board.
+
+46:47.040 --> 46:50.840
+We looked at the mathematical flaws of predictive policing,
+
+46:51.220 --> 46:54.900
+specifically how the base rate fallacy creates runaway feedback loops,
+
+46:55.100 --> 47:00.320
+and how retrospective searches of archived data can falsely validate algorithmic bias.
+
+47:01.060 --> 47:04.340
+And finally, we discussed the urgent need to adopt Principle 1,
+
+47:05.020 --> 47:10.220
+separating the physical ability to compute a fact from the legal permission to infer it
+
+47:10.220 --> 47:12.600
+across the five stages of data processing.
+
+47:12.600 --> 47:17.360
+It is a fundamental rewiring of how we must view the digital artifacts we leave behind.
+
+47:17.840 --> 47:20.860
+And I want to leave you with a final, lingering idea to mull over.
+
+47:21.620 --> 47:26.000
+Something that builds directly on the physics and the relational math we've discussed today.
+
+47:26.620 --> 47:28.200
+I think I know where you're going with this.
+
+47:28.920 --> 47:34.680
+If anonymity is no longer a property of a file, but is instead a relationship between records,
+
+47:35.360 --> 47:39.500
+and if those relationships are constantly evolving as computation improves,
+
+47:39.500 --> 47:42.500
+and as your neighbors unknowingly upload new anchors,
+
+47:43.060 --> 47:47.440
+then true privacy in the future might not just require deleting your own files.
+
+47:48.080 --> 47:49.740
+Passive defense is completely dead.
+
+47:50.300 --> 47:53.540
+So what would true privacy actually require?
+
+47:53.860 --> 47:57.180
+It might require actively introducing noise into the environment.
+
+47:57.480 --> 47:59.240
+Think about the mechanisms we discussed.
+
+47:59.860 --> 48:02.060
+If the absence of a sound can identify you,
+
+48:02.360 --> 48:05.620
+and the microscopic vibration of a leaf can transcribe your words,
+
+48:05.840 --> 48:07.100
+you can't just hide.
+
+48:07.280 --> 48:08.400
+You can't just cover the camera.
+
+48:08.400 --> 48:08.960
+No.
+
+48:09.520 --> 48:14.260
+The future of privacy might mean becoming an active participant in acoustic and visual camouflage.
+
+48:15.060 --> 48:19.300
+It might mean carrying devices that subtly emit randomized electromagnetic frequencies
+
+48:19.300 --> 48:21.060
+to disrupt ENF analysis,
+
+48:21.500 --> 48:24.680
+basically polluting the side channel so the timestamp can't be read.
+
+48:24.760 --> 48:25.160
+Wow.
+
+48:25.600 --> 48:29.120
+It might mean wearing materials that scramble the light reflection of your skin
+
+48:29.120 --> 48:31.960
+to defeat the Eulerian magnification of your pulse.
+
+48:32.340 --> 48:34.100
+To maintain anonymity,
+
+48:34.100 --> 48:38.300
+you might have to actively disrupt the environmental side channels of the people around you.
+
+48:39.160 --> 48:43.680
+Broadcasting mathematically calculated noise just to walk down the street unobserved.
+
+48:43.940 --> 48:46.800
+You have to pollute the puzzle so the pieces don't fit together.
+
+48:47.100 --> 48:47.500
+There you go.
+
+48:47.580 --> 48:51.060
+That is a wild and sci-fi and, you know, honestly,
+
+48:51.300 --> 48:55.060
+entirely mathematically logical conclusion to where this technology is heading.
+
+48:55.060 --> 48:57.960
+Thank you so much for joining us on this deep dive,
+
+48:58.100 --> 49:02.020
+and we hope this has completely changed how you look at the data around you.
+
+49:02.740 --> 49:03.980
+We encourage you to, yeah,
+
+49:04.120 --> 49:09.200
+we encourage you to question every seemingly innocent background noise you record from here on out,
+
+49:09.260 --> 49:10.860
+because, as we've learned today,
+
+49:11.520 --> 49:12.600
+the record never changes,
+
+49:12.600 --> 49:16.660
+but its secrets are always waiting for the math to catch up.

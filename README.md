@@ -1,5 +1,13 @@
 # Research
 
+[The Privatization of Existence](https://standardgalactic.github.io/research/privatization-of-existence.pdf)
+
+* [Why Technology Cannot Fix Daily Exhaustion](https://standardgalactic.github.io/research/privatization-of-existence-oscilloscope.html)
+
+[The Retrospective Collapse of Anonymity](https://standardgalactic.github.io/research/retrospective_collapse_of_anonymity.pdf)
+
+* [Environmental Side Channels and the Expiration of Privacy](https://standardgalactic.github.io/research/retrospective-collapse-oscilloscope.html)
+
 [Revision Native Media](https://standardgalactic.github.io/research/version-control/revision-native-media.pdf)
 
 * [The Blueprint for Revision-Native Media](https://standardgalactic.github.io/research/version-control/)
