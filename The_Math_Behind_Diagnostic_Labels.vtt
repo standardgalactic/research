@@ -1,0 +1,3905 @@
+WEBVTT
+
+00:00.000 --> 00:03.460
+You know, you hear this statistic, like, literally everywhere.
+
+00:03.740 --> 00:10.200
+People say autism is 80% genetic, or sometimes you hear 85% or 90%.
+
+00:10.200 --> 00:12.840
+Yeah, it's one of those numbers that just gets passed around constantly.
+
+00:13.180 --> 00:13.420
+Right.
+
+00:14.560 --> 00:18.120
+It's in popular science articles, it gets cited in clinical settings,
+
+00:18.120 --> 00:21.580
+and, I mean, you definitely see it weaponized in online debates.
+
+00:21.760 --> 00:22.360
+Oh, absolutely.
+
+00:22.780 --> 00:24.820
+It carries an immense amount of cultural weight.
+
+00:25.180 --> 00:25.820
+It really does.
+
+00:26.540 --> 00:29.680
+It sounds like this beacon of absolute scientific certainty, you know?
+
+00:29.680 --> 00:32.400
+It gives you the impression that human behavior is as, like,
+
+00:32.720 --> 00:35.540
+solved and mapped out as the blueprint of a house.
+
+00:35.900 --> 00:38.220
+Well, and it's important to acknowledge right out of the gate
+
+00:38.220 --> 00:41.860
+that this number isn't just, you know, pulled out of thin air by somebody with an agenda.
+
+00:42.240 --> 00:43.500
+Yeah, it comes from real data.
+
+00:43.640 --> 00:43.860
+Right.
+
+00:44.000 --> 00:47.500
+It is grounded in massive, rigorous, decades-long studies.
+
+00:48.240 --> 00:51.040
+I mean, we are talking about extensive meta-analyses of twin studies
+
+00:51.040 --> 00:58.080
+that consistently place the heritability of autism spectrum conditions somewhere between 64% and 91%.
+
+00:58.080 --> 01:00.900
+Wow, that's a huge range, but still really high.
+
+01:01.180 --> 01:05.000
+Yeah, and there was this landmark registry study that looked at over 2 million children
+
+01:05.000 --> 01:10.220
+across five different countries, and that reported a median heritability estimate near 81%.
+
+01:10.220 --> 01:14.200
+So the arithmetic happening in those specific data sets is solid.
+
+01:14.200 --> 01:17.480
+But the arithmetic isn't what's on trial today.
+
+01:17.660 --> 01:18.280
+No, not at all.
+
+01:18.360 --> 01:24.420
+What that math actually means, and more importantly, the massive, like, almost invisible assumptions
+
+01:24.420 --> 01:28.460
+we make when we hear that math, that is exactly what we are diving into.
+
+01:28.700 --> 01:33.160
+Because today, we're going to show you how a rather brilliant mathematical study
+
+01:33.160 --> 01:37.480
+tears those everyday assumptions just, well, completely down to the studs.
+
+01:37.480 --> 01:43.540
+Yeah, we are looking at a highly provocative, deeply dense, 2026 paper by an independent
+
+01:43.540 --> 01:45.060
+researcher named Flyxion.
+
+01:45.160 --> 01:45.840
+So dense.
+
+01:46.120 --> 01:46.880
+It really is.
+
+01:46.940 --> 01:52.980
+It's titled, The Heritability of a Definition, Diagnostic Reification, Developmental Neoteny,
+
+01:53.240 --> 01:55.920
+and the Counterfactual Limits of Behavioral Genetics.
+
+01:56.080 --> 01:56.720
+A mouthful.
+
+01:57.140 --> 01:58.240
+To say the least.
+
+01:58.820 --> 02:01.280
+But what this paper does is something we rarely see.
+
+02:01.760 --> 02:03.600
+It doesn't argue about biology.
+
+02:03.600 --> 02:09.160
+It uses pure mathematics and statistical logic to examine the limits of what our current data
+
+02:09.160 --> 02:10.120
+can actually prove.
+
+02:10.900 --> 02:12.440
+Which is why this deep dive is so critical.
+
+02:12.980 --> 02:18.460
+Whether you're a psychology student, a statistician, someone navigating the diagnostic world yourself,
+
+02:18.560 --> 02:24.380
+or just someone curious about how society labels human behavior, this conversation is
+
+02:24.380 --> 02:29.180
+going to fundamentally rewire how you think about any trait that gets called genetic.
+
+02:29.560 --> 02:33.220
+I should probably establish a few ground rules before we get into the heavy lifting, though,
+
+02:33.220 --> 02:35.500
+because the paper itself is very careful to do this.
+
+02:35.720 --> 02:36.280
+Yeah, good idea.
+
+02:36.640 --> 02:39.000
+This analysis is completely impartial.
+
+02:39.480 --> 02:42.020
+It does not dispute the raw data of genetic studies.
+
+02:42.520 --> 02:47.540
+It absolutely does not deny the reality of profound neurological differences or the very
+
+02:47.540 --> 02:49.940
+real need for accommodation, support, and services.
+
+02:50.100 --> 02:50.380
+Right.
+
+02:50.440 --> 02:52.460
+It's not a denial of people's lived realities.
+
+02:52.740 --> 02:53.140
+Exactly.
+
+02:53.820 --> 02:57.140
+It is strictly an impartial examination of logical inferences.
+
+02:57.140 --> 03:02.400
+We aren't here to take sides on neurological, psychological, or, you know, political debates.
+
+03:02.720 --> 03:07.580
+Our goal is to look at the statistical mechanics and figure out where the blind spots are.
+
+03:08.280 --> 03:12.440
+I think the best place to start is with our own brains, because the paper argues that the
+
+03:12.440 --> 03:17.500
+moment the average person, and frankly, the average medical professional, too, hears a phrase
+
+03:17.500 --> 03:22.840
+like 80% genetic, our brains immediately make four distinct cognitive leaps.
+
+03:22.840 --> 03:25.900
+Yeah, we fill in the blanks in a way the math doesn't actually support.
+
+03:26.060 --> 03:26.240
+Right.
+
+03:26.760 --> 03:31.200
+And those leaps are pervasive because they feel so, I don't know, intuitively correct
+
+03:31.200 --> 03:31.620
+to us.
+
+03:31.800 --> 03:34.720
+The human brain loves a simple, linear narrative.
+
+03:35.060 --> 03:35.660
+It really does.
+
+03:35.940 --> 03:40.760
+So the first false leap we make is assuming that because a diagnosis is highly heritable,
+
+03:41.080 --> 03:48.760
+there must be a single biological thing, like a unitary, cohesive, causal entity that
+
+03:48.760 --> 03:50.060
+the diagnosis is pointing to.
+
+03:50.060 --> 03:55.560
+We assume there's a singular, quote unquote, autism gene or a specific localized brain structure
+
+03:55.560 --> 03:57.900
+that is just sitting there waiting to be found.
+
+03:58.200 --> 03:58.580
+Exactly.
+
+03:59.000 --> 04:01.500
+We treat the diagnosis as a biological noun.
+
+04:01.840 --> 04:02.200
+Right.
+
+04:02.840 --> 04:07.660
+And that leads to the second leap, which is the assumption that this thing is mostly written
+
+04:07.660 --> 04:13.620
+in advance, predetermined before birth, coded into the hard drive, ready to execute its
+
+04:13.620 --> 04:15.380
+program regardless of what happens.
+
+04:15.780 --> 04:16.900
+The destiny narrative.
+
+04:16.900 --> 04:20.140
+Right, the destiny narrative, which brings us to the third leap.
+
+04:20.840 --> 04:25.920
+People tend to think that if a trait is 80% inheritable in a population, that 80% of an
+
+04:25.920 --> 04:29.540
+individual's specific condition is owed to their inheritance.
+
+04:29.780 --> 04:31.640
+They view it as a pie chart of a person.
+
+04:32.060 --> 04:33.260
+Yes, a pie chart.
+
+04:33.380 --> 04:34.460
+Oh, I see this all the time.
+
+04:34.540 --> 04:39.320
+People think, well, my personality is 80% from my parents and the other 20% is because
+
+04:39.320 --> 04:40.440
+I played sports in high school.
+
+04:40.440 --> 04:43.060
+And that ties into the fourth and final false leap.
+
+04:43.680 --> 04:49.220
+The idea that the remaining 20% represents the absolute maximum that the environment could
+
+04:49.220 --> 04:50.340
+ever possibly alter.
+
+04:51.380 --> 04:51.900
+Wow.
+
+04:52.100 --> 04:52.340
+Yeah.
+
+04:52.600 --> 04:58.560
+People view that 20% as a hard cap on human potential or a hard limit on how much environmental
+
+04:58.560 --> 05:00.000
+accommodation could actually help.
+
+05:00.260 --> 05:04.460
+It makes the environment look like a minor supporting character in a play directed entirely
+
+05:04.460 --> 05:05.080
+by DNA.
+
+05:05.080 --> 05:09.280
+But the paper methodically tears every single one of these leaps apart.
+
+05:10.000 --> 05:14.520
+And to understand how it does that, we have to talk about what the word heritability actually
+
+05:14.520 --> 05:15.960
+means to a statistician.
+
+05:16.320 --> 05:19.720
+Because it is definitely not what it means to the general public.
+
+05:19.980 --> 05:21.280
+The disconnect there is massive.
+
+05:22.080 --> 05:26.260
+When geneticists talk about heritability, they are generally separating it into two categories.
+
+05:26.260 --> 05:32.780
+There is narrow sense heritability, which focuses strictly on additive genetic variance, meaning
+
+05:32.780 --> 05:35.900
+the cumulative effect of individual genes passed down.
+
+05:36.280 --> 05:36.320
+Okay.
+
+05:36.580 --> 05:37.220
+Narrow sense.
+
+05:37.580 --> 05:37.920
+Got it.
+
+05:38.240 --> 05:43.540
+Then there is broad sense heritability, which brings in dominance and epistasis, which is
+
+05:43.540 --> 05:45.380
+how different genes interact with each other.
+
+05:45.640 --> 05:50.160
+Wait, let me stop you there because epistasis is one of those words that makes people's eyes
+
+05:50.160 --> 05:50.700
+glaze over.
+
+05:50.980 --> 05:53.420
+What is the actual mechanism happening there?
+
+05:53.940 --> 05:55.740
+Think of it like a combination lock.
+
+05:55.740 --> 05:58.460
+A single number on the lock doesn't open the door.
+
+05:59.200 --> 06:03.040
+It only does something when combined with the specific other numbers in the sequence.
+
+06:03.200 --> 06:03.900
+Oh, I like that.
+
+06:04.920 --> 06:10.340
+Epistasis is when one gene's effect is entirely dependent on the presence of another completely
+
+06:10.340 --> 06:10.940
+different gene.
+
+06:11.460 --> 06:11.720
+Okay.
+
+06:11.860 --> 06:12.740
+That makes total sense.
+
+06:13.220 --> 06:18.080
+But whether we are talking about the additive stuff or the combination lock stuff, the core
+
+06:18.080 --> 06:19.560
+problem remains the same, right?
+
+06:19.800 --> 06:20.920
+Yes, exactly.
+
+06:20.920 --> 06:26.920
+The core issue is that regardless of the specific model, heritability is exclusively a measure
+
+06:26.920 --> 06:28.220
+of population variance.
+
+06:28.740 --> 06:30.140
+Population variance.
+
+06:30.340 --> 06:30.540
+Right.
+
+06:31.200 --> 06:36.700
+It is a retrospective description of how differences in a specific group of people living under specific
+
+06:36.700 --> 06:40.820
+environmental conditions at one specific slice of time distribute.
+
+06:40.820 --> 06:44.600
+It is absolutely not a measure of individual cause.
+
+06:44.740 --> 06:45.260
+Okay.
+
+06:45.340 --> 06:46.380
+Let's unpack this.
+
+06:46.540 --> 06:52.400
+This is where I want to bring in a baking analogy because it completely shifted how I view this.
+
+06:52.540 --> 06:55.260
+It's a classic way to explain variance.
+
+06:55.540 --> 06:56.080
+Let's hear it.
+
+06:56.080 --> 07:03.800
+So let's imagine you have a bakery and you have 100 identical cake recipes, the exact same
+
+07:03.800 --> 07:06.640
+measurements for flour, sugar, baking powder, all of it.
+
+07:06.900 --> 07:09.960
+That recipe is your genotype.
+
+07:10.340 --> 07:12.480
+So there is zero genetic variation.
+
+07:12.920 --> 07:14.320
+Every recipe is identical.
+
+07:14.880 --> 07:15.160
+Exactly.
+
+07:15.520 --> 07:15.640
+Right.
+
+07:15.860 --> 07:21.920
+But you hand those 100 identical recipes to 100 different bakers and they bake them in 100
+
+07:21.920 --> 07:23.340
+wildly different ovens.
+
+07:23.440 --> 07:24.220
+That's your environment.
+
+07:24.720 --> 07:24.940
+Okay.
+
+07:24.940 --> 07:25.640
+Different ovens.
+
+07:25.760 --> 07:25.900
+Right.
+
+07:26.080 --> 07:29.100
+One oven is state of the art, calibrated perfectly.
+
+07:29.740 --> 07:32.700
+Another oven is missing a door and barely hits 200 degrees.
+
+07:33.100 --> 07:35.320
+Another baker accidentally drops their pan on the floor.
+
+07:35.900 --> 07:37.660
+The resulting cakes are going to look completely different.
+
+07:38.280 --> 07:39.020
+Some will be perfect.
+
+07:39.120 --> 07:39.780
+Some will be flat.
+
+07:40.020 --> 07:40.680
+Some will be burned.
+
+07:41.440 --> 07:41.680
+Right.
+
+07:42.020 --> 07:46.600
+And if a statistician walks into that bakery and measures the variance in those final cakes,
+
+07:47.040 --> 07:50.120
+they will conclude the variance is 100% environmental.
+
+07:50.620 --> 07:55.300
+The heritability of the cake's fluffiness is zero because the recipe didn't vary at all.
+
+07:55.300 --> 07:56.640
+That's a great way to put it.
+
+07:57.040 --> 08:00.880
+Now, what's fascinating here is let's flip this scenario to illustrate the other side.
+
+08:01.420 --> 08:02.080
+Let's do it.
+
+08:02.080 --> 08:05.440
+Imagine you have 100 wildly different recipes.
+
+08:05.440 --> 08:12.140
+You have a recipe for sponge cake, pound cake, angel food cake, and I don't know, a literal loaf of sourdough bread.
+
+08:12.140 --> 08:14.760
+The genotypes are entirely diverse.
+
+08:14.760 --> 08:20.640
+But this time they are all baked in the exact same hyper-controlled identical commercial oven.
+
+08:20.800 --> 08:21.180
+Exactly.
+
+08:21.600 --> 08:28.720
+Under those uniform environmental conditions, any difference in the final baked goods is 100% due to the recipe.
+
+08:28.720 --> 08:33.920
+The variance in fluffiness or sweetness is 100% genetic.
+
+08:34.540 --> 08:36.080
+The heritability is 1.0.
+
+08:36.840 --> 08:40.780
+But, and this is the hammer that shatters that third cognitive leap,
+
+08:41.480 --> 08:46.940
+that does not mean a single slice of that pound cake is 100% recipe and 0% oven.
+
+08:47.140 --> 08:47.900
+No, of course not.
+
+08:48.000 --> 08:49.940
+You literally cannot bake a cake without an oven.
+
+08:49.940 --> 08:56.020
+A single cake requires 100% of the recipe and 100% of the environment to exist.
+
+08:56.360 --> 09:02.700
+Which perfectly encapsulates evolutionary biologist Richard Lewontin's famous distinction from the 1970s.
+
+09:03.180 --> 09:09.900
+He pointed out that the analysis of variance is completely different from the analysis of causes.
+
+09:10.240 --> 09:11.880
+Variance versus causes.
+
+09:12.260 --> 09:12.460
+Yes.
+
+09:12.460 --> 09:23.000
+You can mathematically map the variance of a population flawlessly without understanding the causal biological mechanism of a single individual in that population.
+
+09:23.920 --> 09:30.420
+So, measuring how traits vary across a group tells you nothing about how the trait is actually built inside a single person.
+
+09:30.560 --> 09:30.780
+Correct.
+
+09:31.220 --> 09:31.560
+Okay.
+
+09:32.200 --> 09:37.540
+And the Flyxion paper formalizes this disconnect in a concept it calls reclassification without change.
+
+09:37.720 --> 09:40.080
+It's proposition 3.1 in the text.
+
+09:40.080 --> 09:42.740
+Walk me through what that looks like in the real world.
+
+09:42.960 --> 09:46.640
+If I'm looking at a diagnostic manual, how does reclassification happen?
+
+09:47.300 --> 09:52.620
+Well, imagine the committee of psychiatrists who write the diagnostic and statistical manual, or the DSM.
+
+09:53.160 --> 09:57.540
+They sit in a room and decide to update the criteria for a condition.
+
+09:58.440 --> 10:02.960
+They widen the net, or they change how many symptoms you need to get the diagnosis.
+
+10:03.300 --> 10:05.480
+So, they just move the boundary lines.
+
+10:05.480 --> 10:14.300
+The moment they publish that new manual, they have entirely changed which variance in the general population is being decomposed by statisticians.
+
+10:14.880 --> 10:19.060
+The heritability estimate of that diagnosis will shift, perhaps dramatically.
+
+10:19.500 --> 10:19.820
+Wow.
+
+10:20.040 --> 10:20.400
+Okay.
+
+10:20.820 --> 10:23.580
+But think about what actually happened biologically.
+
+10:24.360 --> 10:26.940
+Not a single chromosome in the global population changed.
+
+10:26.940 --> 10:34.600
+The joint distribution of human genotypes, their environments, and their actual behaviors remained completely untouched.
+
+10:35.000 --> 10:39.840
+The only thing that changed was the human-made instruction manual for how to group people.
+
+10:40.100 --> 10:40.440
+Exactly.
+
+10:41.080 --> 10:45.640
+The biology remained static, but the math changed because the human category changed.
+
+10:45.640 --> 10:52.480
+That really challenges you to pause every time you read a pop science headline claiming that a trait is highly genetic.
+
+10:52.860 --> 11:00.860
+Whether we're talking about intelligence or introversion or even something like political affiliation, which I've definitely seen studies on.
+
+11:01.100 --> 11:01.820
+Oh, they are out there.
+
+11:02.160 --> 11:03.800
+It's not that DNA isn't involved.
+
+11:03.980 --> 11:10.540
+It's that the very act of drawing a circle around a specific group of behaviors heavily dictates the statistical outcome.
+
+11:10.540 --> 11:10.940
+Yeah.
+
+11:11.500 --> 11:17.080
+And if changing the manual changes the genetics without altering the biology, the paper asks a brilliant follow-up question.
+
+11:17.180 --> 11:17.660
+Which is?
+
+11:17.980 --> 11:21.460
+What happens if we invent a diagnosis entirely from scratch?
+
+11:21.900 --> 11:25.360
+This is hands down my favorite part of the source material.
+
+11:25.660 --> 11:28.680
+It is a devastating piece of mathematical satire.
+
+11:29.020 --> 11:34.680
+The author invents a completely fictional condition just to prove a point about the math.
+
+11:34.680 --> 11:44.680
+It's called Pervasive Particularity Syndrome, or PPS, and it is incredibly effective because it looks exactly like something you would see in a modern medical journal.
+
+11:44.840 --> 11:45.500
+It really does.
+
+11:45.960 --> 11:49.900
+The author stipulates five core characteristics for this fake syndrome.
+
+11:50.260 --> 11:53.540
+Let's list them because I'm pretty sure I know people who have all five.
+
+11:54.040 --> 11:58.260
+First is culinary selectivity, essentially extreme food fussiness.
+
+11:58.640 --> 11:58.940
+Check.
+
+11:59.280 --> 12:03.260
+Second is acoustic intolerance, a high sensitivity to specific noises.
+
+12:03.260 --> 12:10.500
+Third is procedural fastidiousness, which means needing things done in a very specific rigid order.
+
+12:10.980 --> 12:11.480
+Okay, yeah.
+
+12:11.860 --> 12:14.680
+Fourth is dissatisfaction with imprecise language.
+
+12:14.880 --> 12:17.420
+So basically correcting people's grammar at dinner parties?
+
+12:17.700 --> 12:18.540
+Essentially, yes.
+
+12:18.800 --> 12:25.600
+And the fifth is resistance to arbitrary interruption, getting highly agitated if a deep focus state is broken.
+
+12:25.860 --> 12:32.440
+Honestly, if you put those five traits on a WebMD page right now, millions of people would self-diagnose by tomorrow morning.
+
+12:32.580 --> 12:33.060
+Undoubtedly.
+
+12:33.260 --> 12:38.900
+But the crucial part of this thought experiment is how these traits are generated in the simulation, right?
+
+12:39.220 --> 12:39.520
+Yes.
+
+12:40.000 --> 12:45.300
+In the mathematical model running this simulation, these five traits are completely independent.
+
+12:45.760 --> 12:54.380
+The generating process ensures that no single variable, no single gene, and no single environmental factor influences two different traits.
+
+12:54.920 --> 12:55.060
+Wow.
+
+12:55.180 --> 12:55.480
+Okay.
+
+12:55.480 --> 12:58.220
+They share zero causal mechanisms.
+
+12:58.220 --> 13:01.500
+They are distinct, isolated human quirks.
+
+13:01.500 --> 13:08.320
+So there is absolutely no underlying disease connecting food fussiness to grammar obsession.
+
+13:08.640 --> 13:09.360
+None whatsoever.
+
+13:09.860 --> 13:12.780
+But then the paper applies what it calls Theorem 3.4.
+
+13:13.640 --> 13:18.740
+This theorem explores what happens when you combine independent traits into a single composite category.
+
+13:18.740 --> 13:19.300
+Okay.
+
+13:19.300 --> 13:20.160
+Combining them.
+
+13:20.600 --> 13:28.580
+It proves that the heritability of a composite category is mathematically bound by the extreme eigenvalues of its constituent parts.
+
+13:28.900 --> 13:29.180
+Okay.
+
+13:29.300 --> 13:32.320
+I am going to need you to unpack extreme eigenvalues.
+
+13:32.600 --> 13:37.780
+Let's translate that into something I can visualize because my math classes were a long time ago.
+
+13:37.780 --> 13:38.140
+Sure.
+
+13:38.700 --> 13:42.840
+Think of an eigenvalue in this context as a mathematical bounding box.
+
+13:43.420 --> 13:46.000
+It represents the absolute limits of a system.
+
+13:46.740 --> 14:02.940
+If you take a handful of different traits and you combine them into a single score, the heritability of that new invented score is guaranteed by the laws of linear algebra to fall somewhere between the heritability of the least heritable trait in your bucket and the most heritable trait in your bucket.
+
+14:02.940 --> 14:03.420
+Okay.
+
+14:03.560 --> 14:13.020
+So if the least heritable trait is, say, 40% genetic and the most heritable is 80%, the new fake syndrome has to land somewhere in that window.
+
+14:13.320 --> 14:14.840
+It's a mathematical certainty.
+
+14:15.120 --> 14:16.780
+You cannot escape those bounds.
+
+14:17.260 --> 14:22.900
+So the paper creates a diagnostic rule for pervasive particularity syndrome.
+
+14:23.280 --> 14:31.260
+It says if your total weighted score across these five independent traits is in the top 2% of the population, you have PPS.
+
+14:31.260 --> 14:35.780
+And what happens to the heritability of this completely fake syndrome?
+
+14:36.220 --> 14:38.320
+It looks incredibly robust.
+
+14:38.920 --> 14:46.620
+Depending on how the traits are weighted in the simulation, the heritability of PPS lands comfortably between 0.45 and 0.75.
+
+14:46.940 --> 14:48.020
+That is wild.
+
+14:48.260 --> 14:48.620
+Isn't it?
+
+14:48.960 --> 14:51.640
+You could have a committee of doctors sitting in a conference room.
+
+14:52.080 --> 14:59.180
+They decide, based on clinical vibes, that acoustic intolerance is more central to the disorder than food fussiness.
+
+14:59.180 --> 15:01.660
+So they change the diagnostic weighting.
+
+15:02.140 --> 15:02.220
+Right.
+
+15:02.640 --> 15:08.860
+And they magically shift the heritability of the syndrome without ever looking at a brain scan or a DNA sequence.
+
+15:09.400 --> 15:23.260
+The paper mathematically proves that you can have a highly heritable category with beautiful replicable data made entirely of independently inherited traits that share absolutely no single underlying causal mechanism.
+
+15:23.260 --> 15:24.940
+Let me play devil's advocate, though.
+
+15:25.420 --> 15:35.740
+I hear the math, but surely if this were happening in the real world, a clinician or a researcher would look at the people actually getting diagnosed and they'd realize it was just a hodgepodge, right?
+
+15:36.200 --> 15:36.820
+You would think.
+
+15:37.020 --> 15:41.220
+They'd see who this syndrome really affects and notice the inconsistencies.
+
+15:41.540 --> 15:42.300
+You would hope so.
+
+15:42.300 --> 15:49.880
+But the paper anticipates that exact objection and it destroys it with a simulation presented in Table 5.
+
+15:50.520 --> 16:00.940
+Table 5 looks at the rate of classification, who actually gets the diagnosis, across different fictitious demographic groups based purely on how the symptoms are weighted.
+
+16:01.260 --> 16:06.080
+Walk me through the demographics because this is where the illusion becomes terrifyingly real.
+
+16:06.080 --> 16:12.320
+Imagine we have different subgroups in our simulated population and they naturally have different trait profiles.
+
+16:12.880 --> 16:22.060
+If our fictional medical committee decides to heavily weight dissatisfaction with imprecise language as the core symptom of PPS.
+
+16:22.540 --> 16:26.860
+Then a fictitious group called editors suddenly experiences an epidemic.
+
+16:26.860 --> 16:27.680
+Exactly.
+
+16:28.280 --> 16:38.560
+The table shows that under that specific weighting scheme, editors have an 11.9 times higher rate of pervasive particularity syndrome than the general population.
+
+16:38.840 --> 16:39.460
+Oh my God.
+
+16:40.100 --> 16:47.860
+A researcher would write a paper claiming they have discovered an occupational hazard or a cognitive condition that specifically afflicts writers.
+
+16:48.160 --> 16:51.020
+But then the medical committee meets again a few years later.
+
+16:51.120 --> 16:52.000
+They revise the manual.
+
+16:52.000 --> 17:00.060
+Now PPS is defined heavily by culinary selectivity and resistance to arbitrary interruption.
+
+17:00.740 --> 17:03.060
+And overnight, the editors are essentially cured.
+
+17:03.740 --> 17:05.240
+The diagnostic rate plummets.
+
+17:05.940 --> 17:13.340
+But suddenly, toddlers who refuse to eat vegetables and throw tantrums when their playtime is interrupted become the primary sufferers.
+
+17:13.420 --> 17:13.980
+Of course they do.
+
+17:14.240 --> 17:16.400
+They now have the 11.9 times higher rate.
+
+17:16.520 --> 17:18.040
+It's a pediatric epidemic now.
+
+17:18.040 --> 17:25.760
+And if you combine procedural fastidiousness with linguistic dissatisfaction, mathematicians become the overwhelming victims.
+
+17:26.140 --> 17:32.000
+The point the paper is making is that the syndrome looks entirely real at every stage.
+
+17:32.220 --> 17:32.860
+The data is clean.
+
+17:33.500 --> 17:35.720
+The afflicted populations are clearly defined.
+
+17:36.360 --> 17:40.420
+But the syndrome is nothing more than a reflection of the weighting scheme chosen by the committee.
+
+17:40.420 --> 17:42.480
+That is incredibly unsettling.
+
+17:42.980 --> 17:50.960
+Because if you are a well-intentioned researcher studying this syndrome, you are going to look at the patients in your clinic who meet the criteria.
+
+17:51.280 --> 17:55.380
+And you are going to start seeing patterns that don't actually exist in the outside world.
+
+17:55.980 --> 18:01.940
+And that introduces one of the most counterintuitive statistical traps in modern science, Berkson's Paradox.
+
+18:02.580 --> 18:07.800
+The paper formalizes this in Proposition 3.6 as Within Category Association.
+
+18:08.560 --> 18:09.760
+Here's where it gets really interesting.
+
+18:10.480 --> 18:14.740
+I want to spend some time on Berkson's Paradox because it explains so much about how we view the world.
+
+18:15.320 --> 18:16.880
+Where does this concept even come from?
+
+18:17.280 --> 18:21.420
+It was originally described by Joseph Berkson in the 1940s looking at hospital data.
+
+18:22.300 --> 18:29.860
+He noticed that if you only look at people who are admitted to a hospital, you will find false correlations between completely unrelated diseases.
+
+18:30.200 --> 18:30.840
+Wait, why?
+
+18:31.400 --> 18:34.280
+Because to be in the hospital, you have to be sick enough to be admitted.
+
+18:34.720 --> 18:37.320
+If you have a mild case of diabetes, you might not be in the hospital.
+
+18:37.320 --> 18:40.540
+If you have a mild case of asthma, you might not be in the hospital.
+
+18:41.100 --> 18:43.560
+But if you have mild diabetes and mild asthma?
+
+18:44.040 --> 18:46.780
+The combination pushes you over the threshold for admission.
+
+18:47.100 --> 18:51.000
+So inside the hospital walls, the diseases look like they are mysteriously linked.
+
+18:51.180 --> 18:51.640
+Exactly.
+
+18:51.640 --> 18:54.920
+The admission rule creates the illusion of association.
+
+18:55.800 --> 19:00.340
+The analogy I've always loved for this is college admissions or maybe a professional sports draft.
+
+19:00.760 --> 19:01.560
+Let's build this out.
+
+19:01.820 --> 19:04.880
+Imagine an elite university has a strict admissions rule.
+
+19:05.300 --> 19:09.760
+To get in, you need a very high combined score of athletics and academics.
+
+19:09.760 --> 19:12.540
+That is a classic composite threshold rule.
+
+19:12.540 --> 19:18.000
+So out in the general population, being good at sports and being good at math have zero correlation.
+
+19:18.220 --> 19:20.140
+They are totally independent traits.
+
+19:20.520 --> 19:24.000
+But let's look at the students who actually get into this elite university.
+
+19:24.320 --> 19:25.340
+Okay, let's look at them.
+
+19:25.640 --> 19:27.220
+You have the genius who can't throw a ball.
+
+19:27.660 --> 19:30.260
+You have the star quarterback who barely passes English.
+
+19:30.480 --> 19:32.720
+And you have a few people who are pretty good at both.
+
+19:32.720 --> 19:38.520
+Now, what happens if a researcher decides to study the relationship between intelligence and athletic ability,
+
+19:38.820 --> 19:42.440
+but they only survey the students enrolled at this specific university?
+
+19:42.680 --> 19:45.320
+They are going to find a massive negative correlation.
+
+19:45.840 --> 19:48.460
+If they look at the students who just barely made the cut,
+
+19:48.900 --> 19:54.320
+the athletic recruits are guaranteed to have lower grades because if they had high grades, they wouldn't be borderline.
+
+19:54.480 --> 19:54.700
+Right.
+
+19:55.100 --> 19:58.000
+And the academic recruits are guaranteed to be worse at sports.
+
+19:58.000 --> 20:05.080
+The researcher will publish a peer-reviewed paper claiming they have discovered a fundamental biological tradeoff between brains and brawn.
+
+20:05.840 --> 20:12.180
+They will hypothesize about how neurological resources are diverted from the motor cortex to the prefrontal cortex.
+
+20:12.440 --> 20:14.840
+But the biological tradeoff is a total phantom.
+
+20:15.180 --> 20:16.880
+The opposing mechanism isn't in the brain.
+
+20:17.020 --> 20:19.760
+It's literally just the admissions policy of the university.
+
+20:20.520 --> 20:22.160
+And if we connect this to the bigger picture,
+
+20:22.160 --> 20:26.000
+when you apply that exact same logic to a diagnostic clinic,
+
+20:26.360 --> 20:29.800
+it completely upends how we interpret clinical case series.
+
+20:30.660 --> 20:36.240
+A researcher studying our fake pervasive particularity syndrome will look at their patients
+
+20:36.240 --> 20:42.720
+and notice that the ones who aren't very fussy about food tend to be extremely intolerant of noise and vice versa.
+
+20:43.240 --> 20:46.220
+Because if they weren't extreme in at least one category,
+
+20:46.340 --> 20:49.620
+they wouldn't have met the diagnostic threshold to get into the clinic.
+
+20:49.800 --> 20:50.220
+Precisely.
+
+20:50.220 --> 20:54.360
+The diagnostic criteria manufacture the negative correlation.
+
+20:55.320 --> 20:57.760
+The researchers will spend millions of dollars in grant money
+
+20:57.760 --> 21:03.400
+trying to find the neurological pathway that links auditory processing to the digestive tract,
+
+21:03.780 --> 21:06.800
+chasing a ghost created by a summation rule.
+
+21:07.100 --> 21:09.220
+Okay, I am having a moment here.
+
+21:09.600 --> 21:13.340
+Because that makes so much sense for a composite score where you just add up points.
+
+21:13.580 --> 21:16.780
+But a lot of real-world diagnoses don't work like that.
+
+21:16.780 --> 21:19.940
+The DSM often uses what are called conjunctive rules.
+
+21:20.220 --> 21:21.840
+You can't just have a high total score.
+
+21:21.940 --> 21:24.620
+You have to check specific boxes in distinct categories.
+
+21:25.120 --> 21:27.800
+You're anticipating section 3.5 of the paper.
+
+21:28.300 --> 21:29.800
+You are absolutely right.
+
+21:30.540 --> 21:32.840
+The diagnosis for autism, for example,
+
+21:33.200 --> 21:36.840
+requires that a person exhibits persistent differences in social communication
+
+21:36.840 --> 21:39.880
+and restricted repetitive patterns of behavior.
+
+21:39.880 --> 21:45.420
+You have to pass the threshold in domain A and you must also pass the threshold in domain B.
+
+21:45.420 --> 21:49.820
+So a high score in repetition can't compensate for a low score in the social differences.
+
+21:50.020 --> 21:50.500
+You need both.
+
+21:51.220 --> 21:53.140
+Does Berkson's paradox still apply there?
+
+21:53.140 --> 21:55.060
+The paper models this brilliantly.
+
+21:55.860 --> 22:00.080
+It sets up two completely independent, unlinked biological liabilities in a simulation.
+
+22:00.760 --> 22:03.880
+Let's call them Liability U and Liability V.
+
+22:04.300 --> 22:06.180
+They have no shared genetic cause.
+
+22:06.820 --> 22:09.560
+Then it applies a conjunctive diagnostic rule.
+
+22:10.080 --> 22:13.980
+You must pass a threshold in both U and V to get the diagnosis.
+
+22:13.980 --> 22:17.840
+Okay, so we've established the fake disease using real-world rules.
+
+22:18.520 --> 22:21.120
+What happens when we run this through a standard twin study?
+
+22:21.440 --> 22:25.540
+Because twin studies are the gold standard for proving something is deeply genetic, right?
+
+22:25.980 --> 22:26.360
+They are.
+
+22:26.980 --> 22:32.000
+In behavioral genetics, researchers look at identical twins, who share 100% of their DNA,
+
+22:32.520 --> 22:34.980
+and fraternal twins, who share about 50%.
+
+22:34.980 --> 22:38.360
+The paper runs the conjunctive rule through the twin model,
+
+22:38.680 --> 22:40.780
+and the math proves something alarming.
+
+22:41.440 --> 22:41.900
+What's that?
+
+22:42.520 --> 22:45.960
+Identical twins will be concordant, meaning they both get the diagnosis,
+
+22:46.440 --> 22:48.840
+at a profoundly higher rate than fraternal twins.
+
+22:49.520 --> 22:51.040
+Let me make sure I understand why.
+
+22:51.600 --> 22:54.240
+Because identical twins share all their DNA,
+
+22:54.720 --> 22:59.120
+if twin one happens to independently hit the genetic threshold for domain A
+
+22:59.120 --> 23:02.140
+and independently hits the threshold for domain B,
+
+23:02.800 --> 23:07.300
+twin two is incredibly likely to hit those exact same independent thresholds.
+
+23:07.300 --> 23:10.180
+Yes, but fraternal twins only share half their DNA.
+
+23:10.780 --> 23:14.060
+The probability of them hitting the threshold in domain A drops.
+
+23:14.960 --> 23:17.780
+And because they also have to hit the threshold in domain B,
+
+23:18.120 --> 23:20.740
+that probability compounds downward exponentially.
+
+23:21.280 --> 23:24.200
+It's like flipping a coin twice and needing heads both times.
+
+23:24.580 --> 23:26.580
+Table 2 in the paper shows the raw math.
+
+23:27.320 --> 23:30.560
+If both of these independent domains have a heritability of 0.8,
+
+23:31.020 --> 23:35.300
+the correlation for identical twins is more than double the correlation for fraternal twins.
+
+23:35.300 --> 23:37.220
+Why is more than double significant?
+
+23:37.700 --> 23:39.000
+I mean, beyond just being a big number.
+
+23:39.500 --> 23:41.240
+Because in standard quantitative genetics,
+
+23:41.600 --> 23:45.160
+when the identical twin correlation is more than twice the fraternal twin correlation,
+
+23:45.740 --> 23:49.840
+the statistical models interpret that as evidence of non-additive genetic effects,
+
+23:50.220 --> 23:52.400
+things like epistasis or gene interactions.
+
+23:52.400 --> 23:54.860
+So a researcher will look at this twin data,
+
+23:55.100 --> 23:57.320
+run it through their standard liability software,
+
+23:57.520 --> 23:59.660
+and the software will output a result saying,
+
+24:00.040 --> 24:05.660
+congratulations, you have discovered a highly complex singular disease caused by interacting genes.
+
+24:05.900 --> 24:07.400
+The model fits perfectly.
+
+24:07.960 --> 24:11.340
+The researchers are fooled into believing they have found a unitary condition.
+
+24:11.900 --> 24:14.260
+But the biological interaction they think they found
+
+24:14.260 --> 24:17.880
+was actually just written into the human-made AND conjunctive rule.
+
+24:17.880 --> 24:21.880
+The rule itself forced the math to look like a complex genetic disease.
+
+24:22.380 --> 24:23.740
+As the paper starkly concludes,
+
+24:24.260 --> 24:27.280
+prevalence and concordance rates in one kind of twin pair
+
+24:27.280 --> 24:30.480
+carry literally zero mathematical information
+
+24:30.480 --> 24:32.960
+that could count against a single liability model,
+
+24:33.080 --> 24:36.500
+no matter what actual biological process generated the traits.
+
+24:36.880 --> 24:40.060
+The twin study in this context is mathematically blind.
+
+24:40.640 --> 24:42.080
+I am going to push back again.
+
+24:42.800 --> 24:46.120
+Because I can hear a clinician screaming at their device right now.
+
+24:46.120 --> 24:47.640
+What about reliability?
+
+24:47.880 --> 24:51.760
+If you have two independent, highly trained psychiatrists,
+
+24:51.900 --> 24:53.660
+and they observe the exact same patient,
+
+24:53.920 --> 24:56.600
+and they agree on the diagnosis 98% of the time,
+
+24:56.940 --> 25:01.300
+doesn't that consistency prove that the condition is a real biological entity?
+
+25:01.640 --> 25:03.880
+You can't have that much agreement over an illusion.
+
+25:05.020 --> 25:07.280
+This is a foundational confusion in the sciences,
+
+25:07.680 --> 25:11.500
+and the paper addresses it head-on in propositions 3.9 and 3.10.
+
+25:12.180 --> 25:15.180
+It is the confusion between reliability and validity.
+
+25:15.540 --> 25:16.420
+Explain the difference.
+
+25:16.420 --> 25:18.940
+Reliability is simply a measure of agreement.
+
+25:19.460 --> 25:22.040
+If two people look at something and come to the same conclusion,
+
+25:22.260 --> 25:24.360
+that process is reliable.
+
+25:25.260 --> 25:26.720
+Validity is a measure of truth.
+
+25:27.140 --> 25:31.900
+Does the thing you are measuring actually exist as a distinct natural entity in the real world?
+
+25:32.140 --> 25:33.940
+I like the tape measure analogy for this.
+
+25:34.040 --> 25:36.660
+If you and I both buy the same brand of tape measure,
+
+25:36.660 --> 25:38.940
+and we both measure the length of a table,
+
+25:39.120 --> 25:41.320
+we are going to get the exact same number.
+
+25:41.440 --> 25:42.860
+We have 100% reliability.
+
+25:43.180 --> 25:43.300
+Right.
+
+25:43.500 --> 25:47.380
+But that doesn't mean the table is a naturally occurring biological organism.
+
+25:47.380 --> 25:49.600
+It just means we both know how to use the tool.
+
+25:49.600 --> 25:51.400
+That is a perfect analogy.
+
+25:52.320 --> 25:56.520
+High diagnostic agreement just means the DSM is an incredibly clear instruction manual,
+
+25:57.000 --> 25:59.320
+and the doctors have been trained beautifully in how to read it.
+
+25:59.780 --> 26:05.300
+It says absolutely nothing about whether the category they are assigning is an explanatory natural kind.
+
+26:05.300 --> 26:08.280
+The paper even proves this with a simulation, doesn't it?
+
+26:08.520 --> 26:08.920
+It does.
+
+26:09.600 --> 26:15.380
+It adds random rater error, human noise, to our fake pervasive particularity syndrome.
+
+26:15.940 --> 26:20.060
+If the syndrome is relatively rare, say it only affects 2% of the population,
+
+26:20.560 --> 26:26.300
+the raw agreement between two independent doctors evaluating random patients will stay above 96%.
+
+26:26.860 --> 26:31.720
+Because 98% of the time they are both just agreeing that the patient doesn't have it.
+
+26:31.720 --> 26:37.780
+Precisely. You have to look at complex metrics like Cohen's kappa or positive agreement to see the real picture.
+
+26:38.420 --> 26:43.700
+But the broader philosophical point is that excellent instruction in the use of a rule improves agreement.
+
+26:44.220 --> 26:50.580
+But it is completely without effect on whether the class picked out by the rule is held together by something biologically real.
+
+26:50.840 --> 26:54.640
+Okay, so we've established that heritability doesn't prove causal unity.
+
+26:55.200 --> 26:59.840
+A highly heritable, highly reliable diagnosis can be a complete statistical artifact.
+
+26:59.840 --> 27:04.460
+But let me pivot to the destiny narrative we talked about at the beginning.
+
+27:05.260 --> 27:12.420
+Surely, if a specific trait, let's say a lack of social eye contact, is shown to be 80% heritable in a population,
+
+27:12.620 --> 27:15.620
+it at least proves that the trait is hardwired, right?
+
+27:16.280 --> 27:17.960
+That it's relatively unchangeable.
+
+27:18.360 --> 27:21.960
+This is what the paper identifies as the destiny fallacy.
+
+27:22.460 --> 27:27.340
+And it uses the mathematics of dynamical systems to prove that this assumption is categorically false.
+
+27:27.340 --> 27:35.780
+To understand why, we have to look at definition 5.1 in the text, which separates heritability from what the author calls the reachable set.
+
+27:36.200 --> 27:38.040
+Heritability versus reachability.
+
+27:38.340 --> 27:38.580
+Mm-hmm.
+
+27:38.800 --> 27:39.720
+Let's break those down.
+
+27:40.120 --> 27:42.340
+We established that heritability is retrospective.
+
+27:42.960 --> 27:43.620
+It looks backward.
+
+27:44.180 --> 27:49.400
+It asks, what did happen to the variance in the specific environments that we actually observed?
+
+27:49.620 --> 27:51.440
+Right, the environments that already exist.
+
+27:51.440 --> 27:54.720
+Reachability, on the other hand, is prospective.
+
+27:55.100 --> 27:55.760
+It looks forward.
+
+27:56.240 --> 28:02.920
+It asks, what could happen to this exact same genotype if we introduced it to entirely unobserved novel environments?
+
+28:03.400 --> 28:05.860
+What is the total set of possible outcomes?
+
+28:05.860 --> 28:17.620
+I am struggling with this a bit, because if something is proven to be 100% heritable in a given population, meaning every ounce of difference between people is explained by their genes, how could the environment possibly change it?
+
+28:18.020 --> 28:21.260
+If the environment mattered, the heritability wouldn't be 100%.
+
+28:21.260 --> 28:22.360
+It feels like a contradiction.
+
+28:22.900 --> 28:27.040
+It feels like a contradiction, but mathematically, it isn't.
+
+28:27.040 --> 28:33.420
+The paper formalizes this in theorem 5.2, the non-identifiability of developmental limits.
+
+28:34.420 --> 28:44.920
+It mathematically demonstrates that no heritability estimate, no matter how accurate or how close to 100%, can bound or limit the effect of an environment outside the observed range.
+
+28:45.680 --> 28:50.400
+I need a very clear, real-world example to ground this, because my brain is still resisting it.
+
+28:50.600 --> 28:52.280
+The paper provides a stunning one.
+
+28:52.680 --> 28:55.820
+It's called Example 5.6, Literacy Paradox.
+
+28:55.820 --> 28:58.080
+Let's really flesh this out.
+
+28:58.500 --> 29:00.820
+Imagine a modern, utopian society.
+
+29:01.880 --> 29:07.160
+In this society, every single child gets the exact same highest quality reading instruction.
+
+29:07.660 --> 29:08.440
+The schools are identical.
+
+29:08.640 --> 29:09.500
+The teachers are identical.
+
+29:09.900 --> 29:11.620
+The access to books is identical.
+
+29:12.180 --> 29:13.680
+The environment is perfectly uniform.
+
+29:13.980 --> 29:14.300
+Exactly.
+
+29:15.140 --> 29:19.920
+Now, in this utopian society, children will still learn to read at slightly different speeds.
+
+29:20.520 --> 29:23.260
+Some will comprehend complex texts earlier than others.
+
+29:23.260 --> 29:31.260
+Because the environment is held perfectly constant, 100% of the variance in their reading ability is due to genetic differences in their cognitive development.
+
+29:31.680 --> 29:35.460
+So, in this society, the heritability of reading ability is 1.0.
+
+29:35.580 --> 29:37.380
+It is a 100% genetic trait.
+
+29:37.600 --> 29:40.500
+Now, imagine a completely different society.
+
+29:40.680 --> 29:40.940
+Okay.
+
+29:40.940 --> 29:44.060
+Let's go deep into the past, before the invention of written language.
+
+29:44.560 --> 29:45.280
+Nobody reads.
+
+29:45.500 --> 29:47.760
+There are no books, no scrolls, no alphabet.
+
+29:48.260 --> 29:56.060
+In that society, the environment, specifically the exposure to text, is 100% necessary for the skill of reading to exist at all.
+
+29:56.620 --> 30:00.160
+Without the environment, the genetic capacity to read is completely irrelevant.
+
+30:00.160 --> 30:00.680
+Right.
+
+30:01.180 --> 30:03.480
+The environment is entirely indispensable.
+
+30:04.160 --> 30:06.860
+But, let's go back to our utopian society.
+
+30:07.460 --> 30:12.520
+In that first society, the indispensable environment is statistically invisible.
+
+30:12.920 --> 30:13.980
+Wait, why is it invisible?
+
+30:14.580 --> 30:15.600
+Because it doesn't vary.
+
+30:16.120 --> 30:17.140
+Everyone has it.
+
+30:17.740 --> 30:20.060
+Variance analysis only measures differences.
+
+30:20.060 --> 30:25.520
+If everyone has a book, the book explains 0% of the differences between people.
+
+30:26.480 --> 30:30.800
+A uniform necessity cannot mathematically show up in a decomposition of variance.
+
+30:31.240 --> 30:31.460
+Wow.
+
+30:32.100 --> 30:33.360
+I need a second to process that.
+
+30:33.420 --> 30:39.840
+The thing that is most critical to the outcome becomes mathematically invisible if everyone has access to it.
+
+30:39.920 --> 30:42.860
+So, apply this logic back to neurodevelopment.
+
+30:42.860 --> 30:50.460
+But, just because an autistic trait, or any human behavioral trait, shows high heritability under our current societal conditions,
+
+30:50.820 --> 30:58.040
+it tells us literally zero about how that exact same trait would develop under completely different support structures.
+
+30:58.300 --> 31:00.500
+The reachable set is what the math leaves out.
+
+31:01.020 --> 31:04.900
+The reachable set records what the heritability coefficient actively ignores,
+
+31:05.320 --> 31:10.620
+what becomes of the exact same genotype when the supplied conditions are radically changed.
+
+31:10.620 --> 31:14.960
+We routinely mistake what has been tried for what is possible.
+
+31:15.460 --> 31:19.780
+We look at the struggles people face today, we measure the high genetic variance,
+
+31:19.860 --> 31:24.500
+and we assume, well, it's 80% genetic, so that's just biological destiny.
+
+31:25.080 --> 31:27.600
+But we have no idea what the reachable set looks like.
+
+31:28.020 --> 31:31.760
+We have no idea what would happen if we built a progressively enriched,
+
+31:31.980 --> 31:35.820
+truly accommodating environment that doesn't currently exist in our data set.
+
+31:36.120 --> 31:39.320
+And this leads us to a crucial turning point in the paper,
+
+31:39.320 --> 31:43.320
+because if we acknowledge that the environment can radically alter outcomes,
+
+31:43.800 --> 31:49.660
+we are forced to examine one of the most powerful, immediate environmental interventions a person can ever experience.
+
+31:50.160 --> 31:53.460
+An intervention that happens the moment they step into a clinic.
+
+31:53.820 --> 31:54.840
+The diagnosis itself.
+
+31:55.200 --> 31:55.440
+Yes.
+
+31:56.100 --> 31:59.360
+Section 6 of the paper dives into the observer effect,
+
+31:59.660 --> 32:03.200
+and what happens when description is converted into instruction.
+
+32:03.620 --> 32:05.800
+It's where the math meets deep psychology.
+
+32:05.800 --> 32:07.900
+Theorem 6.1.
+
+32:08.500 --> 32:11.640
+The observational equivalence of discovery and induction.
+
+32:12.280 --> 32:13.360
+Let's translate that.
+
+32:13.580 --> 32:18.480
+Discovery means a label accurately detects a pre-existing hardwired disposition.
+
+32:19.480 --> 32:21.360
+The doctor finds the thing that was already there.
+
+32:22.540 --> 32:26.180
+Induction means the label causes the behavior to manifest.
+
+32:26.720 --> 32:28.580
+The label creates the reality.
+
+32:28.580 --> 32:30.840
+And the theorem proves what?
+
+32:31.400 --> 32:35.200
+It proves that if a label is allowed to influence a person's surroundings,
+
+32:35.620 --> 32:38.040
+how they are treated, what resources they get,
+
+32:38.600 --> 32:43.040
+then discovery and induction are statistically indistinguishable from each other.
+
+32:43.440 --> 32:48.960
+The analogy I keep returning to is a kid who gets labeled the clumsy one at age four.
+
+32:49.440 --> 32:52.720
+Maybe they tripped over their own feet a few times during a growth spurt.
+
+32:53.060 --> 32:54.560
+It could have been a passing phase,
+
+32:54.720 --> 32:57.060
+but the parents decide, oh, they are just clumsy.
+
+32:57.060 --> 32:57.980
+That's their nature.
+
+32:58.660 --> 33:00.380
+And how does that label change the environment?
+
+33:01.180 --> 33:03.340
+Well, the parents stop throwing baseballs to them.
+
+33:03.640 --> 33:06.340
+They don't enroll them in martial arts to build core strength.
+
+33:06.680 --> 33:09.180
+The kid internalizes the label, feels awkward,
+
+33:09.320 --> 33:11.920
+and stops climbing trees because they're afraid they'll fall.
+
+33:12.500 --> 33:14.180
+Ten years later, at age 14,
+
+33:14.500 --> 33:17.720
+that kid has terrible hand-eye coordination and awful balance.
+
+33:18.200 --> 33:20.840
+Now, if a researcher evaluates that child at 14,
+
+33:21.500 --> 33:22.860
+they will look at the data and say,
+
+33:23.020 --> 33:26.680
+look how incredibly accurate that clinical label was at age four.
+
+33:27.060 --> 33:29.100
+It had perfect predictive validity.
+
+33:29.680 --> 33:32.100
+We correctly identified a chronic motor deficit.
+
+33:32.540 --> 33:33.880
+But the label didn't predict the future.
+
+33:34.000 --> 33:35.060
+It manufactured it.
+
+33:35.340 --> 33:37.360
+The environment reacted to the label,
+
+33:37.540 --> 33:39.140
+and the environment shaped the kid.
+
+33:39.520 --> 33:41.280
+And this raises an important question.
+
+33:41.280 --> 33:46.060
+And it's exactly what philosopher Ian Hacking called looping effects,
+
+33:46.740 --> 33:49.940
+and what sociologist Robert Merton defined in 1948
+
+33:49.940 --> 33:52.040
+as the self-fulfilling prophecy.
+
+33:52.560 --> 33:55.420
+When you apply a label, you change expectations.
+
+33:55.900 --> 33:58.480
+You alter the opportunity structures around the person.
+
+33:58.660 --> 34:01.840
+And crucially, you change the person's own self-concept.
+
+34:01.840 --> 34:05.820
+There is a study cited in the paper about how kids process language
+
+34:05.820 --> 34:07.820
+that blew my mind in this context.
+
+34:08.060 --> 34:10.520
+The noun versus verb study?
+
+34:11.320 --> 34:12.600
+The carrot eater study.
+
+34:13.080 --> 34:14.440
+It is deeply revealing.
+
+34:15.300 --> 34:18.080
+Researchers took children between five and seven years old
+
+34:18.080 --> 34:19.740
+and described characters to them.
+
+34:20.340 --> 34:22.200
+For one group, they used a verb phrase.
+
+34:22.720 --> 34:23.540
+He eats carrots.
+
+34:24.100 --> 34:26.140
+For the other group, they used a noun phrase.
+
+34:26.480 --> 34:27.880
+He is a carrot eater.
+
+34:27.880 --> 34:30.140
+Just a slight grammatical shift.
+
+34:30.700 --> 34:32.260
+But the psychological impact was massive.
+
+34:33.100 --> 34:36.520
+The children who heard the verb viewed the action as a behavior,
+
+34:37.080 --> 34:39.580
+something the character was choosing to do in that moment,
+
+34:39.760 --> 34:40.500
+which could change.
+
+34:41.060 --> 34:43.620
+The children who heard the noun viewed it as an essential,
+
+34:43.940 --> 34:46.500
+permanent, unchangeable part of the character's identity.
+
+34:47.100 --> 34:50.180
+They assumed he would eat carrots tomorrow, next year, and forever.
+
+34:50.520 --> 34:53.500
+Now take that innate human psychological bias
+
+34:53.500 --> 34:55.680
+and apply it to a clinical diagnosis.
+
+34:55.680 --> 35:00.180
+When we apply a static, essentialist noun to a developing child,
+
+35:00.400 --> 35:02.620
+he is autistic, or he is ADHD,
+
+35:03.020 --> 35:06.060
+we alter the entire developmental trajectory.
+
+35:06.540 --> 35:08.200
+The child believes it is permanent.
+
+35:08.360 --> 35:10.100
+The teachers believe it is permanent.
+
+35:10.480 --> 35:12.800
+And theorem 6.1 mathematically proves that,
+
+35:13.040 --> 35:14.240
+because of this looping effect,
+
+35:15.000 --> 35:17.480
+the predictive validity of a label in 2036
+
+35:17.480 --> 35:20.720
+does not prove it was biologically destined in 2026.
+
+35:21.280 --> 35:24.840
+You literally cannot retroactively separate the underlying biology
+
+35:24.840 --> 35:27.360
+from the consequences of the label itself.
+
+35:28.260 --> 35:29.140
+That is heavy.
+
+35:29.500 --> 35:30.520
+But it makes me wonder,
+
+35:31.020 --> 35:33.260
+if labels can shape development over time,
+
+35:33.400 --> 35:36.000
+and can even stall it by changing our expectations,
+
+35:36.820 --> 35:39.720
+how should we accurately measure developmental differences?
+
+35:39.840 --> 35:43.280
+Because we can't ignore the fact that kids do develop at different rates.
+
+35:43.740 --> 35:46.640
+If we can't trust these simplistic diagnostic categories,
+
+35:46.780 --> 35:48.220
+what is the right way to look at it?
+
+35:48.220 --> 35:50.460
+The paper addresses this in Section 7,
+
+35:50.960 --> 35:53.380
+introducing concepts from evolutionary biology,
+
+35:53.900 --> 35:56.240
+neoteny, and selective heterochrony.
+
+35:56.680 --> 35:59.260
+Let's define those because they sound intimidating.
+
+35:59.680 --> 36:02.620
+Heterochrony is simply a change in the timing or rate
+
+36:02.620 --> 36:04.560
+of developmental events during evolution.
+
+36:05.120 --> 36:08.040
+It means different parts of an organism develop at different speeds
+
+36:08.040 --> 36:09.120
+compared to its ancestors.
+
+36:10.160 --> 36:12.920
+Neoteny is a specific type of heterochrony,
+
+36:12.920 --> 36:14.480
+where juvenile traits,
+
+36:14.840 --> 36:16.500
+traits usually associated with youth,
+
+36:16.600 --> 36:19.840
+like curiosity, playfulness, or high neuroplasticity,
+
+36:19.980 --> 36:21.220
+are retained into adulthood
+
+36:21.220 --> 36:23.700
+because the rate of development has slowed down.
+
+36:23.900 --> 36:25.180
+We see this in animals, right?
+
+36:25.320 --> 36:28.120
+Like certain dog breeds that act like puppies their whole lives,
+
+36:28.160 --> 36:30.140
+or the axolotl that keeps its gills.
+
+36:30.460 --> 36:30.820
+Exactly.
+
+36:31.460 --> 36:33.880
+The paper introduces conjecture 7.1,
+
+36:34.360 --> 36:37.960
+which suggests that some characteristics we currently label as autistic
+
+36:37.960 --> 36:41.800
+might actually be the retention of exploratory juvenile traits,
+
+36:41.800 --> 36:43.920
+the kind of prolonged plasticity,
+
+36:44.440 --> 36:46.400
+while other traits, like abstract reasoning,
+
+36:46.760 --> 36:49.620
+might develop typically or even on an accelerated timeline.
+
+36:49.960 --> 36:53.660
+So instead of viewing the person as having a deficit or being broken,
+
+36:53.840 --> 36:57.820
+we should view them as operating on a totally different staggered timeline
+
+36:57.820 --> 36:59.960
+for specific developmental coordinates.
+
+37:00.320 --> 37:01.860
+It's a profound shift in perspective,
+
+37:02.440 --> 37:05.260
+but it comes with a massive mathematical caveat,
+
+37:05.800 --> 37:07.660
+formalized in Proposition 7.2,
+
+37:08.180 --> 37:09.300
+cross-sectional ambiguity.
+
+37:09.300 --> 37:12.500
+Cross-sectional meaning looking at a single point in time.
+
+37:12.740 --> 37:12.840
+Right.
+
+37:13.300 --> 37:16.460
+Looking at a child at age 6 is a cross-sectional view.
+
+37:17.060 --> 37:19.900
+The math proves that a single snapshot cannot tell you
+
+37:19.900 --> 37:22.760
+what the underlying developmental timeline actually is.
+
+37:23.420 --> 37:27.980
+If a child's social skill level is below typical expectations at age 6,
+
+37:28.460 --> 37:30.360
+you cannot mathematically distinguish
+
+37:30.360 --> 37:33.560
+between two completely different biological scenarios.
+
+37:33.780 --> 37:34.700
+What are the two scenarios?
+
+37:34.700 --> 37:38.380
+Scenario A, the child is developing at a slower rate,
+
+37:38.680 --> 37:40.260
+but is retaining high plasticity,
+
+37:40.260 --> 37:44.200
+and will eventually reach the exact same typical final plateau as their peers,
+
+37:44.680 --> 37:45.680
+just a few years later.
+
+37:46.360 --> 37:49.640
+Scenario B, the child is developing at a typical rate,
+
+37:50.040 --> 37:51.960
+but their absolute capacity is lower,
+
+37:52.340 --> 37:55.160
+and they are heading toward a permanently lower final plateau.
+
+37:55.500 --> 37:58.040
+You literally cannot tell the difference from a single snapshot.
+
+37:58.280 --> 38:00.540
+You need to see the whole movie to know the plot.
+
+38:00.540 --> 38:01.180
+Exactly.
+
+38:01.900 --> 38:03.820
+But our current diagnostic systems
+
+38:03.820 --> 38:06.160
+frequently treat these cross-sectional snapshots
+
+38:06.160 --> 38:09.040
+as evidence of permanent biological deficits.
+
+38:09.720 --> 38:12.280
+They mistake a slower rate for a lower capacity.
+
+38:12.700 --> 38:13.660
+So what does this all mean?
+
+38:14.400 --> 38:15.520
+Let me jump ahead in the timeline.
+
+38:16.340 --> 38:19.440
+What does this mean for how we view adult behavior?
+
+38:19.920 --> 38:22.780
+Let's say an autistic child has what the manuals call
+
+38:22.780 --> 38:25.620
+a restricted, repetitive interest in train schedules,
+
+38:25.620 --> 38:27.680
+and 15 years later, as an adult,
+
+38:27.860 --> 38:30.240
+they still have an intense interest in train schedules.
+
+38:30.980 --> 38:33.480
+Doesn't that prove they are stuck on a lower plateau?
+
+38:34.160 --> 38:37.240
+Doesn't the persistence of the behavior prove the deficit?
+
+38:37.920 --> 38:39.720
+The paper dismantles this assumption beautifully
+
+38:39.720 --> 38:41.980
+by distinguishing between reproductive repetition
+
+38:41.980 --> 38:43.840
+and expansive repetition,
+
+38:44.420 --> 38:48.000
+and it uses the example of a professional mathematician to do it.
+
+38:48.360 --> 38:49.680
+Tell me about the mathematician.
+
+38:50.360 --> 38:52.300
+Imagine a highly successful mathematician
+
+38:52.300 --> 38:55.960
+who spends 30 years sitting in an office
+
+38:55.960 --> 39:00.780
+focusing intensely on the exact same narrow class
+
+39:00.780 --> 39:02.180
+of abstract equations.
+
+39:02.860 --> 39:04.200
+They don't want to talk about sports.
+
+39:04.380 --> 39:05.720
+They don't care about small talk.
+
+39:05.880 --> 39:08.540
+They just want to look at these equations.
+
+39:09.400 --> 39:11.340
+If you gave them a coarse behavioral checklist
+
+39:11.340 --> 39:12.640
+from a diagnostic manual,
+
+39:13.080 --> 39:14.460
+they would score perfectly for
+
+39:14.460 --> 39:16.820
+persistent interest in a restricted topic
+
+39:16.820 --> 39:19.780
+and deficits in social reciprocity.
+
+39:19.780 --> 39:22.760
+The static label remains exactly the same
+
+39:22.760 --> 39:23.920
+over 30 years.
+
+39:24.640 --> 39:26.880
+The cross-sectional snapshot looks identical.
+
+39:27.740 --> 39:29.360
+But what is happening internally?
+
+39:30.440 --> 39:31.980
+The mathematician's repertoire,
+
+39:32.340 --> 39:34.220
+what they can actually do with the math,
+
+39:34.460 --> 39:36.020
+the subtle connections they are making,
+
+39:36.260 --> 39:38.440
+the immense depth of their understanding,
+
+39:38.860 --> 39:40.160
+is expanding infinitely.
+
+39:40.900 --> 39:43.040
+The behavior looks repetitive from the outside,
+
+39:43.260 --> 39:44.940
+but it is deeply generative
+
+39:44.940 --> 39:46.280
+and creative on the inside.
+
+39:46.640 --> 39:48.800
+This is expansive repetition.
+
+39:48.800 --> 39:52.020
+Contrast that with reproductive repetition,
+
+39:52.520 --> 39:53.840
+which would be someone writing down
+
+39:53.840 --> 39:56.360
+the exact same equation over and over
+
+39:56.360 --> 39:58.400
+without ever learning anything new from it.
+
+39:59.100 --> 40:01.100
+And Proposition 8.3 proves
+
+40:01.100 --> 40:02.380
+that our diagnostic checklist
+
+40:02.380 --> 40:03.420
+can't tell the difference.
+
+40:03.960 --> 40:06.080
+Mathematically, a coarse description,
+
+40:06.580 --> 40:08.700
+a checklist of observable behaviors,
+
+40:09.220 --> 40:10.600
+cannot distinguish between
+
+40:10.600 --> 40:12.880
+reproductive and expansive histories.
+
+40:13.080 --> 40:15.560
+It just records the constant label.
+
+40:15.560 --> 40:18.560
+Which ties perfectly into what the paper calls
+
+40:18.560 --> 40:20.620
+the myth of overall maturity.
+
+40:21.140 --> 40:22.940
+We have this idea that a person
+
+40:22.940 --> 40:24.380
+can be assigned a single number
+
+40:24.380 --> 40:27.440
+that dictates how mature or functional they are.
+
+40:27.980 --> 40:29.980
+Remark 7.3 points out that
+
+40:29.980 --> 40:31.400
+scalar maturity,
+
+40:31.760 --> 40:34.060
+the idea of a single maturity score,
+
+40:34.280 --> 40:36.140
+is a mathematical fiction.
+
+40:37.000 --> 40:37.620
+Think about it.
+
+40:37.980 --> 40:39.840
+If a person has highly advanced
+
+40:39.840 --> 40:41.480
+abstract symbolic reasoning,
+
+40:41.480 --> 40:44.820
+but retains juvenile exploratory habits,
+
+40:45.200 --> 40:46.400
+dislikes social conventions,
+
+40:46.720 --> 40:48.660
+and hates wearing uncomfortable clothes,
+
+40:48.980 --> 40:51.760
+are they immature or advanced?
+
+40:52.640 --> 40:54.680
+It entirely depends on who writes the test.
+
+40:55.280 --> 40:56.000
+Exactly.
+
+40:56.580 --> 40:58.260
+The score purely reflects
+
+40:58.260 --> 40:59.540
+which specific traits
+
+40:59.540 --> 41:01.460
+the test designer values more.
+
+41:01.760 --> 41:04.160
+There is no neutral, objective law of nature
+
+41:04.160 --> 41:06.660
+that can rank their overall maturity.
+
+41:06.660 --> 41:09.400
+The hierarchy is socially constructed.
+
+41:10.300 --> 41:11.120
+Which leads us directly
+
+41:11.120 --> 41:12.360
+into the fundamental question
+
+41:12.360 --> 41:14.340
+of how we measure human capacity
+
+41:14.340 --> 41:15.460
+in the first place.
+
+41:16.220 --> 41:18.120
+Who are we comparing people to and why?
+
+41:18.760 --> 41:20.080
+Because if the test designer
+
+41:20.080 --> 41:21.460
+dictates the maturity scale,
+
+41:21.640 --> 41:23.160
+they also dictate the baseline
+
+41:23.160 --> 41:24.780
+for what is considered normal.
+
+41:25.300 --> 41:26.780
+This is the subject of Section 9,
+
+41:27.160 --> 41:29.440
+the relativity of reference classes.
+
+41:30.300 --> 41:32.360
+Standardized scores are entirely dependent
+
+41:32.360 --> 41:34.040
+on the reference population chosen.
+
+41:34.040 --> 41:36.540
+Proposition 9.1 points out
+
+41:36.540 --> 41:38.600
+the simple arithmetic reality
+
+41:38.600 --> 41:40.880
+that for any given measurement,
+
+41:41.300 --> 41:42.880
+you can find a reference distribution
+
+41:42.880 --> 41:44.880
+that makes that exact measurement
+
+41:44.880 --> 41:48.000
+look average, exceptional, or deficient.
+
+41:48.400 --> 41:50.680
+The paper uses a pretty wild thought experiment
+
+41:50.680 --> 41:51.840
+to illustrate this.
+
+41:52.140 --> 41:54.000
+The chimp thought experiment.
+
+41:54.460 --> 41:55.280
+Let's walk through it
+
+41:55.280 --> 41:57.000
+because it highlights the absurdity
+
+41:57.000 --> 41:57.880
+of our testing models.
+
+41:58.400 --> 41:58.640
+Okay.
+
+41:59.060 --> 42:00.540
+Imagine a human child
+
+42:00.540 --> 42:02.440
+raised entirely among a troop
+
+42:02.440 --> 42:03.660
+of chimpanzees from birth.
+
+42:04.040 --> 42:06.620
+The child will naturally observe,
+
+42:07.120 --> 42:08.560
+imitate, and adapt
+
+42:08.560 --> 42:09.800
+to the chimp environment.
+
+42:10.560 --> 42:11.980
+They will learn to communicate in hoots.
+
+42:12.320 --> 42:13.480
+They will climb trees.
+
+42:13.820 --> 42:14.660
+They will forage.
+
+42:15.260 --> 42:16.660
+Now imagine a human researcher
+
+42:16.660 --> 42:19.120
+comes along when the kid is 10 years old
+
+42:19.120 --> 42:20.960
+and evaluates that child
+
+42:20.960 --> 42:23.000
+using human standardized tests
+
+42:23.000 --> 42:24.560
+for administrative, social,
+
+42:24.760 --> 42:26.120
+and linguistic competence.
+
+42:26.520 --> 42:27.480
+The child doesn't know
+
+42:27.480 --> 42:28.340
+how to speak English,
+
+42:28.640 --> 42:29.260
+hold a pencil,
+
+42:29.700 --> 42:30.940
+or sit still at a desk.
+
+42:30.940 --> 42:32.520
+They are going to score
+
+42:32.520 --> 42:33.920
+as profoundly limited,
+
+42:34.340 --> 42:35.520
+perhaps categorized
+
+42:35.520 --> 42:36.480
+as having a severe
+
+42:36.480 --> 42:37.640
+developmental disorder.
+
+42:38.260 --> 42:39.620
+But does that test score
+
+42:39.620 --> 42:40.540
+actually establish
+
+42:40.540 --> 42:41.440
+that the child's brain
+
+42:41.440 --> 42:42.860
+has a biological deficit?
+
+42:43.380 --> 42:44.060
+Absolutely not.
+
+42:44.380 --> 42:45.740
+It establishes that the researcher
+
+42:45.740 --> 42:47.440
+used the wrong reference class.
+
+42:48.020 --> 42:48.900
+The child's development
+
+42:48.900 --> 42:50.280
+was perfectly adapted
+
+42:50.280 --> 42:51.000
+to the environment
+
+42:51.000 --> 42:51.720
+they were raised in.
+
+42:51.720 --> 42:52.940
+The score reflects
+
+42:52.940 --> 42:53.860
+a massive lack
+
+42:53.860 --> 42:55.020
+of historical opportunity,
+
+42:55.260 --> 42:56.020
+not a lack
+
+42:56.020 --> 42:57.260
+of biological capacity.
+
+42:57.520 --> 42:59.080
+This logic is formalized
+
+42:59.080 --> 43:00.760
+in Proposition 9.2,
+
+43:01.400 --> 43:02.880
+absence of competence
+
+43:02.880 --> 43:04.220
+without opportunity.
+
+43:04.760 --> 43:06.100
+The theorem states that
+
+43:06.100 --> 43:07.140
+if a person has never
+
+43:07.140 --> 43:08.020
+had the opportunity
+
+43:08.020 --> 43:09.300
+to acquire a skill,
+
+43:09.840 --> 43:10.620
+or crucially,
+
+43:10.800 --> 43:11.720
+if the opportunity
+
+43:11.720 --> 43:12.400
+was presented
+
+43:12.400 --> 43:13.340
+in an environment
+
+43:13.340 --> 43:14.380
+mismatched to how
+
+43:14.380 --> 43:16.040
+their specific brain learns,
+
+43:16.620 --> 43:17.380
+then the fact
+
+43:17.380 --> 43:17.900
+that they haven't
+
+43:17.900 --> 43:18.640
+acquired the skill
+
+43:18.640 --> 43:19.720
+leaves the probability
+
+43:19.720 --> 43:20.500
+of their capacity
+
+43:20.500 --> 43:21.380
+to acquire it
+
+43:21.380 --> 43:22.680
+completely unchanged.
+
+43:23.320 --> 43:24.320
+I want to say that back to you
+
+43:24.320 --> 43:24.940
+just to make sure
+
+43:24.940 --> 43:26.380
+the listener really grasps it.
+
+43:26.760 --> 43:27.620
+If I am never taught
+
+43:27.620 --> 43:28.220
+how to read,
+
+43:28.380 --> 43:29.580
+or if I am taught
+
+43:29.580 --> 43:30.400
+in a way that makes
+
+43:30.400 --> 43:31.380
+no sense to my brain,
+
+43:31.740 --> 43:33.140
+the fact that I can't read
+
+43:33.140 --> 43:33.840
+at age 10
+
+43:33.840 --> 43:35.600
+tells you absolutely nothing
+
+43:35.600 --> 43:36.720
+about whether my brain
+
+43:36.720 --> 43:38.280
+is biologically capable
+
+43:38.280 --> 43:38.740
+of reading.
+
+43:39.220 --> 43:39.700
+Precisely.
+
+43:40.240 --> 43:41.460
+The mathematical probability
+
+43:41.460 --> 43:43.120
+of your innate capacity
+
+43:43.120 --> 43:45.080
+remains completely unchanged
+
+43:45.080 --> 43:46.300
+by the negative test score.
+
+43:46.740 --> 43:47.840
+But as the paper notes,
+
+43:48.320 --> 43:49.260
+in the real world,
+
+43:49.260 --> 43:51.000
+this logic frequently fails.
+
+43:51.300 --> 43:53.140
+Because we routinely mistake
+
+43:53.140 --> 43:54.180
+a lack of opportunity
+
+43:54.180 --> 43:55.560
+for a lack of capacity.
+
+43:56.340 --> 43:57.080
+We test a kid,
+
+43:57.200 --> 43:57.880
+they score poorly
+
+43:57.880 --> 43:58.980
+because the teaching method
+
+43:58.980 --> 44:00.080
+didn't match their coordinates.
+
+44:00.780 --> 44:01.440
+We judge them
+
+44:01.440 --> 44:02.540
+as biologically incapable.
+
+44:03.220 --> 44:04.140
+Because we judge them
+
+44:04.140 --> 44:04.660
+as incapable,
+
+44:05.080 --> 44:06.260
+we withdraw opportunities
+
+44:06.260 --> 44:07.500
+for progressive enrichment.
+
+44:07.940 --> 44:08.380
+We put them
+
+44:08.380 --> 44:09.100
+in a lower track.
+
+44:09.460 --> 44:10.320
+They fail to develop
+
+44:10.320 --> 44:10.740
+the skill.
+
+44:11.220 --> 44:11.840
+And then we point
+
+44:11.840 --> 44:12.480
+to that failure
+
+44:12.480 --> 44:14.280
+to justify our initial
+
+44:14.280 --> 44:15.260
+biological judgment.
+
+44:15.720 --> 44:16.500
+It is a vicious,
+
+44:16.840 --> 44:17.900
+self-validating cycle
+
+44:17.900 --> 44:19.620
+built on a statistical error.
+
+44:20.560 --> 44:21.680
+A standardized test score
+
+44:21.680 --> 44:22.740
+really just reflects
+
+44:22.740 --> 44:23.340
+three things.
+
+44:24.020 --> 44:24.900
+Your initial
+
+44:24.900 --> 44:26.120
+biological constitution,
+
+44:26.880 --> 44:28.500
+your accumulated history
+
+44:28.500 --> 44:29.220
+of opportunities
+
+44:29.220 --> 44:30.380
+and environments,
+
+44:30.640 --> 44:32.240
+and whatever specific
+
+44:32.240 --> 44:33.260
+behaviors the assessment
+
+44:33.260 --> 44:34.500
+happens to reward.
+
+44:35.060 --> 44:36.120
+You cannot isolate
+
+44:36.120 --> 44:36.640
+the biology
+
+44:36.640 --> 44:37.460
+from that mix.
+
+44:37.460 --> 44:39.440
+Okay, this has been
+
+44:39.440 --> 44:41.340
+a massive paradigm shift.
+
+44:41.920 --> 44:42.940
+We have systematically
+
+44:42.940 --> 44:43.800
+dismantled the
+
+44:43.800 --> 44:44.740
+everyday assumptions.
+
+44:45.020 --> 44:45.740
+We've taken apart
+
+44:45.740 --> 44:47.540
+the 80% genetic statistic
+
+44:47.540 --> 44:48.400
+and shown how
+
+44:48.400 --> 44:49.700
+variance isn't cause.
+
+44:49.960 --> 44:50.740
+We've looked at
+
+44:50.740 --> 44:51.940
+composite thresholds
+
+44:51.940 --> 44:52.800
+and how they invent
+
+44:52.800 --> 44:53.420
+syndromes.
+
+44:53.660 --> 44:54.600
+We've explored
+
+44:54.600 --> 44:55.640
+the Berkson illusion,
+
+44:55.940 --> 44:57.320
+the trap of twin studies,
+
+44:57.840 --> 44:58.700
+the observer effect
+
+44:58.700 --> 44:59.120
+of labeling,
+
+44:59.360 --> 44:59.780
+and the myth
+
+44:59.780 --> 45:01.120
+of scalar maturity.
+
+45:01.820 --> 45:03.380
+So, what is
+
+45:03.380 --> 45:04.200
+the actual truth?
+
+45:04.700 --> 45:05.660
+How do we empirically
+
+45:05.660 --> 45:06.840
+test how the human brain
+
+45:06.840 --> 45:08.000
+works if we can't trust
+
+45:08.000 --> 45:09.100
+the diagnostic boxes
+
+45:09.100 --> 45:10.020
+we currently use?
+
+45:10.380 --> 45:11.380
+Section 10 of the paper
+
+45:11.380 --> 45:12.660
+outlines the path forward.
+
+45:13.320 --> 45:14.540
+It sets up four distinct
+
+45:14.540 --> 45:15.420
+empirical models
+
+45:15.420 --> 45:16.300
+for human behavior
+
+45:16.300 --> 45:18.280
+and argues that future science
+
+45:18.280 --> 45:19.040
+must find ways
+
+45:19.040 --> 45:20.260
+to adjudicate between them.
+
+45:20.940 --> 45:21.540
+Let's lay out
+
+45:21.540 --> 45:22.220
+the four models.
+
+45:23.020 --> 45:23.720
+Model 1 is the
+
+45:23.720 --> 45:25.040
+common liability model.
+
+45:25.520 --> 45:26.340
+This is the traditional
+
+45:26.340 --> 45:27.440
+mainstream assumption.
+
+45:28.080 --> 45:29.080
+It posits that there is
+
+45:29.080 --> 45:30.560
+one core genetic factor,
+
+45:31.040 --> 45:33.060
+one unified biological thing,
+
+45:33.280 --> 45:34.500
+that causes all the
+
+45:34.500 --> 45:35.640
+disparate traits of autism.
+
+45:35.640 --> 45:37.000
+The search for the
+
+45:37.000 --> 45:37.760
+autism gene.
+
+45:38.700 --> 45:39.500
+Model 2 is the
+
+45:39.500 --> 45:40.380
+fractionable model.
+
+45:41.120 --> 45:41.820
+This suggests that
+
+45:41.820 --> 45:42.600
+distinct traits,
+
+45:42.900 --> 45:43.320
+for example,
+
+45:43.700 --> 45:44.800
+sensory sensitivities
+
+45:44.800 --> 45:46.620
+versus repetitive behaviors,
+
+45:47.160 --> 45:47.640
+actually have
+
+45:47.640 --> 45:48.660
+completely distinct
+
+45:48.660 --> 45:49.540
+genetic causes
+
+45:49.540 --> 45:50.620
+and unique
+
+45:50.620 --> 45:51.660
+developmental timelines.
+
+45:52.320 --> 45:52.980
+They just happen
+
+45:52.980 --> 45:54.080
+to co-occur sometimes,
+
+45:54.240 --> 45:55.680
+or we've artificially
+
+45:55.680 --> 45:56.380
+grouped them together
+
+45:56.380 --> 45:57.240
+in our manuals.
+
+45:57.680 --> 45:58.180
+Model 3?
+
+45:59.040 --> 45:59.800
+Model 3 is the
+
+45:59.800 --> 46:00.740
+aggregation model.
+
+46:01.640 --> 46:02.400
+This is essentially
+
+46:02.400 --> 46:03.020
+the pervasive
+
+46:03.020 --> 46:04.340
+particularity syndrome
+
+46:04.340 --> 46:05.400
+satire come to life.
+
+46:05.640 --> 46:07.040
+It posits that
+
+46:07.040 --> 46:07.620
+a diagnosis
+
+46:07.620 --> 46:08.420
+simply gathers
+
+46:08.420 --> 46:09.440
+entirely separate,
+
+46:09.660 --> 46:10.660
+independently heritable
+
+46:10.660 --> 46:11.740
+temperamental traits
+
+46:11.740 --> 46:13.280
+and forces them together
+
+46:13.280 --> 46:14.180
+through a human-made
+
+46:14.180 --> 46:14.960
+threshold rule.
+
+46:15.600 --> 46:16.140
+And the final model?
+
+46:16.740 --> 46:17.880
+Model 4 is the
+
+46:17.880 --> 46:18.920
+developmental interaction
+
+46:18.920 --> 46:19.260
+model.
+
+46:19.620 --> 46:20.460
+It is the most complex.
+
+46:21.180 --> 46:22.320
+It combines the ideas
+
+46:22.320 --> 46:23.020
+of neoteny,
+
+46:23.380 --> 46:24.520
+varying rates of development,
+
+46:24.800 --> 46:25.420
+and the profound
+
+46:25.420 --> 46:26.160
+interaction with
+
+46:26.160 --> 46:27.120
+environmental enrichment
+
+46:27.120 --> 46:28.260
+and looping effects
+
+46:28.260 --> 46:28.720
+over time.
+
+46:28.920 --> 46:30.020
+So looking at the
+
+46:30.020 --> 46:30.940
+modern landscape of
+
+46:30.940 --> 46:31.240
+genetics,
+
+46:31.380 --> 46:32.000
+which model is
+
+46:32.000 --> 46:32.540
+actually winning?
+
+46:32.700 --> 46:33.300
+What does the data
+
+46:33.300 --> 46:33.640
+support?
+
+46:33.640 --> 46:34.960
+The paper points out
+
+46:34.960 --> 46:36.180
+that recent massive
+
+46:36.180 --> 46:37.140
+technological leaps
+
+46:37.140 --> 46:37.960
+in data collection,
+
+46:38.460 --> 46:39.760
+specifically genome-wide
+
+46:39.760 --> 46:40.760
+association studies,
+
+46:40.880 --> 46:41.460
+or GWAS,
+
+46:42.000 --> 46:43.460
+massive exome sequencing,
+
+46:43.720 --> 46:44.840
+and structural equation
+
+46:44.840 --> 46:46.040
+models are actually
+
+46:46.040 --> 46:47.280
+counting heavily against
+
+46:47.280 --> 46:47.920
+the traditional
+
+46:47.920 --> 46:49.300
+common liability model.
+
+46:49.720 --> 46:50.180
+Why?
+
+46:50.320 --> 46:50.980
+What did they find
+
+46:50.980 --> 46:51.700
+when they scanned
+
+46:51.700 --> 46:52.780
+millions of genomes?
+
+46:53.200 --> 46:54.000
+They found that the
+
+46:54.000 --> 46:54.820
+genetics of these
+
+46:54.820 --> 46:55.960
+behavioral categories
+
+46:55.960 --> 46:57.380
+are highly polygenic,
+
+46:57.720 --> 46:58.760
+wildly heterogeneous,
+
+46:58.980 --> 47:00.320
+and often domain-specific.
+
+47:00.660 --> 47:01.400
+Meaning there is no
+
+47:01.400 --> 47:01.960
+single gene?
+
+47:01.960 --> 47:03.000
+There are hundreds,
+
+47:03.140 --> 47:03.680
+maybe thousands,
+
+47:03.960 --> 47:05.240
+of tiny genetic variations,
+
+47:05.600 --> 47:06.140
+and they affect
+
+47:06.140 --> 47:06.900
+different traits
+
+47:06.900 --> 47:08.280
+entirely independently
+
+47:08.280 --> 47:08.960
+of one another.
+
+47:09.080 --> 47:09.360
+Exactly.
+
+47:10.120 --> 47:11.020
+And the expert explains
+
+47:11.020 --> 47:11.940
+this through equation
+
+47:11.940 --> 47:12.820
+three in the paper,
+
+47:12.960 --> 47:13.880
+which looks at the
+
+47:13.880 --> 47:14.620
+crucial difference
+
+47:14.620 --> 47:15.340
+between genetic
+
+47:15.340 --> 47:16.100
+predictability
+
+47:16.100 --> 47:17.640
+and causal mediation.
+
+47:18.120 --> 47:18.960
+This is where we have
+
+47:18.960 --> 47:19.580
+to talk about
+
+47:19.580 --> 47:20.160
+pleiotropy.
+
+47:20.640 --> 47:21.100
+Pleiotropy,
+
+47:21.300 --> 47:22.400
+another heavy term.
+
+47:22.560 --> 47:23.240
+I need you to
+
+47:23.240 --> 47:24.400
+translate that into English.
+
+47:24.480 --> 47:25.580
+What is the mechanism there?
+
+47:25.900 --> 47:26.760
+Pleiotropy occurs
+
+47:26.760 --> 47:28.080
+when one single gene
+
+47:28.080 --> 47:29.600
+influences multiple,
+
+47:29.960 --> 47:30.840
+seemingly entirely
+
+47:30.840 --> 47:32.340
+unrelated phenotypic traits.
+
+47:33.140 --> 47:33.600
+For example,
+
+47:33.800 --> 47:34.520
+there might be a gene
+
+47:34.520 --> 47:35.220
+that influences
+
+47:35.220 --> 47:35.900
+how your brain
+
+47:35.900 --> 47:37.100
+processes loud noises,
+
+47:37.480 --> 47:39.160
+but that exact same gene
+
+47:39.160 --> 47:40.620
+also influences
+
+47:40.620 --> 47:41.220
+the motility
+
+47:41.220 --> 47:42.200
+of your digestive tract.
+
+47:42.540 --> 47:44.020
+Okay, so the same
+
+47:44.020 --> 47:44.640
+piece of code
+
+47:44.640 --> 47:45.680
+affects your ears
+
+47:45.680 --> 47:46.880
+and your stomach.
+
+47:47.220 --> 47:47.520
+Yes.
+
+47:48.220 --> 47:49.420
+Now, imagine a researcher
+
+47:49.420 --> 47:50.680
+discovers that people
+
+47:50.680 --> 47:51.740
+with a certain diagnosis
+
+47:51.740 --> 47:53.440
+often have this gene.
+
+47:53.760 --> 47:54.500
+They might assume
+
+47:54.500 --> 47:55.560
+that noise-sensitive
+
+47:55.560 --> 47:56.620
+digestion syndrome
+
+47:56.620 --> 47:57.480
+is a singular,
+
+47:58.120 --> 47:58.660
+cohesive,
+
+47:59.340 --> 48:00.640
+biological brain disorder.
+
+48:00.840 --> 48:01.960
+But it's not.
+
+48:02.660 --> 48:03.220
+The traits are
+
+48:03.220 --> 48:04.200
+biologically linked
+
+48:04.200 --> 48:05.260
+at the genetic level,
+
+48:05.480 --> 48:06.880
+but they do not cause
+
+48:06.880 --> 48:08.880
+a unified psychological syndrome.
+
+48:09.100 --> 48:09.760
+Even if we can
+
+48:09.760 --> 48:10.580
+accurately predict
+
+48:10.580 --> 48:11.300
+that someone will have
+
+48:11.300 --> 48:11.940
+both traits
+
+48:11.940 --> 48:12.760
+based on their DNA,
+
+48:13.000 --> 48:14.080
+it doesn't prove
+
+48:14.080 --> 48:14.960
+those traits add up
+
+48:14.960 --> 48:15.500
+to a single
+
+48:15.500 --> 48:16.600
+psychological entity.
+
+48:16.900 --> 48:17.360
+Precisely.
+
+48:17.820 --> 48:18.780
+And this leads
+
+48:18.780 --> 48:19.400
+to the paper's
+
+48:19.400 --> 48:20.880
+ultimate driving call
+
+48:20.880 --> 48:21.300
+to action
+
+48:21.300 --> 48:22.460
+for the scientific community.
+
+48:22.900 --> 48:23.840
+If we want to truly
+
+48:23.840 --> 48:25.240
+understand human variation,
+
+48:25.540 --> 48:27.060
+we have to decouple
+
+48:27.060 --> 48:27.580
+the traits.
+
+48:28.220 --> 48:28.840
+We have to stop
+
+48:28.840 --> 48:29.800
+forcing everything
+
+48:29.800 --> 48:31.380
+into the autism box
+
+48:31.380 --> 48:32.840
+or the ADHD box
+
+48:32.840 --> 48:33.960
+and assuming a single
+
+48:33.960 --> 48:34.860
+underlying condition.
+
+48:35.280 --> 48:36.000
+We need to study
+
+48:36.000 --> 48:37.000
+sensory integration
+
+48:37.000 --> 48:38.120
+completely on its own.
+
+48:38.500 --> 48:39.180
+We need to study
+
+48:39.180 --> 48:39.960
+motor coordination
+
+48:39.960 --> 48:40.460
+on its own.
+
+48:40.660 --> 48:41.260
+We need to study
+
+48:41.260 --> 48:42.060
+social inference
+
+48:42.060 --> 48:43.300
+and language processing
+
+48:43.300 --> 48:43.960
+independently.
+
+48:44.220 --> 48:45.360
+It is a demand
+
+48:45.360 --> 48:46.680
+for a much more precise,
+
+48:47.240 --> 48:47.560
+granular,
+
+48:48.120 --> 48:48.940
+and ultimately
+
+48:48.940 --> 48:50.400
+more respectful science
+
+48:50.400 --> 48:51.280
+of human development.
+
+48:51.760 --> 48:52.560
+One that looks
+
+48:52.560 --> 48:53.240
+at the actual
+
+48:53.240 --> 48:54.600
+mechanisms of variation
+
+48:54.600 --> 48:56.020
+rather than the
+
+48:56.020 --> 48:57.060
+statistical artifacts
+
+48:57.060 --> 48:57.760
+of our own
+
+48:57.760 --> 48:58.980
+diagnostic manuals.
+
+48:58.980 --> 49:00.320
+So, as we wrap up
+
+49:00.320 --> 49:01.440
+this incredible journey
+
+49:01.440 --> 49:02.220
+through Flyxion's
+
+49:02.220 --> 49:02.600
+mathematics,
+
+49:02.880 --> 49:03.680
+I think it's vital
+
+49:03.680 --> 49:04.720
+to synthesize
+
+49:04.720 --> 49:05.740
+exactly where we've
+
+49:05.740 --> 49:06.000
+landed.
+
+49:06.640 --> 49:07.500
+The paper leaves us
+
+49:07.500 --> 49:08.760
+with five deliberate
+
+49:08.760 --> 49:10.080
+negative conclusions,
+
+49:10.320 --> 49:11.060
+five assumptions
+
+49:11.060 --> 49:12.140
+that the math
+
+49:12.140 --> 49:13.520
+mathematically proves
+
+49:13.520 --> 49:14.780
+we cannot make.
+
+49:15.020 --> 49:15.640
+Let's review them.
+
+49:16.280 --> 49:16.740
+Number one,
+
+49:17.780 --> 49:18.880
+heritability does not
+
+49:18.880 --> 49:20.180
+establish causal unity.
+
+49:20.920 --> 49:21.820
+Just because a syndrome
+
+49:21.820 --> 49:23.400
+has a high genetic variance
+
+49:23.400 --> 49:24.820
+does not mean it is
+
+49:24.820 --> 49:25.960
+a single cohesive
+
+49:25.960 --> 49:27.060
+biological entity.
+
+49:28.140 --> 49:28.640
+Number two,
+
+49:29.480 --> 49:30.460
+heritability does not
+
+49:30.460 --> 49:31.720
+establish immutability.
+
+49:32.480 --> 49:33.460
+High genetic estimate
+
+49:33.460 --> 49:34.360
+does not mean a trait
+
+49:34.360 --> 49:35.680
+is fixed destiny
+
+49:35.680 --> 49:36.980
+or immune to
+
+49:36.980 --> 49:38.560
+environmental enrichment.
+
+49:38.960 --> 49:39.760
+The reachable set.
+
+49:40.380 --> 49:41.200
+Number three,
+
+49:42.040 --> 49:43.280
+absence of competence
+
+49:43.280 --> 49:44.460
+when opportunity
+
+49:44.460 --> 49:45.960
+was absent or mismatched
+
+49:45.960 --> 49:47.320
+does not establish
+
+49:47.320 --> 49:48.080
+an absence of
+
+49:48.080 --> 49:49.300
+biological capacity.
+
+49:49.660 --> 49:50.500
+The chimp experiment.
+
+49:51.220 --> 49:51.940
+Number four,
+
+49:51.940 --> 49:53.240
+the persistence
+
+49:53.240 --> 49:54.520
+of juvenile traits
+
+49:54.520 --> 49:55.360
+does not mean
+
+49:55.360 --> 49:56.500
+global immaturity.
+
+49:57.200 --> 49:58.100
+Repetition can be
+
+49:58.100 --> 49:59.180
+profoundly expansive.
+
+49:59.180 --> 50:00.400
+Like the mathematician.
+
+50:01.320 --> 50:01.900
+And number five,
+
+50:02.720 --> 50:03.320
+the fact that a
+
+50:03.320 --> 50:04.200
+diagnostic label
+
+50:04.200 --> 50:05.240
+accurately predicts
+
+50:05.240 --> 50:06.100
+a person's future
+
+50:06.100 --> 50:07.360
+does not establish
+
+50:07.360 --> 50:07.960
+that the label
+
+50:07.960 --> 50:09.240
+was biologically valid
+
+50:09.240 --> 50:09.860
+beforehand.
+
+50:10.580 --> 50:11.280
+Predictive validity
+
+50:11.280 --> 50:12.240
+can simply be
+
+50:12.240 --> 50:13.320
+a self-fulfilling prophecy.
+
+50:13.740 --> 50:14.940
+It completely
+
+50:14.940 --> 50:16.220
+shifts the ground
+
+50:16.220 --> 50:17.060
+beneath your feet.
+
+50:17.640 --> 50:18.260
+It forces you
+
+50:18.260 --> 50:18.780
+to rethink
+
+50:18.780 --> 50:19.740
+every article
+
+50:19.740 --> 50:21.080
+you've ever read
+
+50:21.080 --> 50:21.840
+about the genetics
+
+50:21.840 --> 50:22.440
+of behavior.
+
+50:23.120 --> 50:24.040
+Which leaves me
+
+50:24.040 --> 50:24.800
+with a final thought
+
+50:24.800 --> 50:25.420
+for you,
+
+50:25.480 --> 50:25.840
+the listener.
+
+50:26.580 --> 50:27.100
+It's something
+
+50:27.100 --> 50:27.820
+not explicitly
+
+50:27.820 --> 50:29.020
+debated in the episode
+
+50:29.020 --> 50:30.100
+but built directly
+
+50:30.100 --> 50:30.920
+on everything
+
+50:30.920 --> 50:32.120
+we just unpacked.
+
+50:32.500 --> 50:33.240
+I'm curious
+
+50:33.240 --> 50:33.960
+where you're taking this.
+
+50:34.200 --> 50:35.020
+What if we stopped
+
+50:35.020 --> 50:36.260
+thinking of human neurology
+
+50:36.260 --> 50:37.080
+as a series of
+
+50:37.080 --> 50:38.380
+bounded territories?
+
+50:38.820 --> 50:39.500
+What if we stopped
+
+50:39.500 --> 50:40.540
+viewing the mind
+
+50:40.540 --> 50:41.380
+as a landscape
+
+50:41.380 --> 50:42.740
+divided by the fences
+
+50:42.740 --> 50:43.860
+of clinical boxes?
+
+50:44.660 --> 50:45.080
+Autistic,
+
+50:45.640 --> 50:46.080
+typical,
+
+50:46.080 --> 50:47.260
+disordered,
+
+50:47.520 --> 50:47.860
+functional?
+
+50:48.540 --> 50:49.440
+What if,
+
+50:49.560 --> 50:49.840
+instead,
+
+50:50.300 --> 50:51.680
+we viewed human development
+
+50:51.680 --> 50:53.200
+as a near-infinite
+
+50:53.200 --> 50:54.380
+multidimensional
+
+50:54.380 --> 50:55.700
+coordinate space?
+
+50:56.220 --> 50:56.740
+A space where
+
+50:56.740 --> 50:57.880
+every single individual
+
+50:57.880 --> 50:58.700
+is navigating
+
+50:58.700 --> 50:59.820
+their own unique
+
+50:59.820 --> 51:00.360
+trajectory
+
+51:00.360 --> 51:01.720
+across thousands
+
+51:01.720 --> 51:02.460
+of different axes,
+
+51:02.640 --> 51:03.000
+sensory,
+
+51:03.240 --> 51:03.480
+motor,
+
+51:03.820 --> 51:04.140
+social,
+
+51:04.360 --> 51:04.700
+linguistic.
+
+51:05.140 --> 51:05.740
+Exactly.
+
+51:06.560 --> 51:07.140
+If every human
+
+51:07.140 --> 51:08.160
+is just a unique
+
+51:08.160 --> 51:09.200
+set of developmental
+
+51:09.200 --> 51:09.640
+coordinates,
+
+51:09.940 --> 51:11.020
+then what we call
+
+51:11.020 --> 51:11.620
+disorders
+
+51:11.620 --> 51:12.900
+aren't broken
+
+51:12.900 --> 51:13.960
+biological machines.
+
+51:14.480 --> 51:15.180
+They are just
+
+51:15.180 --> 51:15.560
+the friction
+
+51:15.560 --> 51:16.460
+between a unique
+
+51:16.460 --> 51:17.480
+coordinate profile
+
+51:17.480 --> 51:18.480
+and a society
+
+51:18.480 --> 51:19.520
+that was rigidly
+
+51:19.520 --> 51:20.300
+built to accommodate
+
+51:20.300 --> 51:21.520
+a very specific
+
+51:21.520 --> 51:22.260
+narrow cluster
+
+51:22.260 --> 51:22.820
+of coordinates.
+
+51:23.200 --> 51:23.700
+The friction
+
+51:23.700 --> 51:24.500
+is the disorder,
+
+51:24.800 --> 51:25.380
+not the person.
+
+51:25.900 --> 51:26.440
+How much of what
+
+51:26.440 --> 51:26.920
+you consider
+
+51:26.920 --> 51:27.420
+your own
+
+51:27.420 --> 51:28.680
+hardwired flaws,
+
+51:29.180 --> 51:29.960
+your anxieties,
+
+51:30.300 --> 51:31.080
+your sensitivities,
+
+51:31.340 --> 51:31.900
+your struggles
+
+51:31.900 --> 51:32.580
+to focus,
+
+51:33.020 --> 51:33.840
+are actually just
+
+51:33.840 --> 51:34.520
+a mismatch
+
+51:34.520 --> 51:35.180
+between your
+
+51:35.180 --> 51:36.160
+specific coordinates
+
+51:36.160 --> 51:36.880
+and your current
+
+51:36.880 --> 51:37.280
+environment?
+
+51:38.000 --> 51:38.560
+If you change
+
+51:38.560 --> 51:39.180
+the oven,
+
+51:39.760 --> 51:40.380
+how much
+
+51:40.380 --> 51:40.960
+would the cake
+
+51:40.960 --> 51:41.420
+change?
+
+51:41.880 --> 51:42.740
+That is the
+
+51:42.740 --> 51:43.100
+ultimate
+
+51:43.100 --> 51:44.540
+unanswered question
+
+51:44.540 --> 51:45.660
+of the reachable
+
+51:45.660 --> 51:45.960
+set.
+
+51:46.880 --> 51:47.740
+And it's a question
+
+51:47.740 --> 51:48.280
+that science
+
+51:48.280 --> 51:49.340
+is only just
+
+51:49.340 --> 51:50.280
+beginning to ask.
+
+51:51.000 --> 51:51.740
+Thank you so much
+
+51:51.740 --> 51:52.420
+for joining us
+
+51:52.420 --> 51:53.180
+on this deep dive.
+
+51:53.560 --> 51:54.520
+We hope it encourages
+
+51:54.520 --> 51:55.160
+you to question
+
+51:55.160 --> 51:55.700
+the labels you
+
+51:55.700 --> 51:56.500
+apply to yourself,
+
+51:56.860 --> 51:57.400
+the labels you
+
+51:57.400 --> 51:58.140
+apply to others,
+
+51:58.360 --> 51:59.400
+and the invisible
+
+51:59.400 --> 52:00.380
+math that shapes
+
+52:00.380 --> 52:00.860
+our world.
+
+52:01.420 --> 52:02.180
+Until next time.
+

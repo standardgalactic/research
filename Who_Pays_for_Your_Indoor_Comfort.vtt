@@ -1,0 +1,7952 @@
+WEBVTT
+
+00:00.000 --> 00:02.400
+So I want you to imagine a modern office building, right?
+
+00:02.460 --> 00:03.480
+It's the middle of winter.
+
+00:03.640 --> 00:04.560
+Okay, I'm picturing it.
+
+00:04.740 --> 00:08.040
+The thermostat on the wall is set to, say, 20 degrees Celsius.
+
+00:08.240 --> 00:11.100
+It's a perfectly comfortable, completely standard room temperature.
+
+00:11.360 --> 00:11.620
+Right.
+
+00:12.080 --> 00:15.320
+But now imagine there's a localized glitch in the heating system,
+
+00:15.620 --> 00:19.080
+and the temperature in that specific office drops down to 15 degrees.
+
+00:19.400 --> 00:20.980
+Well, people are definitely going to notice that.
+
+00:21.220 --> 00:21.580
+Exactly.
+
+00:22.020 --> 00:23.760
+I mean, it's still well above freezing.
+
+00:23.900 --> 00:24.940
+It's just a bit chilly.
+
+00:24.940 --> 00:26.720
+You might need to, you know, put on a sweater.
+
+00:27.320 --> 00:29.800
+But in the context of a modern office environment,
+
+00:30.000 --> 00:33.480
+that five-degree drop triggers an absolute emergency.
+
+00:33.780 --> 00:34.060
+Oh, yeah.
+
+00:34.480 --> 00:35.500
+The emails start flying.
+
+00:35.800 --> 00:38.800
+People are literally shivering in their ergonomic mesh chairs.
+
+00:39.120 --> 00:41.240
+The facilities manager is getting bombarded,
+
+00:41.560 --> 00:44.640
+and a high-priority maintenance ticket gets opened immediately.
+
+00:45.060 --> 00:47.020
+Because it's treated as a fundamental defect.
+
+00:47.640 --> 00:49.700
+The environment has failed the human,
+
+00:50.160 --> 00:52.900
+and the organization mobilizes to correct that failure right away.
+
+00:53.140 --> 00:53.380
+Right.
+
+00:53.380 --> 00:55.060
+But here is where it gets crazy.
+
+00:55.600 --> 00:58.160
+To fix that rooftop HVAC unit,
+
+00:58.160 --> 01:00.720
+or, you know, to repair the external ventilation system
+
+01:00.720 --> 01:01.880
+that actually caused the glitch,
+
+01:02.480 --> 01:04.100
+a technician is dispatched.
+
+01:04.320 --> 01:05.760
+And that technician is going outside.
+
+01:06.260 --> 01:06.500
+Yes.
+
+01:06.620 --> 01:07.460
+And to do their job,
+
+01:07.540 --> 01:10.100
+they might have to spend the next six hours working outdoors
+
+01:10.100 --> 01:13.300
+in a literal blizzard at minus 20 degrees Celsius.
+
+01:13.660 --> 01:14.340
+Which is brutal.
+
+01:14.700 --> 01:15.180
+It is.
+
+01:15.400 --> 01:17.600
+But for them, that minus 20 is not a crisis.
+
+01:17.820 --> 01:18.620
+It's not a malfunction.
+
+01:19.340 --> 01:21.440
+I mean, nobody is calling the facilities manager
+
+01:21.440 --> 01:24.060
+to complain that the sky is too cold.
+
+01:24.060 --> 01:26.700
+It is simply considered part of the job.
+
+01:27.660 --> 01:29.840
+You have this 35-degree difference
+
+01:29.840 --> 01:31.940
+separating the conditions that are deemed
+
+01:31.940 --> 01:34.520
+totally unacceptable for the office worker
+
+01:34.520 --> 01:36.320
+from the conditions that are just,
+
+01:36.840 --> 01:38.840
+well, an ordinary Tuesday for the technician.
+
+01:39.240 --> 01:41.020
+And if we connect this to the bigger picture,
+
+01:41.400 --> 01:43.720
+it really exposes an incredible blind spot
+
+01:43.720 --> 01:45.840
+in how we measure human progress.
+
+01:46.340 --> 01:49.300
+So, welcome to today's deep dive.
+
+01:49.300 --> 01:53.360
+We are exploring this fascinating December 2026 paper
+
+01:53.360 --> 01:55.000
+by independent researcher Flyxion
+
+01:55.000 --> 01:57.180
+titled Occupational Suffering
+
+01:57.180 --> 01:59.060
+and the Priorities of Technological Innovation.
+
+01:59.400 --> 02:00.420
+That's such a good paper.
+
+02:00.840 --> 02:01.560
+It really is.
+
+02:02.180 --> 02:04.080
+Our mission today is to completely change
+
+02:04.080 --> 02:06.060
+how you view your own physical comfort,
+
+02:06.440 --> 02:08.360
+whether you're sitting in a climate-controlled room,
+
+02:08.760 --> 02:09.680
+driving a heated car,
+
+02:09.840 --> 02:11.920
+or just, you know, adjusting your thermostat.
+
+02:12.320 --> 02:14.120
+We are going to examine the massive,
+
+02:14.340 --> 02:16.460
+largely unrecorded asymmetry
+
+02:16.460 --> 02:18.580
+between the comfort we expect as consumers
+
+02:18.580 --> 02:20.720
+and the physical suffering endured
+
+02:20.720 --> 02:22.680
+by the people who maintain that comfort for us.
+
+02:23.020 --> 02:23.900
+We're basically looking at
+
+02:23.900 --> 02:25.500
+why the rules are so radically different
+
+02:25.500 --> 02:26.900
+depending on which side of the window
+
+02:26.900 --> 02:27.620
+you're standing on.
+
+02:27.740 --> 02:28.040
+Exactly.
+
+02:28.600 --> 02:31.220
+We'll unpack the actual physics of winter workwear.
+
+02:31.480 --> 02:33.100
+We'll dive into the economic theory
+
+02:33.100 --> 02:34.360
+behind what the author calls
+
+02:34.360 --> 02:36.560
+assigned experiential costs.
+
+02:37.020 --> 02:40.300
+And we'll look at why a pristine corporate safety record
+
+02:40.300 --> 02:42.440
+might actually be acting as a smokescreen
+
+02:42.440 --> 02:45.200
+for immense, chronic physical pain.
+
+02:45.720 --> 02:47.020
+Because the genius of this paper
+
+02:47.020 --> 02:48.760
+is that it doesn't just complain about the cold.
+
+02:49.460 --> 02:50.660
+It uses the very tangible,
+
+02:50.880 --> 02:53.400
+very relatable experience of winter workwear
+
+02:53.400 --> 02:55.240
+as a wedge to crack open
+
+02:55.240 --> 02:57.000
+much larger questions about society.
+
+02:57.180 --> 02:58.380
+It's a great framing device.
+
+02:58.760 --> 03:00.480
+It asks why our technological ambition,
+
+03:00.660 --> 03:02.160
+our drive to engineer friction
+
+03:02.160 --> 03:03.720
+and discomfort out of existence,
+
+03:04.320 --> 03:05.480
+seems to abruptly stop
+
+03:05.480 --> 03:06.740
+at the boundaries of consumption
+
+03:06.740 --> 03:09.100
+and leaves the conditions of production
+
+03:09.100 --> 03:11.060
+and maintenance essentially in the dark ages.
+
+03:11.380 --> 03:13.200
+So let's start with that boundary.
+
+03:13.200 --> 03:16.220
+The window separating that 20 degree office
+
+03:16.220 --> 03:18.160
+from the minus 20 degree roof.
+
+03:18.720 --> 03:20.580
+If we actually look at the regulatory standards
+
+03:20.580 --> 03:21.720
+governing human temperature,
+
+03:21.920 --> 03:23.780
+there are two completely different sets of rules
+
+03:23.780 --> 03:26.260
+dictating what a human body is supposed to endure.
+
+03:26.500 --> 03:27.240
+Night and day difference.
+
+03:27.680 --> 03:29.040
+Let's look at the inside first,
+
+03:29.260 --> 03:31.640
+what the author calls the realm of consumption.
+
+03:32.580 --> 03:35.000
+How is indoor comfort actually defined
+
+03:35.000 --> 03:36.720
+by the people who build these systems?
+
+03:37.060 --> 03:38.500
+So the foundational benchmark here
+
+03:38.500 --> 03:39.800
+is the ASHRAE standard.
+
+03:39.800 --> 03:42.920
+That stands for the American Society of Heating,
+
+03:43.180 --> 03:45.040
+Refrigerating, and Air Conditioning Engineers.
+
+03:46.340 --> 03:48.880
+And when they define acceptable thermal conditions
+
+03:48.880 --> 03:50.160
+for occupied interiors,
+
+03:50.340 --> 03:52.940
+they don't define it in terms of biological survival
+
+03:52.940 --> 03:54.640
+or like tissue damage.
+
+03:54.780 --> 03:55.060
+Right.
+
+03:55.300 --> 03:57.380
+They define thermal comfort strictly as
+
+03:57.380 --> 04:00.640
+the condition of mind that expresses satisfaction
+
+04:00.640 --> 04:02.320
+with the thermal environment
+
+04:02.320 --> 04:04.780
+assessed by subjective evaluation.
+
+04:05.540 --> 04:07.600
+A condition of mind.
+
+04:07.760 --> 04:09.620
+I mean, that is wild to me.
+
+04:09.620 --> 04:10.520
+It's very psychological.
+
+04:10.640 --> 04:12.200
+It is entirely subjective.
+
+04:12.500 --> 04:14.460
+It's not about whether you are medically safe.
+
+04:14.460 --> 04:17.180
+It's about whether you feel sufficiently catered to.
+
+04:17.360 --> 04:19.700
+It's literally about vibes.
+
+04:19.960 --> 04:20.740
+Yeah, it really is.
+
+04:20.780 --> 04:20.940
+Yeah.
+
+04:21.040 --> 04:23.080
+And it's actually mathematically codified.
+
+04:23.380 --> 04:25.980
+The engineering basis for this subjective standard
+
+04:25.980 --> 04:28.700
+was largely developed by a researcher named Fanger
+
+04:28.700 --> 04:29.960
+back in the 1970s.
+
+04:29.980 --> 04:30.200
+Oh, really?
+
+04:30.520 --> 04:30.760
+Yeah.
+
+04:31.180 --> 04:32.880
+Fanger built this foundational model
+
+04:32.880 --> 04:35.620
+that took variables like clothing insulation,
+
+04:36.320 --> 04:38.000
+metabolic rate, airspeed,
+
+04:38.000 --> 04:39.360
+radiant temperature, or humidity.
+
+04:39.720 --> 04:42.500
+And he used them to calculate a specific metric.
+
+04:42.840 --> 04:44.280
+Which was what?
+
+04:44.620 --> 04:47.400
+The predicted percentage of dissatisfied.
+
+04:47.660 --> 04:47.980
+Wow.
+
+04:48.620 --> 04:49.160
+Dissatisfied.
+
+04:49.280 --> 04:49.800
+Not injured.
+
+04:50.460 --> 04:50.880
+Exactly.
+
+04:51.540 --> 04:54.600
+The entire orientation of modern indoor environmental management
+
+04:54.600 --> 04:56.480
+is to minimize that percentage.
+
+04:56.480 --> 04:58.860
+If too many people feel a draft
+
+04:58.860 --> 05:01.020
+or, I don't know, feel slightly clammy,
+
+05:01.460 --> 05:03.740
+the building is failing its performance requirements.
+
+05:04.160 --> 05:07.140
+The goal is literal, documented satisfaction.
+
+05:07.620 --> 05:09.600
+So the consumer standard is the prevention
+
+05:09.600 --> 05:12.500
+of even mild subjective dissatisfaction.
+
+05:12.960 --> 05:13.160
+Right.
+
+05:13.360 --> 05:16.580
+Now, what happens when that technician walks out the door
+
+05:16.580 --> 05:18.100
+and climbs onto the roof?
+
+05:18.480 --> 05:20.000
+Do they fall under a different standard,
+
+05:20.260 --> 05:22.440
+or does the standard just acknowledge that,
+
+05:22.480 --> 05:24.620
+well, outside is harder to control?
+
+05:24.620 --> 05:27.080
+Oh, they fall off a regulatory cliff
+
+05:27.080 --> 05:28.820
+into an entirely different paradigm.
+
+05:29.020 --> 05:29.580
+I figured.
+
+05:30.120 --> 05:32.620
+The paper points us to the limits published by the ACGIH,
+
+05:33.660 --> 05:37.080
+that's the American Conference of Governmental Industrial Hygienists,
+
+05:37.820 --> 05:41.720
+along with international ISO standards like ISO 15743,
+
+05:42.720 --> 05:44.640
+and also the windchill equivalent temperatures
+
+05:44.640 --> 05:46.220
+used by National Weather Services.
+
+05:46.900 --> 05:49.120
+Okay, so the hardcore industrial standards.
+
+05:49.480 --> 05:49.760
+Right.
+
+05:50.180 --> 05:52.700
+And these frameworks have absolutely nothing to do
+
+05:52.700 --> 05:54.420
+with a condition of mind.
+
+05:54.980 --> 05:57.420
+They are strictly and rigorously about avoiding
+
+05:57.420 --> 05:59.340
+documentable medical injury.
+
+05:59.920 --> 06:01.740
+We are talking about frostbite,
+
+06:02.160 --> 06:04.740
+hypothermia, physical tissue necrosis.
+
+06:05.120 --> 06:05.820
+Precisely those.
+
+06:06.520 --> 06:08.440
+The operational emphasis in the realm of production
+
+06:08.440 --> 06:10.940
+shifts entirely from satisfaction
+
+06:10.940 --> 06:13.660
+to limiting hazardous exposure.
+
+06:13.940 --> 06:14.640
+Right, right.
+
+06:14.780 --> 06:17.420
+The guidelines dictate when to use insulated protective clothing,
+
+06:17.880 --> 06:19.420
+when to mandate warm-up breaks,
+
+06:19.420 --> 06:22.280
+and when to impose strict time limits on exposure.
+
+06:22.520 --> 06:24.940
+And it's all just to ensure that the worker's core temperature
+
+06:24.940 --> 06:26.300
+doesn't drop to a fatal level.
+
+06:26.960 --> 06:29.140
+And their extremities don't literally freeze solid.
+
+06:29.680 --> 06:31.220
+And this is the crux of the asymmetry
+
+06:31.220 --> 06:32.340
+the author is pointing out.
+
+06:32.920 --> 06:36.580
+Inside, we engineer for the absolute prevention of suffering,
+
+06:36.700 --> 06:38.200
+or even just mild annoyance.
+
+06:38.460 --> 06:42.020
+But outside, we engineer for the bare minimum
+
+06:42.020 --> 06:43.000
+prevention of injury.
+
+06:43.140 --> 06:45.760
+And those are two vastly different things.
+
+06:45.760 --> 06:47.560
+The distinction is absolutely vital.
+
+06:48.060 --> 06:49.760
+I mean, the prevention of injury
+
+06:49.760 --> 06:52.160
+is an indispensable minimum for any functioning society.
+
+06:52.300 --> 06:53.580
+We don't want people losing fingers.
+
+06:53.760 --> 06:54.580
+Obviously not.
+
+06:54.820 --> 06:57.120
+But preventing injury is a fundamentally different objective
+
+06:57.120 --> 06:58.720
+from preventing suffering.
+
+06:59.280 --> 07:00.720
+Flyxion points out this stark reality.
+
+07:01.240 --> 07:03.560
+A worker can endure hundreds of hours
+
+07:03.560 --> 07:05.600
+of agonizing, bone-chilling cold
+
+07:05.600 --> 07:06.720
+over the course of a long winter.
+
+07:06.940 --> 07:07.160
+Yeah.
+
+07:07.520 --> 07:08.680
+They can experience intense,
+
+07:08.860 --> 07:10.920
+chronic physical pain every single day.
+
+07:11.040 --> 07:12.760
+But if they never actually get frostbite...
+
+07:13.400 --> 07:14.180
+Nothing happens.
+
+07:14.320 --> 07:14.540
+Right.
+
+07:14.540 --> 07:16.280
+No safety requirements violated.
+
+07:16.680 --> 07:19.120
+No incident is reportable to the regulatory agencies.
+
+07:19.800 --> 07:21.120
+According to the corporate metrics
+
+07:21.120 --> 07:22.300
+and the government data,
+
+07:22.880 --> 07:24.000
+everything is perfectly fine.
+
+07:24.580 --> 07:26.960
+The system is working exactly as intended.
+
+07:27.200 --> 07:28.220
+Okay, let's unpack this
+
+07:28.220 --> 07:30.780
+because I can already hear the economic pushback to this.
+
+07:31.000 --> 07:33.560
+And I want to play devil's advocate for a moment
+
+07:33.560 --> 07:34.200
+because honestly,
+
+07:34.320 --> 07:35.940
+it's the first place my mind went when I read it.
+
+07:36.060 --> 07:36.220
+Sure.
+
+07:36.480 --> 07:36.960
+Go for it.
+
+07:37.260 --> 07:40.180
+Doesn't the free market supposedly account for this misery?
+
+07:40.400 --> 07:42.360
+I mean, if we go back to 1776,
+
+07:42.360 --> 07:45.160
+Adam Smith wrote about this in The Wealth of Nations.
+
+07:45.160 --> 07:45.660
+He did.
+
+07:45.780 --> 07:48.380
+He introduced the concept of compensating differentials.
+
+07:48.560 --> 07:50.880
+I guess today we'd probably just call it danger pay
+
+07:50.880 --> 07:51.840
+or a wage premium.
+
+07:52.100 --> 07:52.440
+Exactly.
+
+07:52.860 --> 07:54.340
+So the basic economic theory is that
+
+07:54.340 --> 07:56.900
+if a job is totally miserable or highly dangerous,
+
+07:57.100 --> 07:59.120
+employers are forced by the market
+
+07:59.120 --> 08:02.180
+to pay a higher wage to induce people to actually do it.
+
+08:02.260 --> 08:04.540
+So if someone is up on that roof in a blizzard,
+
+08:04.700 --> 08:06.500
+doesn't their higher hourly rate
+
+08:06.500 --> 08:09.340
+mean society has already priced in their suffering?
+
+08:09.780 --> 08:11.740
+Haven't they already been compensated for the cold?
+
+08:11.740 --> 08:13.960
+It is the most common defense of hazardous
+
+08:13.960 --> 08:15.520
+or miserable work by far.
+
+08:16.040 --> 08:18.040
+And it's a pillar of modern labor economics.
+
+08:18.800 --> 08:19.860
+Economists use the theory
+
+08:19.860 --> 08:21.740
+of compensating differentials all the time.
+
+08:21.860 --> 08:23.440
+They use it to calculate things like
+
+08:23.440 --> 08:25.800
+the value of a statistical life,
+
+08:26.300 --> 08:28.560
+which is based on how much extra a worker demands
+
+08:28.560 --> 08:30.380
+to take on a higher risk of death
+
+08:30.380 --> 08:33.180
+or a serious injury in a coal mine or on an oil rig.
+
+08:33.280 --> 08:34.080
+Makes sense on paper.
+
+08:34.360 --> 08:36.220
+But Flyxion takes this economic theory
+
+08:36.220 --> 08:38.480
+and systematically dismantles its application
+
+08:38.480 --> 08:41.280
+when it comes to chronic, non-injurious suffering
+
+08:41.280 --> 08:42.260
+like winter work.
+
+08:42.780 --> 08:43.780
+Why doesn't the theory hold up
+
+08:43.780 --> 08:45.520
+in the real world of manual labor then?
+
+08:45.700 --> 08:48.500
+Because for Adam Smith's neat theoretical market
+
+08:48.500 --> 08:49.500
+to actually function,
+
+08:50.400 --> 08:52.100
+several highly specific conditions
+
+08:52.100 --> 08:53.580
+must be met simultaneously.
+
+08:54.000 --> 08:54.260
+Okay.
+
+08:54.460 --> 08:54.980
+What are they?
+
+08:55.400 --> 08:57.720
+First, the worker must be fully informed
+
+08:57.720 --> 08:59.740
+about the exact level of physical discomfort
+
+08:59.740 --> 09:02.360
+they will face before they even accept the job.
+
+09:02.480 --> 09:03.740
+Which is impossible.
+
+09:03.740 --> 09:06.660
+Second, the worker must have comparable
+
+09:06.660 --> 09:08.640
+employment alternatives available to them
+
+09:08.640 --> 09:10.840
+that do not involve this discomfort.
+
+09:11.460 --> 09:11.860
+Oh, wow.
+
+09:12.500 --> 09:15.940
+And third, the discomfort must be distinctly measurable
+
+09:15.940 --> 09:18.700
+and distinguishable within their wage,
+
+09:19.240 --> 09:21.080
+completely separate from all the other variables
+
+09:21.080 --> 09:21.940
+that determine pay,
+
+09:22.040 --> 09:25.160
+like specialized training or union bargaining power.
+
+09:25.460 --> 09:27.020
+And when you lay it out like that,
+
+09:27.300 --> 09:29.240
+it's obvious none of those conditions apply
+
+09:29.240 --> 09:30.520
+to someone just trying to make a living
+
+09:30.520 --> 09:31.440
+in a cold climate.
+
+09:31.800 --> 09:32.680
+No, they really don't.
+
+09:32.680 --> 09:33.940
+You can't possibly know
+
+09:33.940 --> 09:35.740
+how deeply the cold will penetrate your bones
+
+09:35.740 --> 09:36.540
+until you're out there
+
+09:36.540 --> 09:38.420
+in hour seven of a shift.
+
+09:39.640 --> 09:40.460
+And more importantly,
+
+09:40.700 --> 09:42.040
+people rarely have the luxury
+
+09:42.040 --> 09:43.920
+of choosing between two identical jobs
+
+09:43.920 --> 09:45.800
+where one is just perfectly comfortable.
+
+09:46.280 --> 09:48.260
+The assumption of comparable alternatives
+
+09:48.260 --> 09:50.860
+is the biggest failure of the theory here.
+
+09:51.740 --> 09:53.740
+Chronic, non-injurious cold
+
+09:53.740 --> 09:55.340
+isn't an isolated event.
+
+09:56.020 --> 09:58.120
+It's a continuous state of being
+
+09:58.120 --> 09:59.320
+for millions of workers
+
+09:59.320 --> 10:01.720
+in construction, agriculture,
+
+10:02.160 --> 10:03.640
+telecommunications, logistics.
+
+10:03.960 --> 10:04.140
+Yeah.
+
+10:04.860 --> 10:07.080
+When alternatives without that suffering
+
+10:07.080 --> 10:08.940
+are scarce or non-existent
+
+10:08.940 --> 10:10.300
+for a given worker's skill set.
+
+10:11.140 --> 10:12.660
+Their acceptance of the job
+
+10:12.660 --> 10:14.780
+does not magically reveal
+
+10:14.780 --> 10:17.160
+that they were adequately compensated
+
+10:17.160 --> 10:17.820
+for the pain.
+
+10:18.000 --> 10:18.320
+Right.
+
+10:18.700 --> 10:20.640
+It only reveals that their other options,
+
+10:20.760 --> 10:23.300
+like unemployment or losing their housing,
+
+10:23.660 --> 10:24.260
+were worse.
+
+10:24.960 --> 10:26.480
+That reframes the entire concept
+
+10:26.480 --> 10:27.540
+of the wage for me.
+
+10:27.880 --> 10:28.940
+Taking the job doesn't mean
+
+10:28.940 --> 10:30.620
+the market perfectly calculated
+
+10:30.620 --> 10:31.760
+the monetary value
+
+10:31.760 --> 10:32.880
+of your numb toes
+
+10:32.880 --> 10:34.320
+and came to a fair exchange.
+
+10:34.440 --> 10:34.840
+Not at all.
+
+10:34.940 --> 10:36.060
+It just means you were backed
+
+10:36.060 --> 10:36.720
+into a corner
+
+10:36.720 --> 10:38.100
+where your numbness
+
+10:38.100 --> 10:39.280
+was the price of admission
+
+10:39.280 --> 10:40.220
+to survival.
+
+10:41.060 --> 10:42.120
+And Flyxion delivers
+
+10:42.120 --> 10:44.140
+a profound counter-analysis
+
+10:44.140 --> 10:45.640
+to the economic defense here.
+
+10:46.260 --> 10:47.380
+Even in scenarios
+
+10:47.380 --> 10:49.060
+where a measurable wage premium
+
+10:49.060 --> 10:49.880
+does exist,
+
+10:50.340 --> 10:51.580
+say a worker gets an extra
+
+10:51.580 --> 10:52.820
+$2 an hour
+
+10:52.820 --> 10:54.120
+for working the winter shift.
+
+10:54.980 --> 10:56.280
+Paying a person to endure
+
+10:56.280 --> 10:57.940
+an unpleasant condition
+
+10:57.940 --> 10:59.780
+does not actually remove
+
+10:59.780 --> 11:00.820
+the unpleasantness.
+
+11:01.000 --> 11:01.280
+Right.
+
+11:01.400 --> 11:03.060
+The $2 doesn't keep you warm.
+
+11:03.340 --> 11:04.140
+It doesn't magically
+
+11:04.140 --> 11:05.680
+anesthetize the nervous system.
+
+11:06.240 --> 11:07.260
+The cold still bites.
+
+11:07.780 --> 11:09.080
+The physical toll on the body
+
+11:09.080 --> 11:10.120
+still accumulates.
+
+11:10.840 --> 11:11.780
+The wage premium
+
+11:11.780 --> 11:13.200
+merely records
+
+11:13.200 --> 11:14.500
+on an economic ledger
+
+11:14.500 --> 11:15.980
+that the person was willing
+
+11:15.980 --> 11:17.180
+or, you know,
+
+11:17.340 --> 11:18.660
+economically coerced
+
+11:18.660 --> 11:20.060
+to bear the pain.
+
+11:20.360 --> 11:21.500
+Getting paid to be in pain
+
+11:21.500 --> 11:22.660
+doesn't mean you aren't.
+
+11:22.820 --> 11:23.380
+In pain.
+
+11:23.560 --> 11:23.900
+Exactly.
+
+11:24.640 --> 11:25.540
+We treat labor time
+
+11:25.540 --> 11:27.360
+as this totally uniform commodity.
+
+11:28.220 --> 11:29.080
+The economic ledger
+
+11:29.080 --> 11:30.400
+records eight hours
+
+11:30.400 --> 11:31.520
+typing Python code
+
+11:31.520 --> 11:33.040
+in a 72-degree room
+
+11:33.040 --> 11:34.220
+exactly the same
+
+11:34.220 --> 11:35.580
+as eight hours
+
+11:35.580 --> 11:36.400
+pulling heavy
+
+11:36.400 --> 11:37.600
+ice-covered copper wire
+
+11:37.600 --> 11:38.640
+out of a frozen trench.
+
+11:38.980 --> 11:39.480
+Which is absurd
+
+11:39.480 --> 11:40.060
+when you think about
+
+11:40.060 --> 11:40.860
+the physical reality.
+
+11:41.080 --> 11:41.720
+Totally absurd.
+
+11:42.540 --> 11:43.980
+The GDP output statistics,
+
+11:44.180 --> 11:45.240
+the hourly wage rates,
+
+11:45.360 --> 11:46.460
+the corporate injury counts,
+
+11:46.560 --> 11:48.100
+none of those data points
+
+11:48.100 --> 11:49.080
+possess the capability
+
+11:49.080 --> 11:50.460
+to capture the subjective,
+
+11:50.460 --> 11:51.720
+agonizing cost
+
+11:51.720 --> 11:52.780
+paid by the person
+
+11:52.780 --> 11:53.340
+in the trench.
+
+11:53.340 --> 11:54.160
+Which leads us
+
+11:54.160 --> 11:55.120
+to a massive pivot
+
+11:55.120 --> 11:55.980
+in the author's argument.
+
+11:56.660 --> 11:58.360
+Because if macroeconomic theory
+
+11:58.360 --> 11:59.760
+completely fails to address
+
+11:59.760 --> 12:00.940
+or even record
+
+12:00.940 --> 12:01.920
+this suffering,
+
+12:02.580 --> 12:03.660
+one might naturally assume
+
+12:03.660 --> 12:04.740
+that modern engineering
+
+12:04.740 --> 12:05.980
+has stepped in to solve it.
+
+12:06.120 --> 12:06.300
+Right.
+
+12:06.900 --> 12:07.260
+I mean,
+
+12:07.340 --> 12:09.140
+we have put rovers on Mars.
+
+12:09.520 --> 12:11.000
+We have developed materials
+
+12:11.000 --> 12:11.620
+that withstand
+
+12:11.620 --> 12:12.700
+atmospheric reentry.
+
+12:12.960 --> 12:13.320
+Exactly.
+
+12:13.580 --> 12:13.960
+Surely,
+
+12:14.200 --> 12:14.920
+in 2026,
+
+12:15.020 --> 12:15.600
+we can engineer
+
+12:15.600 --> 12:16.340
+a winter jacket
+
+12:16.340 --> 12:17.980
+that keeps a human being
+
+12:17.980 --> 12:18.860
+comfortable while they work.
+
+12:18.860 --> 12:20.460
+This is where the paper
+
+12:20.460 --> 12:21.900
+shifts from economic philosophy
+
+12:21.900 --> 12:23.320
+into hard physics.
+
+12:23.720 --> 12:25.200
+And it is fascinating.
+
+12:26.120 --> 12:27.120
+The author doesn't treat
+
+12:27.120 --> 12:28.300
+winter workwear
+
+12:28.300 --> 12:29.260
+as a fashion choice
+
+12:29.260 --> 12:30.920
+or a simple apparel item.
+
+12:32.180 --> 12:32.940
+Winter workwear
+
+12:32.940 --> 12:33.860
+is analyzed
+
+12:33.860 --> 12:34.780
+as a concrete,
+
+12:35.240 --> 12:36.020
+highly complex,
+
+12:36.160 --> 12:37.400
+and ultimately failing
+
+12:37.400 --> 12:38.940
+engineering project.
+
+12:39.360 --> 12:40.160
+The author frames
+
+12:40.160 --> 12:40.880
+the design of
+
+12:40.880 --> 12:41.680
+protective clothing
+
+12:41.680 --> 12:42.640
+around what they term
+
+12:42.640 --> 12:44.580
+antagonistic requirements.
+
+12:45.400 --> 12:45.740
+Meaning,
+
+12:45.980 --> 12:46.800
+the fundamental things
+
+12:46.800 --> 12:47.580
+the garment system
+
+12:47.580 --> 12:48.360
+must do to protect
+
+12:48.360 --> 12:48.800
+the worker
+
+12:48.800 --> 12:49.540
+are actively
+
+12:49.540 --> 12:50.420
+and constantly
+
+12:50.420 --> 12:51.560
+fighting against each other
+
+12:51.560 --> 12:52.600
+at a physical level.
+
+12:53.220 --> 12:54.040
+Let's walk through
+
+12:54.040 --> 12:54.840
+those contradictions
+
+12:54.840 --> 12:55.900
+because they make you
+
+12:55.900 --> 12:56.960
+realize how impossible
+
+12:56.960 --> 12:58.320
+a simple jacket
+
+12:58.320 --> 12:59.020
+really is.
+
+12:59.700 --> 13:00.500
+A garment system
+
+13:00.500 --> 13:02.060
+for outdoor manual labor
+
+13:02.060 --> 13:03.480
+has an immense burden.
+
+13:04.280 --> 13:04.960
+It must provide
+
+13:04.960 --> 13:06.600
+substantial thermal insulation
+
+13:06.600 --> 13:07.680
+to keep the environmental
+
+13:07.680 --> 13:08.920
+cold away from the skin.
+
+13:09.580 --> 13:10.420
+But simultaneously,
+
+13:11.080 --> 13:11.720
+it must allow
+
+13:11.720 --> 13:12.460
+water vapor
+
+13:12.460 --> 13:13.800
+from metabolic sweat
+
+13:13.800 --> 13:14.920
+to escape
+
+13:14.920 --> 13:16.100
+to the outside environment.
+
+13:16.180 --> 13:16.460
+Right.
+
+13:16.460 --> 13:17.660
+It must be
+
+13:17.660 --> 13:18.880
+physically thick enough
+
+13:18.880 --> 13:20.060
+to trap boundary layers
+
+13:20.060 --> 13:20.720
+of warm air,
+
+13:20.920 --> 13:21.620
+but it must be
+
+13:21.620 --> 13:22.820
+thin and flexible enough
+
+13:22.820 --> 13:23.940
+to preserve the manual
+
+13:23.940 --> 13:25.660
+dexterity and range of motion
+
+13:25.660 --> 13:27.020
+required to actually
+
+13:27.020 --> 13:27.780
+swing a hammer
+
+13:27.780 --> 13:28.700
+or turn a wrench.
+
+13:28.900 --> 13:30.020
+It must accommodate
+
+13:30.020 --> 13:31.100
+wild, chaotic,
+
+13:31.300 --> 13:32.160
+bodily movements.
+
+13:32.620 --> 13:32.940
+Bending,
+
+13:33.240 --> 13:33.500
+reaching,
+
+13:33.780 --> 13:34.080
+climbing,
+
+13:34.400 --> 13:34.760
+crawling,
+
+13:35.400 --> 13:36.420
+while simultaneously
+
+13:36.420 --> 13:37.760
+maintaining an unbroken
+
+13:37.760 --> 13:39.600
+barrier against high winds,
+
+13:39.980 --> 13:40.660
+freezing rain,
+
+13:40.660 --> 13:41.780
+and driving snow.
+
+13:42.120 --> 13:42.760
+I was trying to think
+
+13:42.760 --> 13:43.860
+of an analogy for this
+
+13:43.860 --> 13:44.420
+and it's like
+
+13:44.420 --> 13:46.160
+an engineer being tasked
+
+13:46.160 --> 13:47.180
+with building a vehicle
+
+13:47.180 --> 13:49.060
+that is a high-speed race car
+
+13:49.060 --> 13:49.540
+on Tuesday
+
+13:49.540 --> 13:50.840
+but has to function
+
+13:50.840 --> 13:51.900
+as a deep-sea submarine
+
+13:51.900 --> 13:52.520
+on Wednesday.
+
+13:52.720 --> 13:54.280
+Using the exact same chassis.
+
+13:54.460 --> 13:54.720
+Yes.
+
+13:54.960 --> 13:55.960
+Every single modification
+
+13:55.960 --> 13:56.960
+you make to solve
+
+13:56.960 --> 13:58.240
+a problem in one environment
+
+13:58.240 --> 13:59.340
+completely destroys
+
+13:59.340 --> 14:00.300
+the vehicle's viability
+
+14:00.300 --> 14:00.740
+in the other.
+
+14:00.880 --> 14:01.880
+It's a zero-sum game.
+
+14:01.980 --> 14:02.360
+It is.
+
+14:02.580 --> 14:03.700
+If you make the jacket
+
+14:03.700 --> 14:04.600
+totally waterproof
+
+14:04.600 --> 14:06.340
+with heavy rubberized nylon
+
+14:06.340 --> 14:07.620
+to keep the freezing rain out,
+
+14:08.000 --> 14:09.420
+you'd turn it into a vapor trap
+
+14:09.420 --> 14:10.520
+that holds all the sweat
+
+14:10.520 --> 14:11.120
+against the skin.
+
+14:11.400 --> 14:11.620
+Yep.
+
+14:11.940 --> 14:12.480
+If you make it
+
+14:12.480 --> 14:13.760
+incredibly thick and lofty
+
+14:13.760 --> 14:14.840
+to maximize insulation,
+
+14:15.000 --> 14:15.700
+the worker looks like
+
+14:15.700 --> 14:16.360
+the Michelin Man
+
+14:16.360 --> 14:17.420
+and physically cannot
+
+14:17.420 --> 14:18.500
+bring their arms together
+
+14:18.500 --> 14:19.640
+to manipulate a tool.
+
+14:20.080 --> 14:21.320
+And Flyxion doesn't just
+
+14:21.320 --> 14:22.660
+leave this as an analogy.
+
+14:22.800 --> 14:23.840
+They formalize
+
+14:23.840 --> 14:24.820
+this physical struggle
+
+14:24.820 --> 14:26.640
+using the heat balance equation.
+
+14:26.900 --> 14:27.640
+I want to spend
+
+14:27.640 --> 14:28.380
+some time on this
+
+14:28.380 --> 14:29.680
+because understanding
+
+14:29.680 --> 14:31.140
+the math of misery here
+
+14:31.140 --> 14:32.120
+really explains
+
+14:32.120 --> 14:32.740
+why the worker
+
+14:32.740 --> 14:33.860
+is always losing
+
+14:33.860 --> 14:34.900
+the battle against the cold.
+
+14:35.060 --> 14:35.620
+Let's do it.
+
+14:35.940 --> 14:37.160
+The equation is represented
+
+14:37.160 --> 14:39.400
+as S equals M minus W
+
+14:39.400 --> 14:41.080
+plus Q sub H
+
+14:41.080 --> 14:45.120
+minus the sum of C, R, K, E, and L.
+
+14:45.240 --> 14:45.440
+Okay.
+
+14:45.540 --> 14:46.080
+Let's break down
+
+14:46.080 --> 14:46.620
+those variables
+
+14:46.620 --> 14:47.400
+and ground them
+
+14:47.400 --> 14:48.100
+in the real world
+
+14:48.100 --> 14:48.800
+of a job site.
+
+14:49.220 --> 14:49.940
+Let's start with
+
+14:49.940 --> 14:51.400
+the most important one, S.
+
+14:51.820 --> 14:52.140
+S.
+
+14:52.300 --> 14:53.300
+The variable S
+
+14:53.300 --> 14:54.440
+represents the rate
+
+14:54.440 --> 14:55.240
+of heat storage
+
+14:55.240 --> 14:56.040
+in the human body.
+
+14:56.540 --> 14:57.440
+For a human being
+
+14:57.440 --> 14:58.620
+to be thermally stable
+
+14:58.620 --> 14:59.280
+and experiencing
+
+14:59.280 --> 15:00.280
+that satisfaction
+
+15:00.280 --> 15:01.220
+we talked about earlier,
+
+15:01.740 --> 15:02.720
+S needs to hover
+
+15:02.720 --> 15:03.820
+very near zero.
+
+15:04.140 --> 15:04.360
+Okay.
+
+15:04.440 --> 15:05.180
+So a balance.
+
+15:05.380 --> 15:05.620
+Right.
+
+15:05.720 --> 15:06.240
+You don't want to be
+
+15:06.240 --> 15:07.320
+rapidly gaining heat
+
+15:07.320 --> 15:07.700
+and you don't want
+
+15:07.700 --> 15:08.740
+to be rapidly losing it.
+
+15:08.740 --> 15:10.080
+So the entire goal
+
+15:10.080 --> 15:10.600
+of the jacket
+
+15:10.600 --> 15:11.500
+and the body
+
+15:11.500 --> 15:12.560
+is to keep S
+
+15:12.560 --> 15:13.580
+at zero.
+
+15:13.860 --> 15:14.300
+Exactly.
+
+15:14.920 --> 15:15.720
+But the reality
+
+15:15.720 --> 15:16.620
+of manual labor
+
+15:16.620 --> 15:17.500
+violently throws
+
+15:17.500 --> 15:18.500
+all the other variables
+
+15:18.500 --> 15:19.300
+on the other side
+
+15:19.300 --> 15:20.080
+of the equal sign
+
+15:20.080 --> 15:20.700
+out of whack.
+
+15:20.860 --> 15:21.860
+Let's look at the positive
+
+15:21.860 --> 15:22.820
+side of the equation.
+
+15:23.460 --> 15:24.260
+Heat production.
+
+15:25.340 --> 15:27.020
+M is metabolic heat production.
+
+15:27.520 --> 15:28.500
+This is the thermal energy
+
+15:28.500 --> 15:30.000
+your body naturally generates
+
+15:30.000 --> 15:31.640
+which spikes massively
+
+15:31.640 --> 15:32.640
+when you exert yourself.
+
+15:32.880 --> 15:34.080
+Like when you're working hard.
+
+15:34.320 --> 15:34.540
+Right.
+
+15:34.980 --> 15:35.660
+Imagine a worker
+
+15:35.660 --> 15:36.960
+carrying a 100-pound bundle
+
+15:36.960 --> 15:37.820
+of roofing shingles
+
+15:37.820 --> 15:38.320
+on the ladder.
+
+15:39.040 --> 15:40.720
+Their M value skyrockets.
+
+15:41.260 --> 15:42.360
+The body is generating
+
+15:42.360 --> 15:43.840
+a massive furnace of heat
+
+15:43.840 --> 15:44.680
+to power the muscles.
+
+15:45.100 --> 15:45.800
+Which sounds good
+
+15:45.800 --> 15:46.380
+if it's cold out.
+
+15:46.940 --> 15:47.980
+But to prevent S
+
+15:47.980 --> 15:49.360
+from going dangerously high
+
+15:49.360 --> 15:50.440
+and causing heat stroke,
+
+15:50.820 --> 15:51.720
+the body activates
+
+15:51.720 --> 15:52.580
+a cooling mechanism.
+
+15:53.440 --> 15:54.700
+E, which stands for
+
+15:54.700 --> 15:56.020
+evaporative heat loss.
+
+15:56.800 --> 15:57.120
+Sweating.
+
+15:57.500 --> 15:58.000
+Ah, okay.
+
+15:58.700 --> 15:59.820
+So the worker carrying
+
+15:59.820 --> 16:00.380
+the shingles
+
+16:00.380 --> 16:01.680
+is generating tons of heat
+
+16:01.680 --> 16:02.800
+and they start sweating
+
+16:02.800 --> 16:03.620
+profusely inside
+
+16:03.620 --> 16:04.580
+their heavy winter gear
+
+16:04.580 --> 16:05.700
+to dump that heat.
+
+16:05.940 --> 16:06.740
+Which works fine
+
+16:06.740 --> 16:08.100
+as long as they keep moving.
+
+16:08.840 --> 16:09.760
+But manual labor
+
+16:09.760 --> 16:11.140
+is never continuous
+
+16:11.140 --> 16:12.200
+aerobic exercise.
+
+16:12.400 --> 16:13.220
+It's totally chaotic.
+
+16:13.640 --> 16:15.280
+That is the core failure point.
+
+16:15.700 --> 16:16.680
+The worker reaches the roof,
+
+16:17.100 --> 16:18.180
+drops the bundle of shingles,
+
+16:18.600 --> 16:19.660
+and then has to stand
+
+16:19.660 --> 16:20.720
+perfectly still
+
+16:20.720 --> 16:21.680
+in the freezing wind
+
+16:21.680 --> 16:22.660
+for 15 minutes
+
+16:22.660 --> 16:23.800
+waiting for their supervisor
+
+16:23.800 --> 16:24.320
+to verify
+
+16:24.320 --> 16:25.360
+a structural measurement.
+
+16:25.560 --> 16:26.040
+Oh, man.
+
+16:26.240 --> 16:26.560
+Suddenly,
+
+16:26.780 --> 16:28.020
+the intense physical exertion
+
+16:28.020 --> 16:28.420
+stops.
+
+16:29.000 --> 16:29.620
+The M-value,
+
+16:29.840 --> 16:30.500
+metabolic heat,
+
+16:30.940 --> 16:31.460
+plummets back
+
+16:31.460 --> 16:32.380
+to a resting baseline.
+
+16:32.920 --> 16:33.860
+The body is no longer
+
+16:33.860 --> 16:34.300
+a furnace.
+
+16:34.780 --> 16:35.680
+But the sweat
+
+16:35.680 --> 16:36.340
+hasn't gone anywhere.
+
+16:36.960 --> 16:37.760
+The moisture is still
+
+16:37.760 --> 16:38.420
+trapped inside the
+
+16:38.420 --> 16:39.440
+microclimate of the clothing.
+
+16:40.180 --> 16:41.040
+The E-variable,
+
+16:41.280 --> 16:42.200
+evaporative heat loss,
+
+16:42.300 --> 16:43.280
+continues unabated
+
+16:43.280 --> 16:44.000
+because the sweat
+
+16:44.000 --> 16:44.720
+is trying to turn
+
+16:44.720 --> 16:45.340
+into vapor.
+
+16:45.720 --> 16:46.580
+And that cools you down.
+
+16:47.040 --> 16:47.520
+Violently.
+
+16:47.980 --> 16:49.240
+The process of evaporation
+
+16:49.240 --> 16:50.160
+draws heat away
+
+16:50.160 --> 16:50.700
+from the body.
+
+16:51.000 --> 16:51.960
+So the very
+
+16:51.960 --> 16:53.220
+physiological mechanism
+
+16:53.220 --> 16:54.180
+that saved the worker
+
+16:54.180 --> 16:54.840
+from overheating
+
+16:54.840 --> 16:55.620
+five minutes ago
+
+16:55.620 --> 16:57.140
+is now subjecting them
+
+16:57.140 --> 16:57.660
+to rapid,
+
+16:57.660 --> 16:58.520
+severe,
+
+16:58.900 --> 17:00.020
+dangerous cooling.
+
+17:00.760 --> 17:01.160
+And the jacket
+
+17:01.160 --> 17:02.000
+has no idea
+
+17:02.000 --> 17:03.060
+what is happening.
+
+17:03.240 --> 17:04.140
+It just sits there.
+
+17:04.420 --> 17:04.660
+Right.
+
+17:04.940 --> 17:05.620
+It's just fabric.
+
+17:06.200 --> 17:06.780
+And we haven't even
+
+17:06.780 --> 17:07.760
+talked about the environment
+
+17:07.760 --> 17:09.120
+actively attacking
+
+17:09.120 --> 17:09.640
+the worker.
+
+17:09.780 --> 17:11.000
+What are the other variables
+
+17:11.000 --> 17:11.780
+pulling heat away?
+
+17:12.280 --> 17:13.240
+Well, you have C,
+
+17:13.500 --> 17:14.780
+which is convective heat loss.
+
+17:15.360 --> 17:16.200
+The wind slicing
+
+17:16.200 --> 17:16.700
+through gaps
+
+17:16.700 --> 17:17.760
+in the collar or cuffs,
+
+17:18.160 --> 17:18.960
+displacing the trapped
+
+17:18.960 --> 17:19.440
+warm air.
+
+17:20.000 --> 17:20.880
+You have R,
+
+17:21.100 --> 17:21.920
+radiant heat loss
+
+17:21.920 --> 17:22.760
+to the cold sky.
+
+17:23.080 --> 17:23.300
+Okay.
+
+17:23.420 --> 17:23.980
+And crucially,
+
+17:24.140 --> 17:24.760
+you have K,
+
+17:25.000 --> 17:26.300
+which is conductive heat loss.
+
+17:26.300 --> 17:27.940
+This is heat transferring
+
+17:27.940 --> 17:29.420
+directly from your warm body
+
+17:29.420 --> 17:30.880
+into a cold physical surface
+
+17:30.880 --> 17:31.900
+through direct contact.
+
+17:32.440 --> 17:33.400
+So a worker might be
+
+17:33.400 --> 17:34.360
+moderately balanced
+
+17:34.360 --> 17:35.120
+while standing up,
+
+17:35.240 --> 17:36.000
+but the moment
+
+17:36.000 --> 17:37.040
+the job requires them
+
+17:37.040 --> 17:37.640
+to kneel down
+
+17:37.640 --> 17:38.780
+on a slab of freezing
+
+17:38.780 --> 17:39.480
+wet concrete
+
+17:39.480 --> 17:40.820
+to bolt a bracket
+
+17:40.820 --> 17:41.440
+into the floor,
+
+17:41.860 --> 17:42.640
+everything changes.
+
+17:42.900 --> 17:44.000
+The moment their knee
+
+17:44.000 --> 17:44.720
+hits the concrete,
+
+17:45.340 --> 17:46.100
+the physical weight
+
+17:46.100 --> 17:46.720
+of their body
+
+17:46.720 --> 17:48.200
+compresses the insulation
+
+17:48.200 --> 17:49.120
+in their work pants.
+
+17:49.760 --> 17:50.800
+The trapped air,
+
+17:51.120 --> 17:51.960
+which was providing
+
+17:51.960 --> 17:52.600
+the insulation,
+
+17:53.100 --> 17:53.880
+is squeezed out.
+
+17:53.880 --> 17:55.620
+So the protection
+
+17:55.620 --> 17:56.420
+is gone.
+
+17:56.720 --> 17:57.400
+The barrier's gone.
+
+17:58.080 --> 17:58.960
+And the thermal mass
+
+17:58.960 --> 18:00.140
+of the frozen concrete
+
+18:00.140 --> 18:01.660
+instantly starts
+
+18:01.660 --> 18:02.220
+pulling heat
+
+18:02.220 --> 18:03.040
+directly out
+
+18:03.040 --> 18:04.080
+of the worker's knee joint.
+
+18:04.820 --> 18:06.460
+The K value skyrockets.
+
+18:07.200 --> 18:07.820
+The equation
+
+18:07.820 --> 18:08.900
+is completely
+
+18:08.900 --> 18:09.800
+thrown out of balance.
+
+18:10.520 --> 18:11.780
+S goes deeply negative
+
+18:11.780 --> 18:12.600
+and the worker
+
+18:12.600 --> 18:13.820
+experiences acute,
+
+18:14.320 --> 18:15.100
+localized freezing.
+
+18:15.360 --> 18:16.500
+It's an impossible
+
+18:16.500 --> 18:17.360
+math problem
+
+18:17.360 --> 18:18.460
+for a static piece
+
+18:18.460 --> 18:19.520
+of fabric to solve.
+
+18:20.080 --> 18:21.300
+And Flyxion highlights
+
+18:21.300 --> 18:22.920
+that these antagonistic
+
+18:22.920 --> 18:23.680
+requirements are
+
+18:23.680 --> 18:24.500
+most catastrophic
+
+18:24.500 --> 18:26.420
+at the body's extremities.
+
+18:27.080 --> 18:27.940
+The core of the body
+
+18:27.940 --> 18:29.200
+is relatively easy
+
+18:29.200 --> 18:29.680
+to insulate.
+
+18:29.800 --> 18:30.320
+You just wrap it
+
+18:30.320 --> 18:31.140
+in a thick vest.
+
+18:31.360 --> 18:32.120
+But the hands
+
+18:32.120 --> 18:32.580
+and the feet
+
+18:32.580 --> 18:33.660
+are where the engineering
+
+18:33.660 --> 18:34.960
+completely breaks down.
+
+18:35.400 --> 18:36.700
+Let's examine the hands.
+
+18:37.780 --> 18:38.460
+The manipulation
+
+18:38.460 --> 18:39.580
+of small fasteners,
+
+18:40.480 --> 18:41.340
+splicing delicate
+
+18:41.340 --> 18:42.340
+fiber optic wires,
+
+18:43.440 --> 18:44.580
+threading tiny screws
+
+18:44.580 --> 18:45.700
+into a junction box.
+
+18:46.320 --> 18:47.520
+These tasks require
+
+18:47.520 --> 18:49.400
+intense tactile sensitivity
+
+18:49.400 --> 18:50.560
+and fine motor control.
+
+18:50.560 --> 18:51.900
+You need to feel
+
+18:51.900 --> 18:52.480
+what you're doing.
+
+18:52.700 --> 18:53.060
+Exactly.
+
+18:53.900 --> 18:55.240
+Thick insulated gloves,
+
+18:55.340 --> 18:56.060
+the kind that actually
+
+18:56.060 --> 18:56.740
+provide enough
+
+18:56.740 --> 18:57.560
+thermal resistance
+
+18:57.560 --> 18:58.360
+to keep the fingers
+
+18:58.360 --> 18:58.880
+from freezing,
+
+18:59.580 --> 19:00.720
+inherently destroy
+
+19:00.720 --> 19:02.020
+that necessary dexterity.
+
+19:02.700 --> 19:03.980
+You physically cannot
+
+19:03.980 --> 19:04.720
+thread a nut
+
+19:04.720 --> 19:05.440
+onto a bolt
+
+19:05.440 --> 19:06.760
+while wearing a glove
+
+19:06.760 --> 19:07.280
+thick enough
+
+19:07.280 --> 19:07.880
+to survive
+
+19:07.880 --> 19:08.920
+minus 20 degrees.
+
+19:09.220 --> 19:09.740
+Which creates
+
+19:09.740 --> 19:10.900
+a terrible ultimatum
+
+19:10.900 --> 19:11.360
+for the worker.
+
+19:11.500 --> 19:12.600
+I've seen it on job sites
+
+19:12.600 --> 19:13.540
+and anyone who has
+
+19:13.540 --> 19:14.340
+tried to fix their car
+
+19:14.340 --> 19:14.820
+in January
+
+19:14.820 --> 19:16.500
+knows this exact feeling.
+
+19:16.660 --> 19:17.200
+It's the worst.
+
+19:17.380 --> 19:18.120
+You try to do it
+
+19:18.120 --> 19:19.040
+with the gloves on,
+
+19:19.140 --> 19:19.960
+you fumble the bolt
+
+19:19.960 --> 19:20.720
+three times,
+
+19:20.820 --> 19:21.820
+you get frustrated,
+
+19:22.020 --> 19:22.760
+and you violently
+
+19:22.760 --> 19:24.080
+rip the gloves off.
+
+19:24.640 --> 19:25.620
+The worker deliberately
+
+19:25.620 --> 19:26.680
+chooses to expose
+
+19:26.680 --> 19:27.460
+their bare skin
+
+19:27.460 --> 19:28.460
+to freezing metal
+
+19:28.460 --> 19:29.560
+and sub-zero air,
+
+19:30.260 --> 19:31.200
+accepting acute,
+
+19:31.760 --> 19:33.460
+stinging physical pain
+
+19:33.460 --> 19:34.120
+just to reclaim
+
+19:34.120 --> 19:34.880
+the dexterity
+
+19:34.880 --> 19:36.200
+needed to finish the task.
+
+19:36.300 --> 19:37.020
+They are acting
+
+19:37.020 --> 19:38.240
+as the shock absorber
+
+19:38.240 --> 19:39.240
+for the equipment's failure.
+
+19:39.240 --> 19:39.640
+Yes.
+
+19:40.100 --> 19:40.940
+The equipment forces
+
+19:40.940 --> 19:41.700
+a choice between
+
+19:41.700 --> 19:42.840
+functional capability
+
+19:42.840 --> 19:44.300
+and physical safety.
+
+19:44.920 --> 19:46.260
+And in a productivity-driven
+
+19:46.260 --> 19:46.860
+environment,
+
+19:47.220 --> 19:49.140
+capability almost always
+
+19:49.140 --> 19:49.980
+wins at the cost
+
+19:49.980 --> 19:50.840
+of the worker's pain.
+
+19:51.220 --> 19:52.020
+And the feet present
+
+19:52.020 --> 19:52.660
+a different
+
+19:52.660 --> 19:53.500
+but equally
+
+19:53.500 --> 19:54.460
+nightmarish scenario.
+
+19:54.920 --> 19:55.740
+A winter work boot
+
+19:55.740 --> 19:57.340
+must be an impenetrable
+
+19:57.340 --> 19:58.280
+fortress on the outside.
+
+19:58.700 --> 19:59.740
+It has to stop slush,
+
+20:00.200 --> 20:00.780
+freezing mud,
+
+20:00.840 --> 20:01.240
+and snow
+
+20:01.240 --> 20:02.420
+from breaching the exterior.
+
+20:02.580 --> 20:03.360
+So it's made of
+
+20:03.360 --> 20:03.920
+heavy rubber
+
+20:03.920 --> 20:05.280
+and thick treated leather.
+
+20:05.280 --> 20:06.940
+But by making it
+
+20:06.940 --> 20:08.260
+impermeable to the outside,
+
+20:08.500 --> 20:09.500
+it also becomes
+
+20:09.500 --> 20:10.740
+impermeable from the inside.
+
+20:11.000 --> 20:11.720
+Oh, right.
+
+20:12.280 --> 20:13.140
+The foot has a high
+
+20:13.140 --> 20:14.420
+concentration of sweat glands.
+
+20:14.980 --> 20:15.580
+During heavy labor,
+
+20:15.700 --> 20:16.280
+the foot generates
+
+20:16.280 --> 20:17.200
+significant moisture.
+
+20:18.060 --> 20:19.100
+Because the heavy winter boot
+
+20:19.100 --> 20:19.940
+has almost zero
+
+20:19.940 --> 20:21.400
+vapor permeability,
+
+20:21.880 --> 20:22.860
+that sweat has nowhere to go.
+
+20:23.440 --> 20:24.180
+It becomes trapped
+
+20:24.180 --> 20:24.980
+inside the boot,
+
+20:25.460 --> 20:26.580
+soaking into the worker's socks.
+
+20:26.820 --> 20:27.800
+And as we discussed
+
+20:27.800 --> 20:28.780
+with the heat equation,
+
+20:28.980 --> 20:30.140
+water is the enemy
+
+20:30.140 --> 20:30.940
+of insulation.
+
+20:31.660 --> 20:32.600
+A saturated sock
+
+20:32.600 --> 20:33.300
+loses virtually
+
+20:33.300 --> 20:34.660
+all of its insulating value.
+
+20:35.280 --> 20:35.740
+In fact,
+
+20:35.860 --> 20:36.820
+water conducts heat
+
+20:36.820 --> 20:38.200
+roughly 25 times
+
+20:38.200 --> 20:38.980
+faster than air.
+
+20:39.240 --> 20:40.480
+25 times?
+
+20:40.740 --> 20:40.960
+Yeah.
+
+20:41.500 --> 20:42.280
+The sweaty sock
+
+20:42.280 --> 20:43.000
+actually becomes
+
+20:43.000 --> 20:43.860
+a thermal conductor,
+
+20:44.380 --> 20:45.520
+actively pulling heat
+
+20:45.520 --> 20:46.540
+away from the toes
+
+20:46.540 --> 20:47.780
+and transferring it
+
+20:47.780 --> 20:48.780
+to the freezing exterior
+
+20:48.780 --> 20:49.340
+of the boot.
+
+20:50.480 --> 20:51.000
+And the common
+
+20:51.000 --> 20:51.920
+worker response,
+
+20:52.300 --> 20:53.060
+I'll just wear two pairs
+
+20:53.060 --> 20:53.960
+of thick wool socks,
+
+20:54.360 --> 20:55.840
+often exacerbates the problem.
+
+20:55.920 --> 20:56.520
+Because it makes
+
+20:56.520 --> 20:57.740
+the boot too tight, right?
+
+20:57.980 --> 20:58.760
+The extra bulk
+
+20:58.760 --> 20:59.640
+compresses the foot
+
+20:59.640 --> 21:00.800
+inside the rigid structure
+
+21:00.800 --> 21:01.280
+of the boot.
+
+21:01.700 --> 21:02.780
+That compression
+
+21:02.780 --> 21:04.020
+restricts peripheral
+
+21:04.020 --> 21:04.840
+blood circulation
+
+21:04.840 --> 21:05.360
+to the toes.
+
+21:05.580 --> 21:06.300
+Oh, and blood
+
+21:06.300 --> 21:07.360
+is what keeps them warm.
+
+21:07.560 --> 21:07.980
+Exactly.
+
+21:08.920 --> 21:09.920
+Since warm blood flow
+
+21:09.920 --> 21:10.700
+is the body's only
+
+21:10.700 --> 21:11.560
+internal mechanism
+
+21:11.560 --> 21:12.680
+for heating the extremities,
+
+21:13.100 --> 21:14.160
+restricting that flow
+
+21:14.160 --> 21:15.080
+worsens the exact
+
+21:15.080 --> 21:15.800
+cooling problem
+
+21:15.800 --> 21:16.800
+the thick socks
+
+21:16.800 --> 21:17.640
+were meant to solve.
+
+21:18.140 --> 21:19.240
+It is a cascading
+
+21:19.240 --> 21:20.240
+failure of physics.
+
+21:20.240 --> 21:21.440
+Because the clothing
+
+21:21.440 --> 21:22.680
+cannot dynamically
+
+21:22.680 --> 21:23.940
+balance this complex
+
+21:23.940 --> 21:24.600
+heat equation,
+
+21:25.040 --> 21:25.860
+the entire burden
+
+21:25.860 --> 21:26.480
+of managing
+
+21:26.480 --> 21:27.340
+the microclimate
+
+21:27.340 --> 21:28.480
+falls on the human being
+
+21:28.480 --> 21:29.040
+wearing it.
+
+21:29.360 --> 21:30.560
+The jacket doesn't adapt.
+
+21:30.880 --> 21:31.660
+The human has to.
+
+21:31.660 --> 21:32.400
+That's the reality.
+
+21:32.400 --> 21:33.680
+And this brings us
+
+21:33.680 --> 21:34.740
+to an incredibly vital
+
+21:34.740 --> 21:35.660
+concept in the paper
+
+21:35.660 --> 21:36.740
+regarding who that
+
+21:36.740 --> 21:37.900
+human actually is.
+
+21:38.440 --> 21:39.360
+Because when engineers
+
+21:39.360 --> 21:40.440
+design these standards,
+
+21:40.600 --> 21:41.340
+they aren't designing
+
+21:41.340 --> 21:43.120
+for the wild diversity
+
+21:43.120 --> 21:44.420
+of real human bodies.
+
+21:44.920 --> 21:45.640
+They are designing
+
+21:45.640 --> 21:46.720
+for a mathematical
+
+21:46.720 --> 21:47.400
+abstraction.
+
+21:48.180 --> 21:49.000
+Flyxion explores
+
+21:49.000 --> 21:49.880
+the reality of
+
+21:49.880 --> 21:52.440
+physiological heterogeneity.
+
+21:52.820 --> 21:53.620
+That's a mouthful.
+
+21:53.800 --> 21:54.900
+It is, but it's important.
+
+21:55.600 --> 21:57.000
+International ergonomic standards
+
+21:57.000 --> 21:58.580
+like ISO 9920
+
+21:58.580 --> 22:01.120
+and ISO 11079
+
+22:01.120 --> 22:02.320
+are used globally
+
+22:02.320 --> 22:02.960
+to calculate
+
+22:02.960 --> 22:04.060
+the required clothing
+
+22:04.060 --> 22:05.060
+insulation for different
+
+22:05.060 --> 22:05.600
+environments.
+
+22:06.080 --> 22:06.980
+But to make their
+
+22:06.980 --> 22:07.960
+formulas work,
+
+22:08.420 --> 22:09.140
+these standards are
+
+22:09.140 --> 22:09.760
+forced to assume
+
+22:09.760 --> 22:11.400
+a representative worker.
+
+22:11.820 --> 22:12.620
+A phantom worker.
+
+22:12.980 --> 22:13.240
+Right.
+
+22:13.540 --> 22:14.540
+They base their calculations
+
+22:14.540 --> 22:15.300
+on a standardized
+
+22:15.300 --> 22:16.760
+static metabolic rate
+
+22:16.760 --> 22:17.740
+and a generic
+
+22:17.740 --> 22:18.760
+body composition.
+
+22:19.300 --> 22:20.500
+But there is no such
+
+22:20.500 --> 22:21.700
+thing as a standard
+
+22:21.700 --> 22:22.680
+human body.
+
+22:22.880 --> 22:23.860
+And that is the
+
+22:23.860 --> 22:24.800
+biological truth
+
+22:24.800 --> 22:25.740
+the standards ignore.
+
+22:25.740 --> 22:27.360
+If you put 10 different
+
+22:27.360 --> 22:28.360
+workers in the exact
+
+22:28.360 --> 22:29.320
+same environmental
+
+22:29.320 --> 22:29.920
+conditions,
+
+22:30.340 --> 22:31.160
+performing the exact
+
+22:31.160 --> 22:32.220
+same physical task,
+
+22:32.720 --> 22:33.420
+wearing the exact
+
+22:33.420 --> 22:34.400
+same nominally
+
+22:34.400 --> 22:35.580
+equivalent clothing,
+
+22:36.080 --> 22:36.880
+they won't feel the same.
+
+22:37.140 --> 22:38.000
+They will not experience
+
+22:38.000 --> 22:39.240
+the same thermal strain.
+
+22:40.180 --> 22:40.860
+Human beings have
+
+22:40.860 --> 22:41.680
+wildly different
+
+22:41.680 --> 22:42.980
+baseline metabolic rates.
+
+22:43.380 --> 22:44.100
+We have different
+
+22:44.100 --> 22:45.220
+body fat distributions,
+
+22:45.600 --> 22:47.020
+different muscle mass ratios,
+
+22:47.220 --> 22:48.280
+and vastly different
+
+22:48.280 --> 22:49.260
+peripheral vascular
+
+22:49.260 --> 22:50.340
+responses to cold.
+
+22:50.660 --> 22:51.440
+Like some people just
+
+22:51.440 --> 22:52.540
+have worse circulation.
+
+22:52.840 --> 22:53.140
+Exactly.
+
+22:53.300 --> 22:53.480
+Yeah.
+
+22:53.720 --> 22:54.300
+Some people have
+
+22:54.300 --> 22:55.260
+circulatory systems
+
+22:55.260 --> 22:55.840
+that aggressively
+
+22:55.840 --> 22:57.020
+shunt blood to the core
+
+22:57.020 --> 22:57.620
+at the first sign
+
+22:57.620 --> 22:58.060
+of a chill,
+
+22:58.540 --> 22:59.340
+leaving their hands
+
+22:59.340 --> 23:00.260
+freezing immediately.
+
+23:00.900 --> 23:01.560
+Others maintain
+
+23:01.560 --> 23:02.400
+warm extremities
+
+23:02.400 --> 23:02.960
+much longer.
+
+23:03.420 --> 23:04.120
+We all know this
+
+23:04.120 --> 23:04.580
+intuitively.
+
+23:04.900 --> 23:05.580
+In any office,
+
+23:05.680 --> 23:06.280
+there's one person
+
+23:06.280 --> 23:07.080
+wearing a heavy sweater
+
+23:07.080 --> 23:07.800
+in July,
+
+23:08.140 --> 23:09.200
+and another person
+
+23:09.200 --> 23:09.880
+who wears shorts
+
+23:09.880 --> 23:10.400
+in December.
+
+23:10.700 --> 23:10.980
+Right.
+
+23:11.520 --> 23:12.280
+But in an office,
+
+23:12.360 --> 23:13.060
+you can just adjust
+
+23:13.060 --> 23:14.200
+the vent or put on
+
+23:14.200 --> 23:14.720
+a cardigan.
+
+23:15.020 --> 23:15.620
+On a freezing
+
+23:15.620 --> 23:16.420
+construction site,
+
+23:16.580 --> 23:17.360
+those biological
+
+23:17.360 --> 23:18.340
+differences become
+
+23:18.340 --> 23:19.700
+massive liabilities.
+
+23:20.100 --> 23:20.920
+And here is where
+
+23:20.920 --> 23:22.180
+it becomes a profound
+
+23:22.180 --> 23:23.240
+labor justice issue.
+
+23:23.240 --> 23:24.860
+When these physiological
+
+23:24.860 --> 23:25.940
+differences result
+
+23:25.940 --> 23:27.040
+in a specific worker
+
+23:27.040 --> 23:27.840
+struggling more
+
+23:27.840 --> 23:28.400
+than their peers
+
+23:28.400 --> 23:28.940
+in the cold,
+
+23:29.500 --> 23:30.300
+it is almost never
+
+23:30.300 --> 23:31.120
+viewed as a failure
+
+23:31.120 --> 23:32.120
+of the standardized
+
+23:32.120 --> 23:32.720
+equipment.
+
+23:33.760 --> 23:34.300
+What is it viewed
+
+23:34.300 --> 23:34.780
+as, then?
+
+23:35.040 --> 23:35.800
+It is blamed
+
+23:35.800 --> 23:36.660
+on the worker's
+
+23:36.660 --> 23:37.120
+character.
+
+23:37.380 --> 23:37.700
+Wow.
+
+23:38.240 --> 23:38.640
+They are told
+
+23:38.640 --> 23:39.320
+they have a weak
+
+23:39.320 --> 23:39.980
+temperament.
+
+23:40.440 --> 23:41.100
+They are told
+
+23:41.100 --> 23:42.100
+to toughen up
+
+23:42.100 --> 23:43.040
+or that they aren't
+
+23:43.040 --> 23:44.060
+cut out for the trades.
+
+23:45.080 --> 23:45.760
+Their actual,
+
+23:46.240 --> 23:46.880
+unalterable
+
+23:46.880 --> 23:48.120
+biological physiology
+
+23:48.120 --> 23:49.100
+literally becomes
+
+23:49.100 --> 23:49.820
+a source of
+
+23:49.820 --> 23:51.300
+occupational disadvantage
+
+23:51.300 --> 23:52.440
+and professional stigma.
+
+23:52.440 --> 23:53.660
+We are treating
+
+23:53.660 --> 23:55.060
+a biological reality
+
+23:55.060 --> 23:56.760
+as a moral failing.
+
+23:57.620 --> 23:58.360
+The system builds
+
+23:58.360 --> 23:59.340
+a jacket for a
+
+23:59.340 --> 24:00.620
+mathematically average
+
+24:00.620 --> 24:01.220
+phantom,
+
+24:01.560 --> 24:02.640
+and when a real
+
+24:02.640 --> 24:03.700
+human body doesn't
+
+24:03.700 --> 24:04.400
+match the phantom,
+
+24:04.900 --> 24:05.700
+we blame the human.
+
+24:06.320 --> 24:07.280
+It's incredibly unfair.
+
+24:08.020 --> 24:09.760
+So, how do workers
+
+24:09.760 --> 24:10.500
+survive this?
+
+24:10.860 --> 24:11.760
+If the clothing system
+
+24:11.760 --> 24:12.900
+is fundamentally
+
+24:12.900 --> 24:13.440
+inadequate,
+
+24:14.140 --> 24:14.920
+and their body
+
+24:14.920 --> 24:15.600
+isn't standard,
+
+24:16.220 --> 24:17.020
+the worker has to
+
+24:17.020 --> 24:18.000
+constantly intervene
+
+24:18.000 --> 24:19.060
+to manage their own
+
+24:19.060 --> 24:19.540
+survival.
+
+24:19.540 --> 24:20.640
+And this is where
+
+24:20.640 --> 24:21.580
+the paper introduces
+
+24:21.580 --> 24:22.240
+a concept that
+
+24:22.240 --> 24:23.500
+completely reframed
+
+24:23.500 --> 24:24.160
+my understanding
+
+24:24.160 --> 24:24.940
+of manual labor.
+
+24:25.760 --> 24:26.340
+What's fascinating
+
+24:26.340 --> 24:27.760
+here is the concept
+
+24:27.760 --> 24:29.760
+of regulatory labor.
+
+24:30.300 --> 24:31.240
+Regulatory labor.
+
+24:31.580 --> 24:31.840
+Yes.
+
+24:32.320 --> 24:33.280
+Because conventional
+
+24:33.280 --> 24:34.080
+layered clothing
+
+24:34.080 --> 24:34.880
+cannot adapt
+
+24:34.880 --> 24:35.980
+its thermal resistance
+
+24:35.980 --> 24:36.620
+automatically,
+
+24:37.180 --> 24:37.960
+it transfers
+
+24:37.960 --> 24:38.500
+the entire
+
+24:38.500 --> 24:39.660
+regulatory burden
+
+24:39.660 --> 24:40.700
+to the wearer.
+
+24:41.260 --> 24:42.320
+The worker cannot
+
+24:42.320 --> 24:43.040
+simply focus
+
+24:43.040 --> 24:44.000
+on their primary job
+
+24:44.000 --> 24:44.820
+building the bridge,
+
+24:45.000 --> 24:45.680
+fixing the pipe,
+
+24:45.820 --> 24:46.580
+splicing the wire.
+
+24:47.160 --> 24:47.540
+Right.
+
+24:47.620 --> 24:48.180
+They have a whole
+
+24:48.180 --> 24:49.060
+other job to do.
+
+24:49.060 --> 24:50.200
+They must constantly
+
+24:50.200 --> 24:51.060
+interrupt that
+
+24:51.060 --> 24:51.960
+primary job
+
+24:51.960 --> 24:53.040
+to manually
+
+24:53.040 --> 24:53.920
+manipulate their
+
+24:53.920 --> 24:54.580
+microclimate.
+
+24:55.240 --> 24:56.280
+Give me a picture
+
+24:56.280 --> 24:57.120
+of what that
+
+24:57.120 --> 24:58.120
+regulatory labor
+
+24:58.120 --> 24:59.240
+actually looks like
+
+24:59.240 --> 25:00.040
+over an eight-hour
+
+25:00.040 --> 25:00.360
+shift.
+
+25:00.920 --> 25:01.620
+It is a
+
+25:01.620 --> 25:02.560
+relentless sequence
+
+25:02.560 --> 25:03.960
+of microadjustments.
+
+25:04.620 --> 25:05.040
+When the worker
+
+25:05.040 --> 25:05.760
+begins a heavy
+
+25:05.760 --> 25:06.640
+exertion task,
+
+25:06.780 --> 25:07.500
+they have to stop,
+
+25:07.920 --> 25:08.740
+put down their tools,
+
+25:09.480 --> 25:10.000
+take off their
+
+25:10.000 --> 25:10.580
+heavy gloves,
+
+25:10.860 --> 25:12.060
+unzip their outer shell,
+
+25:12.400 --> 25:13.140
+perhaps remove a
+
+25:13.140 --> 25:13.640
+mid-layer,
+
+25:14.000 --> 25:14.680
+stow that layer
+
+25:14.680 --> 25:15.420
+somewhere dry,
+
+25:15.740 --> 25:16.280
+put the gloves
+
+25:16.280 --> 25:16.820
+back on,
+
+25:16.940 --> 25:17.780
+and resume work.
+
+25:17.780 --> 25:18.620
+And then what
+
+25:18.620 --> 25:19.420
+happens when they
+
+25:19.420 --> 25:19.840
+stop?
+
+25:20.400 --> 25:20.680
+When the heavy
+
+25:20.680 --> 25:21.420
+task ends,
+
+25:21.540 --> 25:22.220
+ten minutes later,
+
+25:22.660 --> 25:23.340
+they must reverse
+
+25:23.340 --> 25:24.240
+the entire process
+
+25:24.240 --> 25:25.200
+before evaporative
+
+25:25.200 --> 25:26.200
+cooling sets in.
+
+25:26.740 --> 25:27.700
+As they bend and
+
+25:27.700 --> 25:28.980
+reach, base layers
+
+25:28.980 --> 25:29.980
+become untucked,
+
+25:30.240 --> 25:31.080
+exposing the lower
+
+25:31.080 --> 25:32.160
+back to freezing
+
+25:32.160 --> 25:32.620
+winds.
+
+25:33.160 --> 25:33.960
+They must stop to
+
+25:33.960 --> 25:34.800
+readjust and tuck
+
+25:34.800 --> 25:35.640
+everything back in.
+
+25:35.720 --> 25:36.560
+Oh, that's exhausting.
+
+25:37.040 --> 25:37.780
+Gaps between the
+
+25:37.780 --> 25:38.680
+cuff of the glove
+
+25:38.680 --> 25:39.380
+and the sleeve of
+
+25:39.380 --> 25:39.740
+the jacket
+
+25:39.740 --> 25:40.960
+constantly open up,
+
+25:41.260 --> 25:42.400
+requiring continuous
+
+25:42.400 --> 25:42.820
+tugging.
+
+25:42.820 --> 25:44.200
+They are constantly
+
+25:44.200 --> 25:44.780
+fiddling,
+
+25:44.940 --> 25:45.220
+zipping,
+
+25:45.500 --> 25:45.860
+unzipping,
+
+25:46.040 --> 25:46.540
+tucking,
+
+25:46.820 --> 25:47.580
+swapping wet
+
+25:47.580 --> 25:48.380
+gloves for dry
+
+25:48.380 --> 25:48.720
+gloves,
+
+25:49.000 --> 25:49.580
+trying to find a
+
+25:49.580 --> 25:50.080
+balance that
+
+25:50.080 --> 25:50.820
+literally doesn't
+
+25:50.820 --> 25:51.260
+exist.
+
+25:51.620 --> 25:52.480
+Flyxion argues
+
+25:52.480 --> 25:53.220
+that this is not
+
+25:53.220 --> 25:54.780
+merely an inconvenience.
+
+25:55.300 --> 25:56.180
+It constitutes a
+
+25:56.180 --> 25:57.520
+continuous unpaid
+
+25:57.520 --> 25:59.400
+secondary occupation.
+
+25:59.520 --> 26:00.180
+That makes so much
+
+26:00.180 --> 26:00.480
+sense.
+
+26:00.940 --> 26:01.860
+Managing the layers,
+
+26:02.380 --> 26:03.120
+managing the bare
+
+26:03.120 --> 26:04.060
+minimum physiological
+
+26:04.060 --> 26:05.500
+conditions under
+
+26:05.500 --> 26:06.260
+which the primary
+
+26:06.260 --> 26:07.440
+job can be performed
+
+26:07.440 --> 26:08.740
+drains time,
+
+26:09.060 --> 26:09.940
+it drains physical
+
+26:09.940 --> 26:10.320
+energy,
+
+26:10.320 --> 26:11.700
+and crucially it
+
+26:11.700 --> 26:12.440
+drains cognitive
+
+26:12.440 --> 26:13.360
+resources and
+
+26:13.360 --> 26:13.800
+attention.
+
+26:14.180 --> 26:15.660
+And time is money.
+
+26:15.900 --> 26:16.100
+Right.
+
+26:16.260 --> 26:16.940
+And if that worker
+
+26:16.940 --> 26:17.920
+is an independent
+
+26:17.920 --> 26:18.920
+contractor paid by
+
+26:18.920 --> 26:20.240
+the job or paid
+
+26:20.240 --> 26:21.380
+piece rate by task
+
+26:21.380 --> 26:21.820
+completion,
+
+26:22.120 --> 26:23.220
+they are bearing the
+
+26:23.220 --> 26:24.120
+economic cost of
+
+26:24.120 --> 26:24.780
+that lost time
+
+26:24.780 --> 26:25.560
+directly out of
+
+26:25.560 --> 26:26.360
+their own pocket.
+
+26:26.740 --> 26:27.480
+Here's where it gets
+
+26:27.480 --> 26:28.760
+really interesting
+
+26:28.760 --> 26:29.320
+because the
+
+26:29.320 --> 26:30.300
+psychological aspect
+
+26:30.300 --> 26:31.140
+of this is
+
+26:31.140 --> 26:32.200
+terrifying.
+
+26:33.160 --> 26:33.900
+The author makes a
+
+26:33.900 --> 26:34.660
+brilliant comparison
+
+26:34.660 --> 26:36.100
+between voluntary
+
+26:36.100 --> 26:37.040
+exposure to
+
+26:37.040 --> 26:37.660
+extreme weather
+
+26:37.660 --> 26:39.560
+and involuntary
+
+26:39.560 --> 26:39.920
+exposure.
+
+26:39.920 --> 26:40.580
+I want to unpack
+
+26:40.580 --> 26:40.920
+this.
+
+26:41.060 --> 26:41.760
+Okay, let's look
+
+26:41.760 --> 26:42.040
+at it.
+
+26:42.640 --> 26:43.200
+Think about a
+
+26:43.200 --> 26:44.220
+recreational skier.
+
+26:44.600 --> 26:45.620
+They are voluntarily
+
+26:45.620 --> 26:46.520
+exposing themselves
+
+26:46.520 --> 26:47.620
+to a harsh winter
+
+26:47.620 --> 26:48.080
+environment.
+
+26:48.480 --> 26:48.940
+If they get too
+
+26:48.940 --> 26:49.720
+cold, if their toes
+
+26:49.720 --> 26:50.360
+start to go numb,
+
+26:50.460 --> 26:50.920
+what do they do?
+
+26:51.240 --> 26:51.860
+They go inside.
+
+26:52.000 --> 26:52.820
+They ski down to
+
+26:52.820 --> 26:53.380
+the lodge, they
+
+26:53.380 --> 26:53.860
+take off their
+
+26:53.860 --> 26:54.500
+boots, they order
+
+26:54.500 --> 26:55.300
+a hot coffee, and
+
+26:55.300 --> 26:55.820
+they sit by the
+
+26:55.820 --> 26:56.080
+fire.
+
+26:56.640 --> 26:57.500
+Their exposure to
+
+26:57.500 --> 26:58.540
+the suffering ends
+
+26:58.540 --> 26:59.360
+the absolute
+
+26:59.360 --> 27:00.580
+millisecond it ceases
+
+27:00.580 --> 27:01.500
+to be tolerable to
+
+27:01.500 --> 27:01.700
+them.
+
+27:02.400 --> 27:03.400
+The autonomy over
+
+27:03.400 --> 27:04.120
+the exposure
+
+27:04.120 --> 27:05.440
+fundamentally changes
+
+27:05.440 --> 27:06.220
+the nature of the
+
+27:06.220 --> 27:07.280
+psychological stimulus.
+
+27:07.880 --> 27:08.640
+The skier knows
+
+27:08.640 --> 27:09.300
+they possess the
+
+27:09.300 --> 27:09.900
+power to stop
+
+27:09.900 --> 27:10.980
+the cold, so the
+
+27:10.980 --> 27:11.720
+cold is experienced
+
+27:11.720 --> 27:12.400
+as a temporary
+
+27:12.400 --> 27:13.480
+manageable challenge,
+
+27:13.700 --> 27:14.180
+perhaps even
+
+27:14.180 --> 27:14.780
+invigorating.
+
+27:15.120 --> 27:16.340
+But if you are
+
+27:16.340 --> 27:17.620
+pulling cable in a
+
+27:17.620 --> 27:18.640
+muddy trench in
+
+27:18.640 --> 27:20.520
+January or roofing a
+
+27:20.520 --> 27:21.260
+house to meet a
+
+27:21.260 --> 27:22.340
+deadline, you can't
+
+27:22.340 --> 27:23.240
+just call a timeout
+
+27:23.240 --> 27:23.880
+and go to a ski
+
+27:23.880 --> 27:24.200
+lodge.
+
+27:24.360 --> 27:24.980
+No, you can't.
+
+27:25.040 --> 27:26.180
+You are economically
+
+27:26.180 --> 27:27.260
+trapped in the
+
+27:27.260 --> 27:27.660
+sensation.
+
+27:28.100 --> 27:28.860
+You just have to
+
+27:28.860 --> 27:29.120
+suffer.
+
+27:29.780 --> 27:30.500
+And the paper points
+
+27:30.500 --> 27:31.040
+out that this
+
+27:31.040 --> 27:31.800
+relentless,
+
+27:32.340 --> 27:33.380
+inescapable pain
+
+27:33.380 --> 27:34.580
+depletes your
+
+27:34.580 --> 27:35.540
+cognitive bandwidth.
+
+27:36.000 --> 27:36.480
+It isn't just
+
+27:36.480 --> 27:37.040
+physical pain.
+
+27:37.040 --> 27:37.860
+That's a massive
+
+27:37.860 --> 27:38.360
+distraction.
+
+27:38.860 --> 27:39.680
+It takes up so
+
+27:39.680 --> 27:40.540
+much mental energy.
+
+27:40.860 --> 27:41.820
+A huge chunk of
+
+27:41.820 --> 27:42.900
+your brain's processing
+
+27:42.900 --> 27:43.760
+power is just
+
+27:43.760 --> 27:45.020
+screaming, I am
+
+27:45.020 --> 27:45.980
+freezing, I'm in
+
+27:45.980 --> 27:46.560
+pain, make it
+
+27:46.560 --> 27:47.000
+stop.
+
+27:47.300 --> 27:48.180
+That increases
+
+27:48.180 --> 27:49.520
+irritability, it
+
+27:49.520 --> 27:50.500
+degrades decision
+
+27:50.500 --> 27:51.500
+making, and it
+
+27:51.500 --> 27:52.680
+literally makes the
+
+27:52.680 --> 27:54.420
+primary job infinitely
+
+27:54.420 --> 27:55.480
+harder to execute
+
+27:55.480 --> 27:55.920
+safely.
+
+27:56.180 --> 27:57.460
+It is a difference in
+
+27:57.460 --> 27:58.560
+kind, not just
+
+27:58.560 --> 27:58.880
+degree.
+
+27:59.420 --> 28:00.180
+The pain of
+
+28:00.180 --> 28:01.320
+involuntary exposure
+
+28:01.320 --> 28:02.420
+draws steadily on
+
+28:02.420 --> 28:02.800
+attention.
+
+28:02.800 --> 28:03.940
+It creates
+
+28:03.940 --> 28:04.640
+fatigue much
+
+28:04.640 --> 28:05.380
+faster than the
+
+28:05.380 --> 28:06.200
+physical exertion
+
+28:06.200 --> 28:06.760
+alone would
+
+28:06.760 --> 28:07.120
+predict.
+
+28:07.780 --> 28:08.540
+It is a heavy
+
+28:08.540 --> 28:09.700
+psychological burden
+
+28:09.700 --> 28:10.720
+layered directly on
+
+28:10.720 --> 28:11.460
+top of a failing
+
+28:11.460 --> 28:12.220
+physical one.
+
+28:12.620 --> 28:13.600
+Hearing all of
+
+28:13.600 --> 28:14.140
+this, the
+
+28:14.140 --> 28:14.940
+impossible physics
+
+28:14.940 --> 28:15.400
+of the heat
+
+28:15.400 --> 28:16.480
+equation, the
+
+28:16.480 --> 28:17.080
+failure of
+
+28:17.080 --> 28:17.980
+standardized sizing,
+
+28:18.160 --> 28:18.880
+the mental and
+
+28:18.880 --> 28:19.960
+physical exhaustion
+
+28:19.960 --> 28:21.060
+of regulatory labor,
+
+28:21.180 --> 28:21.840
+it raises the
+
+28:21.840 --> 28:22.920
+most obvious
+
+28:22.920 --> 28:24.440
+screaming question
+
+28:24.440 --> 28:25.120
+of the modern
+
+28:25.120 --> 28:25.520
+era.
+
+28:25.820 --> 28:26.400
+Which is?
+
+28:26.760 --> 28:27.240
+We have
+
+28:27.240 --> 28:27.920
+self-driving
+
+28:27.920 --> 28:28.620
+electric cars
+
+28:28.620 --> 28:29.620
+navigating complex
+
+28:29.620 --> 28:29.900
+cities.
+
+28:30.340 --> 28:31.160
+We have
+
+28:31.160 --> 28:32.300
+artificial intelligence
+
+28:32.300 --> 28:33.040
+writing legal
+
+28:33.040 --> 28:33.580
+briefs.
+
+28:33.920 --> 28:34.220
+We have
+
+28:34.220 --> 28:35.220
+smart thermostats
+
+28:35.220 --> 28:35.720
+in our homes
+
+28:35.720 --> 28:36.080
+that use
+
+28:36.080 --> 28:37.020
+machine learning
+
+28:37.020 --> 28:37.520
+to predict
+
+28:37.520 --> 28:37.940
+when we want
+
+28:37.940 --> 28:38.500
+the living room
+
+28:38.500 --> 28:39.060
+warmed up.
+
+28:39.280 --> 28:39.460
+We do.
+
+28:39.580 --> 28:40.180
+Why on earth
+
+28:40.180 --> 28:40.880
+hasn't Silicon
+
+28:40.880 --> 28:41.960
+Valley or some
+
+28:41.960 --> 28:43.000
+massive outdoor
+
+28:43.000 --> 28:44.100
+apparel conglomerate
+
+28:44.100 --> 28:45.440
+just solved this
+
+28:45.440 --> 28:46.160
+with technology?
+
+28:46.880 --> 28:47.460
+We have the
+
+28:47.460 --> 28:48.540
+technological capacity,
+
+28:48.680 --> 28:48.980
+don't we?
+
+28:49.160 --> 28:50.000
+We absolutely do.
+
+28:50.200 --> 28:50.560
+The author
+
+28:50.560 --> 28:51.200
+acknowledges
+
+28:51.200 --> 28:52.260
+unequivocally that
+
+28:52.260 --> 28:53.140
+the technological
+
+28:53.140 --> 28:54.080
+components for a
+
+28:54.080 --> 28:54.900
+solution already
+
+28:54.900 --> 28:56.000
+exist and are
+
+28:56.000 --> 28:56.640
+deployed in other
+
+28:56.640 --> 28:57.000
+sectors.
+
+28:57.480 --> 28:58.080
+So what's out
+
+28:58.080 --> 28:58.300
+there?
+
+28:58.820 --> 28:59.540
+We have advanced
+
+28:59.540 --> 29:00.200
+materials like
+
+29:00.200 --> 29:01.080
+engineered merino
+
+29:01.080 --> 29:01.800
+wool blends,
+
+29:02.300 --> 29:02.880
+synthetic
+
+29:02.880 --> 29:03.580
+hydrophobic
+
+29:03.580 --> 29:04.280
+base layers,
+
+29:04.960 --> 29:05.720
+active moisture
+
+29:05.720 --> 29:06.680
+transport fabrics,
+
+29:06.860 --> 29:07.500
+and highly
+
+29:07.500 --> 29:08.000
+breathable
+
+29:08.000 --> 29:08.480
+waterproof
+
+29:08.480 --> 29:09.120
+membranes.
+
+29:09.560 --> 29:10.140
+Stuff we see
+
+29:10.140 --> 29:10.600
+in high-end
+
+29:10.600 --> 29:11.000
+sports.
+
+29:11.360 --> 29:11.780
+Exactly.
+
+29:12.240 --> 29:12.680
+But more
+
+29:12.680 --> 29:13.040
+importantly,
+
+29:13.200 --> 29:14.000
+we have active
+
+29:14.000 --> 29:14.980
+electrically heated
+
+29:14.980 --> 29:15.400
+garments.
+
+29:16.020 --> 29:16.620
+The market is
+
+29:16.620 --> 29:17.200
+full of heated
+
+29:17.200 --> 29:18.300
+jackets, many of
+
+29:18.300 --> 29:18.820
+which are designed
+
+29:18.820 --> 29:19.780
+to be powered by
+
+29:19.780 --> 29:20.660
+the exact same
+
+29:20.660 --> 29:21.660
+lithium-ion battery
+
+29:21.660 --> 29:22.580
+platforms that
+
+29:22.580 --> 29:23.280
+workers already
+
+29:23.280 --> 29:23.920
+use for the
+
+29:23.920 --> 29:24.740
+cordless drills and
+
+29:24.740 --> 29:25.160
+saws.
+
+29:25.540 --> 29:25.920
+Right.
+
+29:26.600 --> 29:27.220
+If you walk onto
+
+29:27.220 --> 29:28.100
+a job site today,
+
+29:28.200 --> 29:28.680
+you see guys
+
+29:28.680 --> 29:29.480
+wearing jackets with
+
+29:29.480 --> 29:30.160
+the little glowing
+
+29:30.160 --> 29:31.020
+red button on
+
+29:31.020 --> 29:31.400
+the chest.
+
+29:31.400 --> 29:32.840
+So why doesn't
+
+29:32.840 --> 29:33.720
+a battery-powered
+
+29:33.720 --> 29:35.000
+jacket solve the
+
+29:35.000 --> 29:35.600
+heat equation?
+
+29:35.740 --> 29:36.100
+Why are they
+
+29:36.100 --> 29:36.740
+still suffering?
+
+29:37.540 --> 29:38.560
+Flyxion proposes
+
+29:38.560 --> 29:39.620
+two distinct
+
+29:39.620 --> 29:40.960
+hypotheses for
+
+29:40.960 --> 29:41.340
+why these
+
+29:41.340 --> 29:42.480
+available technologies
+
+29:42.480 --> 29:43.060
+fail to
+
+29:43.060 --> 29:43.900
+adequately address
+
+29:43.900 --> 29:45.100
+the suffering of
+
+29:45.100 --> 29:45.980
+ordinary manual
+
+29:45.980 --> 29:46.480
+employment.
+
+29:47.120 --> 29:47.800
+The first is what
+
+29:47.800 --> 29:48.200
+they call the
+
+29:48.200 --> 29:49.180
+regulation hypothesis.
+
+29:49.800 --> 29:50.680
+The second is
+
+29:50.680 --> 29:51.600
+the access
+
+29:51.600 --> 29:52.620
+hypothesis.
+
+29:53.140 --> 29:54.000
+Let's break
+
+29:54.000 --> 29:54.360
+down the
+
+29:54.360 --> 29:55.360
+regulation hypothesis
+
+29:55.360 --> 29:55.820
+first.
+
+29:56.360 --> 29:56.920
+What is
+
+29:56.920 --> 29:58.240
+technologically wrong
+
+29:58.240 --> 29:58.840
+with the heated
+
+29:58.840 --> 29:59.720
+jackets currently on
+
+29:59.720 --> 30:00.060
+the market?
+
+30:00.380 --> 30:00.840
+The fundamental
+
+30:00.840 --> 30:01.680
+flaw is that
+
+30:01.680 --> 30:02.560
+current commercially
+
+30:02.560 --> 30:03.380
+available heated
+
+30:03.380 --> 30:04.140
+garments are
+
+30:04.140 --> 30:05.840
+essentially dumb
+
+30:05.840 --> 30:06.400
+heaters.
+
+30:06.660 --> 30:07.380
+Dumb heaters.
+
+30:07.580 --> 30:08.620
+They rely on fixed
+
+30:08.620 --> 30:09.620
+resistive heating
+
+30:09.620 --> 30:10.700
+elements, usually
+
+30:10.700 --> 30:11.980
+carbon fiber wires,
+
+30:12.720 --> 30:13.560
+concentrated almost
+
+30:13.560 --> 30:14.800
+entirely on the core
+
+30:14.800 --> 30:16.940
+of the torso, on the
+
+30:16.940 --> 30:17.560
+chest, and upper
+
+30:17.560 --> 30:17.920
+back.
+
+30:18.680 --> 30:19.700
+And crucially, they
+
+30:19.700 --> 30:20.380
+are controlled by
+
+30:20.380 --> 30:21.500
+primitive manual
+
+30:21.500 --> 30:22.400
+switches, usually
+
+30:22.400 --> 30:23.560
+offering just three
+
+30:23.560 --> 30:25.380
+settings, high, medium,
+
+30:25.620 --> 30:26.060
+and low.
+
+30:26.060 --> 30:27.500
+So it's literally
+
+30:27.500 --> 30:28.260
+just a space
+
+30:28.260 --> 30:29.060
+heater shaped like
+
+30:29.060 --> 30:29.460
+a vest.
+
+30:29.780 --> 30:30.500
+Exactly that.
+
+30:31.240 --> 30:31.920
+These garments do
+
+30:31.920 --> 30:32.660
+not possess the
+
+30:32.660 --> 30:33.740
+sensory capacity to
+
+30:33.740 --> 30:34.420
+read the wearer's
+
+30:34.420 --> 30:35.080
+actual skin
+
+30:35.080 --> 30:35.520
+temperature.
+
+30:35.860 --> 30:36.880
+They do not sense
+
+30:36.880 --> 30:37.720
+the onset of
+
+30:37.720 --> 30:38.340
+perspiration.
+
+30:38.800 --> 30:39.880
+They cannot detect
+
+30:39.880 --> 30:40.500
+whether the worker
+
+30:40.500 --> 30:41.240
+is standing still
+
+30:41.240 --> 30:41.920
+or carrying a
+
+30:41.920 --> 30:42.480
+heavy load.
+
+30:42.580 --> 30:43.060
+So they don't
+
+30:43.060 --> 30:43.780
+adapt at all.
+
+30:44.080 --> 30:44.500
+Therefore, they
+
+30:44.500 --> 30:45.340
+cannot adapt to
+
+30:45.340 --> 30:46.100
+changing metabolic
+
+30:46.100 --> 30:46.860
+exertion.
+
+30:47.460 --> 30:48.160
+The wearer is still
+
+30:48.160 --> 30:49.480
+the manual analog
+
+30:49.480 --> 30:50.300
+controller of the
+
+30:50.300 --> 30:51.120
+entire system.
+
+30:51.720 --> 30:52.260
+They still have to
+
+30:52.260 --> 30:52.660
+stop what they
+
+30:52.660 --> 30:53.720
+were doing, take
+
+30:53.720 --> 30:54.220
+their hand off
+
+30:54.220 --> 30:55.260
+their tool, and
+
+30:55.260 --> 30:55.880
+push a button on
+
+30:55.880 --> 30:56.560
+their chest every
+
+30:56.560 --> 30:57.000
+time their
+
+30:57.000 --> 30:57.700
+metabolic rate
+
+30:57.700 --> 30:58.140
+changes.
+
+30:58.600 --> 30:59.380
+Which means that
+
+30:59.380 --> 31:01.080
+entire secondary
+
+31:01.080 --> 31:02.100
+occupation of
+
+31:02.100 --> 31:03.200
+regulatory labor we
+
+31:03.200 --> 31:03.900
+just talked about
+
+31:03.900 --> 31:04.920
+hasn't been
+
+31:04.920 --> 31:05.880
+eliminated at all.
+
+31:06.100 --> 31:06.940
+It's just shifted
+
+31:06.940 --> 31:07.900
+from zipping zippers
+
+31:07.900 --> 31:08.920
+to pushing buttons.
+
+31:09.720 --> 31:10.080
+Yes.
+
+31:10.160 --> 31:10.860
+And honestly, it
+
+31:10.860 --> 31:11.560
+seems like a dumb
+
+31:11.560 --> 31:12.460
+heater could actually
+
+31:12.460 --> 31:13.140
+make the physics
+
+31:13.140 --> 31:13.880
+problem worse.
+
+31:14.420 --> 31:14.940
+Think about it.
+
+31:15.240 --> 31:15.960
+You're wearing the
+
+31:15.960 --> 31:16.720
+heated jacket on
+
+31:16.720 --> 31:17.680
+medium because it's
+
+31:17.680 --> 31:17.960
+freezing.
+
+31:18.620 --> 31:19.520
+Suddenly, you have to
+
+31:19.520 --> 31:20.120
+carry a load of
+
+31:20.120 --> 31:21.180
+bricks up a flight of
+
+31:21.180 --> 31:21.460
+stairs.
+
+31:21.820 --> 31:22.420
+Oh, this is a
+
+31:22.420 --> 31:23.340
+disaster waiting to
+
+31:23.340 --> 31:23.600
+happen.
+
+31:24.020 --> 31:24.700
+You forget to turn
+
+31:24.700 --> 31:25.360
+the jacket off.
+
+31:25.360 --> 31:26.820
+Now your body is
+
+31:26.820 --> 31:28.040
+experiencing massive
+
+31:28.040 --> 31:29.240
+internal metabolic
+
+31:29.240 --> 31:31.080
+heat, plus the
+
+31:31.080 --> 31:32.500
+external electrical
+
+31:32.500 --> 31:33.060
+heat from the
+
+31:33.060 --> 31:33.340
+jacket.
+
+31:33.580 --> 31:34.420
+You are going to
+
+31:34.420 --> 31:35.980
+sweat profusely.
+
+31:36.240 --> 31:36.620
+And that sweat
+
+31:36.620 --> 31:37.280
+becomes trapped.
+
+31:37.780 --> 31:38.560
+As Flyxion notes,
+
+31:38.920 --> 31:39.740
+adding heat without
+
+31:39.740 --> 31:40.560
+adding dynamic
+
+31:40.560 --> 31:41.900
+ventilation is a
+
+31:41.900 --> 31:43.000
+recipe for catastrophic
+
+31:43.000 --> 31:44.040
+evaporative cooling
+
+31:44.040 --> 31:45.220
+once the exertion
+
+31:45.220 --> 31:45.620
+stops.
+
+31:45.740 --> 31:46.300
+Because now you're
+
+31:46.300 --> 31:47.280
+just soaking wet.
+
+31:47.680 --> 31:48.260
+By the time the
+
+31:48.260 --> 31:49.080
+worker remembers to
+
+31:49.080 --> 31:50.020
+turn the jacket off,
+
+31:50.400 --> 31:51.120
+their base layers are
+
+31:51.120 --> 31:51.460
+drenched.
+
+31:51.460 --> 31:53.160
+And a small electrical
+
+31:53.160 --> 31:53.820
+heating element
+
+31:53.820 --> 31:54.680
+operating on a
+
+31:54.680 --> 31:55.980
+tool battery simply
+
+31:55.980 --> 31:56.920
+does not have the
+
+31:56.920 --> 31:57.760
+wattage to overcome
+
+31:57.760 --> 31:58.720
+the massive heat
+
+31:58.720 --> 32:00.020
+loss caused by
+
+32:00.020 --> 32:01.120
+evaporating a fully
+
+32:01.120 --> 32:02.180
+saturated shirt in
+
+32:02.180 --> 32:02.800
+freezing winds.
+
+32:02.920 --> 32:03.760
+The technology fails
+
+32:03.760 --> 32:04.700
+because it fights the
+
+32:04.700 --> 32:05.480
+body instead of
+
+32:05.480 --> 32:06.200
+working with it.
+
+32:06.420 --> 32:06.620
+Right.
+
+32:06.920 --> 32:08.320
+So a true technological
+
+32:08.320 --> 32:09.500
+solution cannot just
+
+32:09.500 --> 32:10.560
+be a wire that gets
+
+32:10.560 --> 32:10.940
+hot.
+
+32:11.520 --> 32:12.620
+What does the author
+
+32:12.620 --> 32:13.600
+say it actually needs
+
+32:13.600 --> 32:13.940
+to be?
+
+32:14.140 --> 32:14.920
+The author states that
+
+32:14.920 --> 32:15.980
+a true solution must be
+
+32:15.980 --> 32:17.180
+a bi-directional
+
+32:17.180 --> 32:18.340
+regulator of both
+
+32:18.340 --> 32:19.160
+heat and moisture.
+
+32:19.660 --> 32:20.200
+Bi-directional.
+
+32:20.200 --> 32:22.020
+It needs sensor
+
+32:22.020 --> 32:22.860
+arrays that detect
+
+32:22.860 --> 32:23.920
+skin temperature and
+
+32:23.920 --> 32:24.660
+sweat before the
+
+32:24.660 --> 32:25.440
+wearer consciously
+
+32:25.440 --> 32:26.040
+feels them.
+
+32:26.720 --> 32:28.460
+It needs to dynamically
+
+32:28.460 --> 32:29.500
+adapt automatically
+
+32:29.500 --> 32:30.420
+turning off heat to
+
+32:30.420 --> 32:31.480
+the core when
+
+32:31.480 --> 32:32.600
+metabolic rate spikes
+
+32:32.600 --> 32:34.640
+and perhaps actively
+
+32:34.640 --> 32:35.480
+venting moisture
+
+32:35.480 --> 32:36.560
+while maintaining
+
+32:36.560 --> 32:37.160
+heat to the
+
+32:37.160 --> 32:37.960
+extremities, the
+
+32:37.960 --> 32:38.520
+hands and feet.
+
+32:38.820 --> 32:39.700
+Like a smart system.
+
+32:40.060 --> 32:41.080
+It must apportion
+
+32:41.080 --> 32:42.100
+thermal energy across
+
+32:42.100 --> 32:43.100
+different zones without
+
+32:43.100 --> 32:44.180
+the user ever touching
+
+32:44.180 --> 32:45.700
+a dial or thinking
+
+32:45.700 --> 32:46.240
+about it.
+
+32:46.640 --> 32:47.440
+The engineering
+
+32:47.440 --> 32:48.660
+objective of advanced
+
+32:48.660 --> 32:49.620
+workwear shouldn't be
+
+32:49.620 --> 32:50.660
+maximum insulation.
+
+32:51.320 --> 32:52.280
+It should be automated
+
+32:52.280 --> 32:53.800
+physiological stability
+
+32:53.800 --> 32:54.700
+across a chaotic
+
+32:54.700 --> 32:55.740
+sequence of physical
+
+32:55.740 --> 32:56.320
+activities.
+
+32:56.900 --> 32:57.540
+And wiring up the
+
+32:57.540 --> 32:58.720
+extremities, running
+
+32:58.720 --> 33:00.420
+power down the arms
+
+33:00.420 --> 33:01.420
+to the gloves or down
+
+33:01.420 --> 33:02.140
+the legs to the boots
+
+33:02.140 --> 33:03.580
+in a way that won't
+
+33:03.580 --> 33:05.240
+snap or short out when
+
+33:05.240 --> 33:06.780
+a worker is swinging a
+
+33:06.780 --> 33:07.940
+sledgehammer is a
+
+33:07.940 --> 33:08.760
+massive engineering
+
+33:08.760 --> 33:09.860
+challenge that apparel
+
+33:09.860 --> 33:11.160
+companies just haven't
+
+33:11.160 --> 33:12.080
+solved for the working
+
+33:12.080 --> 33:12.480
+class.
+
+33:12.900 --> 33:14.340
+It's complicated but not
+
+33:14.340 --> 33:14.740
+impossible.
+
+33:15.380 --> 33:16.360
+Which brings us to the
+
+33:16.360 --> 33:18.000
+second reason technology
+
+33:18.000 --> 33:19.560
+hasn't fixed this, the
+
+33:19.560 --> 33:20.700
+access hypothesis.
+
+33:20.960 --> 33:21.980
+Because even if a
+
+33:21.980 --> 33:23.060
+perfect, smart,
+
+33:23.220 --> 33:23.980
+bi-directional suit
+
+33:23.980 --> 33:25.360
+existed, who's
+
+33:25.360 --> 33:26.180
+actually going to buy
+
+33:26.180 --> 33:26.360
+it?
+
+33:26.360 --> 33:27.720
+The access hypothesis
+
+33:27.720 --> 33:28.780
+examines the brutal
+
+33:28.780 --> 33:30.180
+socioeconomics of the
+
+33:30.180 --> 33:30.880
+workwear market.
+
+33:31.360 --> 33:32.180
+Developing a
+
+33:32.180 --> 33:34.140
+comprehensive, high-tech,
+
+33:34.660 --> 33:35.680
+sensor-driven heated
+
+33:35.680 --> 33:37.220
+garment system, including
+
+33:37.220 --> 33:38.640
+the durable outer shell,
+
+33:38.820 --> 33:39.260
+the integrated
+
+33:39.260 --> 33:40.920
+microcontrollers, the
+
+33:40.920 --> 33:41.500
+high-capacity
+
+33:41.500 --> 33:42.860
+batteries, the chargers,
+
+33:43.020 --> 33:43.500
+and the specialized
+
+33:43.500 --> 33:44.560
+heated gloves and boots
+
+33:44.560 --> 33:46.100
+would be incredibly
+
+33:46.100 --> 33:46.600
+expensive.
+
+33:46.600 --> 33:47.540
+Very expensive.
+
+33:48.280 --> 33:49.040
+And the reality of
+
+33:49.040 --> 33:50.860
+modern manual labor is
+
+33:50.860 --> 33:52.080
+that in many trades, and
+
+33:52.080 --> 33:53.600
+especially in non-unionized
+
+33:53.600 --> 33:54.680
+or subcontracted roles,
+
+33:55.320 --> 33:56.260
+workers are required to
+
+33:56.260 --> 33:57.340
+supply their own clothing
+
+33:57.340 --> 33:58.220
+and personal protective
+
+33:58.220 --> 33:58.660
+equipment.
+
+33:58.880 --> 34:00.140
+There is no corporate,
+
+34:00.340 --> 34:01.460
+high-tech, smart gear
+
+34:01.460 --> 34:02.460
+allowance for a guy
+
+34:02.460 --> 34:03.140
+digging a ditch.
+
+34:03.800 --> 34:04.740
+The contractor gives
+
+34:04.740 --> 34:05.980
+them a high-visibility
+
+34:05.980 --> 34:07.300
+vest and a hard hat and
+
+34:07.300 --> 34:08.260
+tells them to figure out
+
+34:08.260 --> 34:08.640
+the rest.
+
+34:08.740 --> 34:09.060
+Exactly.
+
+34:09.640 --> 34:10.920
+And furthermore, if we
+
+34:10.920 --> 34:11.580
+look at where the
+
+34:11.580 --> 34:12.780
+highest-end, most
+
+34:12.780 --> 34:14.340
+technologically advanced
+
+34:14.340 --> 34:15.620
+outdoor gear is actually
+
+34:15.620 --> 34:16.420
+deployed today,
+
+34:16.600 --> 34:18.220
+It is almost exclusively
+
+34:18.220 --> 34:19.360
+marketed toward wealthy
+
+34:19.360 --> 34:20.440
+recreational users.
+
+34:20.700 --> 34:21.580
+Right, like ski resorts.
+
+34:21.960 --> 34:23.340
+Arc'teryx, Patagonia,
+
+34:23.740 --> 34:24.600
+high-end mountaineering
+
+34:24.600 --> 34:26.240
+brands, they design their
+
+34:26.240 --> 34:27.340
+peak technology for
+
+34:27.340 --> 34:28.800
+alpine skiers, ice
+
+34:28.800 --> 34:29.740
+climbers, and extreme
+
+34:29.740 --> 34:30.700
+sports enthusiasts.
+
+34:30.840 --> 34:31.720
+People who are doing it
+
+34:31.720 --> 34:32.220
+voluntarily.
+
+34:32.620 --> 34:32.960
+Yes.
+
+34:33.420 --> 34:34.460
+That equipment is designed
+
+34:34.460 --> 34:36.300
+for athletic use, where
+
+34:36.300 --> 34:37.460
+extreme lightweight is
+
+34:37.460 --> 34:38.600
+prized over industrial
+
+34:38.600 --> 34:39.200
+durability.
+
+34:40.080 --> 34:41.720
+A $1,000 Gore-Tex alpine
+
+34:41.720 --> 34:43.080
+shell is incredible at
+
+34:43.080 --> 34:44.000
+shedding snow on a ski
+
+34:44.000 --> 34:44.360
+slope.
+
+34:44.360 --> 34:46.120
+But it is not designed to
+
+34:46.120 --> 34:47.400
+survive a 40-hour work
+
+34:47.400 --> 34:48.280
+week of crawling on
+
+34:48.280 --> 34:49.240
+abrasive concrete,
+
+34:49.900 --> 34:50.900
+scraping against rusty
+
+34:50.900 --> 34:52.180
+rebar, or being covered
+
+34:52.180 --> 34:53.460
+in industrial grease and
+
+34:53.460 --> 34:54.220
+hydraulic fluid.
+
+34:54.220 --> 34:55.580
+It would be shredded in
+
+34:55.580 --> 34:56.000
+days.
+
+34:56.240 --> 34:57.040
+Completely destroyed.
+
+34:57.420 --> 34:58.200
+I want to frame this
+
+34:58.200 --> 34:59.120
+irony for you, the
+
+34:59.120 --> 35:00.040
+listener, because it is
+
+35:00.040 --> 35:01.480
+maddening when you really
+
+35:01.480 --> 35:02.280
+process it.
+
+35:02.660 --> 35:03.680
+The people who spend the
+
+35:03.680 --> 35:05.080
+absolute longest,
+
+35:05.300 --> 35:06.680
+continuous hours in the
+
+35:06.680 --> 35:08.460
+most brutal, wet,
+
+35:08.860 --> 35:09.780
+concrete scraping,
+
+35:09.980 --> 35:10.920
+physically destructive
+
+35:10.920 --> 35:12.560
+conditions, are the very
+
+35:12.560 --> 35:14.100
+people paid by the hour
+
+35:14.100 --> 35:16.140
+supplying their own gear
+
+35:16.140 --> 35:17.820
+out of their own wages,
+
+35:18.420 --> 35:19.340
+making them the least
+
+35:19.340 --> 35:20.440
+economically able to
+
+35:20.440 --> 35:21.380
+afford the fragile,
+
+35:21.540 --> 35:22.460
+expensive, high-tech
+
+35:22.460 --> 35:23.260
+gear that currently
+
+35:23.260 --> 35:23.800
+exists.
+
+35:23.920 --> 35:24.940
+It's a huge disparity.
+
+35:25.480 --> 35:26.460
+Meanwhile, the executive
+
+35:26.460 --> 35:28.020
+who can easily drop $2,000
+
+35:28.020 --> 35:29.560
+on a heated, breathable
+
+35:29.560 --> 35:30.920
+alpine system is only
+
+35:30.920 --> 35:32.200
+wearing it for four hours
+
+35:32.200 --> 35:33.400
+on a Saturday ski trip
+
+35:33.400 --> 35:34.680
+before going inside to
+
+35:34.680 --> 35:35.480
+drink a hot toddy.
+
+35:35.840 --> 35:37.320
+It is a profound market
+
+35:37.320 --> 35:39.100
+failure, driven by the
+
+35:39.100 --> 35:40.000
+distribution of capital.
+
+35:40.600 --> 35:41.700
+The author points out
+
+35:41.700 --> 35:42.520
+that the free market
+
+35:42.520 --> 35:44.000
+naturally innovates for
+
+35:44.000 --> 35:45.200
+and serves those with
+
+35:45.200 --> 35:46.120
+the most disposable
+
+35:46.120 --> 35:48.020
+income and the least
+
+35:48.020 --> 35:49.400
+involuntary exposure
+
+35:49.400 --> 35:49.960
+first.
+
+35:50.880 --> 35:51.840
+The persistence of
+
+35:51.840 --> 35:52.740
+occupational freezing
+
+35:52.740 --> 35:53.960
+isn't due to a lack of
+
+35:53.960 --> 35:55.200
+scientific knowledge or
+
+35:55.200 --> 35:57.020
+technological impossibility.
+
+35:57.200 --> 35:58.040
+We have the science.
+
+35:58.700 --> 35:59.840
+We lack the economic
+
+35:59.840 --> 36:01.160
+incentive to apply it.
+
+36:01.660 --> 36:02.560
+It is an incomplete
+
+36:02.560 --> 36:03.320
+translation of
+
+36:03.320 --> 36:04.560
+technological capability
+
+36:04.560 --> 36:06.720
+into occupational utility.
+
+36:06.980 --> 36:08.520
+The technology exists.
+
+36:08.520 --> 36:09.960
+It just hasn't been aimed
+
+36:09.960 --> 36:10.940
+at the people whose
+
+36:10.940 --> 36:12.260
+survival depends on it.
+
+36:12.920 --> 36:13.960
+And this specific market
+
+36:13.960 --> 36:15.220
+failure regarding winter
+
+36:15.220 --> 36:16.300
+workwear perfectly
+
+36:16.300 --> 36:17.280
+transitions the paper
+
+36:17.280 --> 36:18.080
+into its broader
+
+36:18.080 --> 36:19.280
+philosophical thesis.
+
+36:20.440 --> 36:21.360
+Flyxion takes this
+
+36:21.360 --> 36:22.500
+tangible example of
+
+36:22.500 --> 36:23.860
+jackets and frostbite
+
+36:23.860 --> 36:25.500
+and uses it to expose
+
+36:25.500 --> 36:26.280
+a much deeper
+
+36:26.280 --> 36:27.800
+structural blindness
+
+36:27.800 --> 36:28.900
+in how we as a
+
+36:28.900 --> 36:30.500
+civilization view the
+
+36:30.500 --> 36:31.480
+very concept of
+
+36:31.480 --> 36:32.580
+technological progress.
+
+36:32.920 --> 36:33.700
+This is the section
+
+36:33.700 --> 36:34.340
+of the paper that
+
+36:34.340 --> 36:35.720
+fundamentally shifted
+
+36:35.720 --> 36:36.440
+my worldview.
+
+36:36.440 --> 36:37.920
+the author introduces
+
+36:37.920 --> 36:39.640
+a critical defining
+
+36:39.640 --> 36:40.600
+distinction between
+
+36:40.600 --> 36:42.000
+progress in consumption
+
+36:42.000 --> 36:43.720
+and progress in
+
+36:43.720 --> 36:44.820
+production and
+
+36:44.820 --> 36:45.280
+maintenance.
+
+36:45.880 --> 36:46.800
+We conflate the two
+
+36:46.800 --> 36:47.740
+but they are entirely
+
+36:47.740 --> 36:48.500
+different beasts.
+
+36:49.000 --> 36:50.020
+It's a vital
+
+36:50.020 --> 36:51.060
+analytical distinction.
+
+36:51.660 --> 36:52.740
+Society tends to view
+
+36:52.740 --> 36:53.660
+technological progress
+
+36:53.660 --> 36:54.700
+as a monolith.
+
+36:55.260 --> 36:56.520
+But improvements in the
+
+36:56.520 --> 36:57.380
+realm of consumption
+
+36:57.380 --> 36:58.640
+can and often do
+
+36:58.640 --> 37:00.280
+conceal profound
+
+37:00.280 --> 37:01.500
+stagnation or even
+
+37:01.500 --> 37:02.880
+degradation in the
+
+37:02.880 --> 37:03.580
+realm of production.
+
+37:04.140 --> 37:04.960
+Give me an example.
+
+37:04.960 --> 37:06.540
+When you as a
+
+37:06.540 --> 37:07.760
+modern consumer walk
+
+37:07.760 --> 37:08.340
+into a heated
+
+37:08.340 --> 37:09.280
+brilliantly lit office
+
+37:09.280 --> 37:10.500
+building or you
+
+37:10.500 --> 37:11.640
+order a product that
+
+37:11.640 --> 37:12.420
+arrives at your door
+
+37:12.420 --> 37:13.740
+the next day, you
+
+37:13.740 --> 37:14.740
+encounter that system
+
+37:14.740 --> 37:15.620
+as a finished
+
+37:15.620 --> 37:17.080
+frictionless environment.
+
+37:17.820 --> 37:18.600
+You consume the
+
+37:18.600 --> 37:18.940
+magic.
+
+37:19.440 --> 37:19.940
+It just works.
+
+37:20.180 --> 37:21.420
+You do not encounter
+
+37:21.420 --> 37:22.480
+the physical conditions
+
+37:22.480 --> 37:23.580
+under which the
+
+37:23.580 --> 37:24.280
+foundation of that
+
+37:24.280 --> 37:25.200
+building was dug in
+
+37:25.200 --> 37:26.860
+the freezing rain or
+
+37:26.860 --> 37:27.940
+the roof was shingled
+
+37:27.940 --> 37:28.800
+in the blistering heat
+
+37:28.800 --> 37:30.280
+or the logistical
+
+37:30.280 --> 37:31.280
+network was maintained
+
+37:31.280 --> 37:32.440
+by exhausted drivers
+
+37:32.440 --> 37:33.020
+working through the
+
+37:33.020 --> 37:33.220
+night.
+
+37:33.220 --> 37:34.440
+You just see the
+
+37:34.440 --> 37:34.860
+thermostat.
+
+37:34.860 --> 37:35.720
+You just see the
+
+37:35.720 --> 37:36.640
+cardboard box on your
+
+37:36.640 --> 37:36.940
+porch.
+
+37:37.580 --> 37:38.360
+You see the thermostat
+
+37:38.360 --> 37:39.060
+and the box.
+
+37:39.900 --> 37:40.580
+You might know the
+
+37:40.580 --> 37:41.940
+monetary cost, what you
+
+37:41.940 --> 37:42.980
+paid for the app or the
+
+37:42.980 --> 37:43.860
+rent for the building,
+
+37:44.220 --> 37:45.400
+but you know absolutely
+
+37:45.400 --> 37:46.240
+nothing about the
+
+37:46.240 --> 37:48.020
+biological experiential
+
+37:48.020 --> 37:49.460
+cost paid by the
+
+37:49.460 --> 37:50.400
+people who perform the
+
+37:50.400 --> 37:51.300
+labor to make that
+
+37:51.300 --> 37:51.980
+magic happen.
+
+37:52.620 --> 37:53.500
+And this brings us to
+
+37:53.500 --> 37:54.420
+the core conceptual
+
+37:54.420 --> 37:55.680
+framework of the entire
+
+37:55.680 --> 37:57.200
+paper, the term the
+
+37:57.200 --> 37:57.980
+author coins to
+
+37:57.980 --> 37:58.780
+describe this hidden
+
+37:58.780 --> 37:59.140
+toll.
+
+37:59.680 --> 38:01.060
+The assigned
+
+38:01.060 --> 38:02.600
+experiential cost.
+
+38:03.020 --> 38:04.340
+This is the analytical
+
+38:04.340 --> 38:05.260
+heart of the paper.
+
+38:06.060 --> 38:06.520
+An assigned
+
+38:06.520 --> 38:08.400
+experiential cost is
+
+38:08.400 --> 38:09.700
+defined as a burden
+
+38:09.700 --> 38:10.580
+of physical pain,
+
+38:11.140 --> 38:11.880
+chronic discomfort,
+
+38:12.120 --> 38:12.880
+or psychological
+
+38:12.880 --> 38:14.180
+distress that is
+
+38:14.180 --> 38:16.520
+structurally borne by one
+
+38:16.520 --> 38:17.860
+person in the process
+
+38:17.860 --> 38:18.640
+of producing or
+
+38:18.640 --> 38:19.560
+maintaining a benefit
+
+38:19.560 --> 38:20.640
+that is enjoyed
+
+38:20.640 --> 38:21.740
+principally by another
+
+38:21.740 --> 38:22.100
+person.
+
+38:22.100 --> 38:23.460
+I want to make sure we
+
+38:23.460 --> 38:24.740
+really drill down into
+
+38:24.740 --> 38:26.060
+this because this is the
+
+38:26.060 --> 38:27.500
+lens that changes how
+
+38:27.500 --> 38:28.400
+you see the world
+
+38:28.400 --> 38:28.840
+around you.
+
+38:28.920 --> 38:30.420
+It's not just a fancy
+
+38:30.420 --> 38:31.320
+way of saying work is
+
+38:31.320 --> 38:31.580
+hard.
+
+38:31.960 --> 38:32.480
+No, it's much more
+
+38:32.480 --> 38:32.920
+specific.
+
+38:33.560 --> 38:34.680
+It's saying that our
+
+38:34.680 --> 38:36.120
+socioeconomic system
+
+38:36.120 --> 38:37.560
+deliberately assigns the
+
+38:37.560 --> 38:39.200
+hard, painful part of
+
+38:39.200 --> 38:40.700
+existence to a specific
+
+38:40.700 --> 38:41.940
+class of people so that
+
+38:41.940 --> 38:43.560
+the consumer class can have
+
+38:43.560 --> 38:45.000
+a frictionless, pain-free
+
+38:45.000 --> 38:46.280
+experience of reality.
+
+38:46.880 --> 38:47.980
+And the author points out
+
+38:47.980 --> 38:49.400
+a brilliant, cruel,
+
+38:49.640 --> 38:51.380
+structural trap built into
+
+38:51.380 --> 38:52.260
+the very nature of
+
+38:52.260 --> 38:53.020
+maintenance work that
+
+38:53.020 --> 38:53.860
+makes this assignment
+
+38:53.860 --> 38:54.500
+inevitable.
+
+38:55.680 --> 38:56.420
+Think about when
+
+38:56.420 --> 38:57.180
+systems fail.
+
+38:57.760 --> 38:58.880
+Infrastructure does not
+
+38:58.880 --> 39:00.180
+fail when conditions
+
+39:00.180 --> 39:00.780
+are optimal.
+
+39:01.140 --> 39:01.500
+Exactly.
+
+39:02.040 --> 39:02.960
+Heating systems don't
+
+39:02.960 --> 39:03.980
+break down on a
+
+39:03.980 --> 39:05.400
+pleasant Tuesday in
+
+39:05.400 --> 39:05.740
+July.
+
+39:06.120 --> 39:06.860
+They break down in
+
+39:06.860 --> 39:07.940
+January during a polar
+
+39:07.940 --> 39:09.480
+vortex because that's
+
+39:09.480 --> 39:10.180
+when they are under
+
+39:10.180 --> 39:11.140
+maximum load.
+
+39:11.440 --> 39:11.580
+Right.
+
+39:11.920 --> 39:12.980
+Roofs don't spring leaks
+
+39:12.980 --> 39:14.140
+on a sunny spring morning.
+
+39:14.320 --> 39:15.040
+They fail during
+
+39:15.040 --> 39:16.360
+torrential freezing
+
+39:16.360 --> 39:17.180
+rainstorms.
+
+39:17.580 --> 39:18.840
+High voltage power lines
+
+39:18.840 --> 39:19.660
+get knocked down by
+
+39:19.660 --> 39:20.460
+blizzards and
+
+39:20.460 --> 39:20.940
+hurricanes.
+
+39:21.380 --> 39:22.440
+Therefore, the people
+
+39:22.440 --> 39:23.300
+tasked with maintaining
+
+39:23.300 --> 39:24.200
+our comfort are
+
+39:24.200 --> 39:24.900
+disproportionately
+
+39:24.900 --> 39:26.640
+structurally forced to
+
+39:26.640 --> 39:27.600
+work in the exact
+
+39:27.600 --> 39:28.920
+hostile, catastrophic
+
+39:28.920 --> 39:30.320
+conditions that those
+
+39:30.320 --> 39:31.220
+engineered systems were
+
+39:31.220 --> 39:32.280
+built to protect us from
+
+39:32.280 --> 39:33.200
+in the first place.
+
+39:33.360 --> 39:34.100
+It's a paradox.
+
+39:34.660 --> 39:36.060
+The weather event that
+
+39:36.060 --> 39:37.240
+prompts the repair call
+
+39:37.240 --> 39:39.000
+is the very event that
+
+39:39.000 --> 39:39.580
+makes the working
+
+39:39.580 --> 39:40.520
+conditions outside
+
+39:40.520 --> 39:41.120
+unbearable.
+
+39:41.380 --> 39:42.720
+The irony is profound.
+
+39:43.360 --> 39:44.140
+The maintenance worker
+
+39:44.140 --> 39:45.340
+must endure the full,
+
+39:45.940 --> 39:47.160
+unmitigated wrath of
+
+39:47.160 --> 39:49.020
+nature, precisely so the
+
+39:49.020 --> 39:50.700
+consumer never has to
+
+39:50.700 --> 39:51.340
+know nature is
+
+39:51.340 --> 39:51.660
+happening.
+
+39:51.840 --> 39:52.040
+Right.
+
+39:52.760 --> 39:53.920
+Now, it's crucial here
+
+39:53.920 --> 39:55.360
+to distinguish the
+
+39:55.360 --> 39:56.980
+assigned experiential
+
+39:56.980 --> 39:58.920
+cost from existing
+
+39:58.920 --> 40:00.180
+economic concepts because
+
+40:00.180 --> 40:01.620
+it is very easy to
+
+40:01.620 --> 40:02.440
+confuse this with
+
+40:02.440 --> 40:03.660
+something economists have
+
+40:03.660 --> 40:04.620
+talked about for a
+
+40:04.620 --> 40:06.140
+century, Pigouvian
+
+40:06.140 --> 40:06.840
+externality.
+
+40:06.840 --> 40:08.840
+Right, named after the
+
+40:08.840 --> 40:09.860
+British economist Arthur
+
+40:09.860 --> 40:10.220
+Pigou.
+
+40:10.420 --> 40:12.100
+The classic example of
+
+40:12.100 --> 40:12.900
+an externality's
+
+40:12.900 --> 40:13.220
+pollution.
+
+40:13.580 --> 40:13.940
+Exactly.
+
+40:14.380 --> 40:15.840
+A Pigouvian externality is
+
+40:15.840 --> 40:17.220
+a cost imposed on a
+
+40:17.220 --> 40:18.900
+third party who's entirely
+
+40:18.900 --> 40:20.100
+outside the economic
+
+40:20.100 --> 40:20.640
+transaction.
+
+40:20.760 --> 40:20.960
+Okay.
+
+40:20.960 --> 40:22.760
+So, a factory produces
+
+40:22.760 --> 40:24.000
+cheap plastic toys for
+
+40:24.000 --> 40:24.440
+consumers.
+
+40:25.380 --> 40:26.840
+To keep costs down, the
+
+40:26.840 --> 40:28.060
+factory dumps its toxic
+
+40:28.060 --> 40:29.120
+chemical waste into a
+
+40:29.120 --> 40:29.620
+local river.
+
+40:29.720 --> 40:30.300
+Okay, the classic
+
+40:30.300 --> 40:30.820
+scenario.
+
+40:30.820 --> 40:32.440
+A town 20 miles
+
+40:32.440 --> 40:33.720
+downstream, whose
+
+40:33.720 --> 40:35.220
+residents didn't buy the
+
+40:35.220 --> 40:36.640
+toys and don't work at
+
+40:36.640 --> 40:38.160
+the factory, suffers a
+
+40:38.160 --> 40:39.460
+spike in cancer rates and
+
+40:39.460 --> 40:40.300
+loses their fishing
+
+40:40.300 --> 40:40.720
+industry.
+
+40:41.420 --> 40:42.800
+That town is a third
+
+40:42.800 --> 40:43.200
+party.
+
+40:43.740 --> 40:45.360
+They are external to the
+
+40:45.360 --> 40:47.240
+transaction, but they are
+
+40:47.240 --> 40:48.660
+paying a hidden cost that
+
+40:48.660 --> 40:49.740
+isn't reflected in the
+
+40:49.740 --> 40:50.800
+retail price of the toys.
+
+40:50.940 --> 40:52.660
+So, why is Flyxion's
+
+40:52.660 --> 40:54.100
+concept of the assigned
+
+40:54.100 --> 40:56.300
+experiential cost different
+
+40:56.300 --> 40:57.780
+from that factory polluting
+
+40:57.780 --> 40:58.180
+the river?
+
+40:58.320 --> 40:59.360
+Isn't the worker just
+
+40:59.360 --> 41:00.880
+bearing an externality?
+
+41:01.420 --> 41:02.860
+No, because in the case
+
+41:02.860 --> 41:03.980
+of occupational suffering,
+
+41:04.420 --> 41:05.380
+the worker is not a
+
+41:05.380 --> 41:06.700
+third party outside the
+
+41:06.700 --> 41:07.220
+transaction.
+
+41:07.740 --> 41:08.960
+The worker is an active,
+
+41:09.340 --> 41:10.500
+indispensable participant
+
+41:10.500 --> 41:11.420
+in the transaction
+
+41:11.420 --> 41:11.920
+itself.
+
+41:12.100 --> 41:12.660
+Oh, I see.
+
+41:12.980 --> 41:13.760
+They're the ones signing
+
+41:13.760 --> 41:14.300
+the contract.
+
+41:14.680 --> 41:15.700
+They're the ones receiving
+
+41:15.700 --> 41:16.340
+the wage.
+
+41:16.820 --> 41:17.920
+The transaction exists
+
+41:17.920 --> 41:19.100
+entirely between the
+
+41:19.100 --> 41:20.260
+employer paying the wage
+
+41:20.260 --> 41:21.620
+and the worker performing
+
+41:21.620 --> 41:22.100
+the labor.
+
+41:22.400 --> 41:22.980
+So, they aren't
+
+41:22.980 --> 41:23.440
+excluded.
+
+41:23.820 --> 41:25.080
+The issue is not that the
+
+41:25.080 --> 41:26.140
+worker is economically
+
+41:26.140 --> 41:26.740
+excluded.
+
+41:27.360 --> 41:28.360
+The issue is that the
+
+41:28.360 --> 41:30.120
+subjective biological
+
+41:30.120 --> 41:31.120
+experience of their
+
+41:31.120 --> 41:32.820
+suffering, the numbness in
+
+41:32.820 --> 41:34.320
+their hands, the shivering,
+
+41:34.580 --> 41:35.660
+the psychological fatigue,
+
+41:35.820 --> 41:37.640
+is entirely omitted from
+
+41:37.640 --> 41:38.720
+the economic data that
+
+41:38.720 --> 41:39.920
+governs that transaction.
+
+41:39.920 --> 41:40.560
+I see.
+
+41:40.920 --> 41:41.880
+The ledger records that
+
+41:41.880 --> 41:43.820
+$20 changed hands for one
+
+41:43.820 --> 41:44.440
+hour of labor.
+
+41:44.800 --> 41:45.940
+It records that the HVAC
+
+41:45.940 --> 41:46.780
+unit was fixed.
+
+41:47.420 --> 41:48.120
+The transaction is
+
+41:48.120 --> 41:48.400
+complete.
+
+41:49.120 --> 41:50.060
+What the ledger completely
+
+41:50.060 --> 41:51.440
+fails to record is that the
+
+41:51.440 --> 41:52.920
+hour of labor involved
+
+41:52.920 --> 41:54.100
+excruciating pain.
+
+41:54.100 --> 41:56.380
+The economic metric is blind
+
+41:56.380 --> 41:57.740
+to the human experience.
+
+41:58.320 --> 41:59.280
+It treats an hour of
+
+41:59.280 --> 42:00.340
+comfortable labor and an
+
+42:00.340 --> 42:01.900
+hour of agonizing labor as
+
+42:01.900 --> 42:02.940
+identical units of
+
+42:02.940 --> 42:04.340
+production, provided the
+
+42:04.340 --> 42:05.160
+output is the same.
+
+42:05.980 --> 42:07.080
+So, what does this all
+
+42:07.080 --> 42:07.300
+mean?
+
+42:08.060 --> 42:09.260
+Let me synthesize this for
+
+42:09.260 --> 42:10.060
+everyone listening because
+
+42:10.060 --> 42:10.840
+the implications are
+
+42:10.840 --> 42:11.140
+massive.
+
+42:11.860 --> 42:13.320
+When a multi-billion dollar
+
+42:13.320 --> 42:14.460
+tech conglomerate spends
+
+42:14.460 --> 42:15.840
+years and millions of
+
+42:15.840 --> 42:16.800
+dollars developing a
+
+42:16.800 --> 42:18.240
+frictionless delivery app,
+
+42:18.520 --> 42:19.720
+so you can just tap a piece
+
+42:19.720 --> 42:21.020
+of glass in your warm bed and
+
+42:21.020 --> 42:22.000
+a hot meal appears at your
+
+42:22.000 --> 42:23.860
+door 30 minutes later, we
+
+42:23.860 --> 42:25.200
+celebrate that as massive
+
+42:25.200 --> 42:26.380
+technological progress.
+
+42:26.820 --> 42:27.600
+We call it innovation.
+
+42:27.940 --> 42:29.080
+We praise the innovation.
+
+42:29.620 --> 42:30.940
+But if the person delivering
+
+42:30.940 --> 42:32.420
+that food on a scooter, in
+
+42:32.420 --> 42:33.680
+the sleet, or the network
+
+42:33.680 --> 42:34.760
+technician splicing the
+
+42:34.760 --> 42:35.840
+fiber optic cable in a
+
+42:35.840 --> 42:36.920
+frozen trench to keep the
+
+42:36.920 --> 42:38.940
+server farms online is doing
+
+42:38.940 --> 42:40.880
+so with wet socks, numb
+
+42:40.880 --> 42:42.660
+fingers, and chronic joint
+
+42:42.660 --> 42:44.220
+pain, we haven't actually
+
+42:44.220 --> 42:45.620
+eliminated the friction of
+
+42:45.620 --> 42:46.020
+the world.
+
+42:46.140 --> 42:46.900
+We really haven't.
+
+42:46.900 --> 42:48.240
+We haven't solved the
+
+42:48.240 --> 42:49.400
+problem of human suffering.
+
+42:49.640 --> 42:51.200
+We have merely reallocated
+
+42:51.200 --> 42:51.440
+it.
+
+42:51.980 --> 42:53.240
+We have consolidated the
+
+42:53.240 --> 42:54.100
+suffering onto a hidden
+
+42:54.100 --> 42:55.740
+maintenance class so the
+
+42:55.740 --> 42:56.760
+consumer doesn't have to
+
+42:56.760 --> 42:57.220
+look at it.
+
+42:57.320 --> 43:00.020
+That is the devastating
+
+43:00.020 --> 43:01.220
+conclusion of the author's
+
+43:01.220 --> 43:01.660
+analysis.
+
+43:02.520 --> 43:04.720
+We assume technology
+
+43:04.720 --> 43:05.860
+automatically reduces
+
+43:05.860 --> 43:07.100
+aggregate human suffering
+
+43:07.100 --> 43:08.500
+because it visibly increases
+
+43:08.500 --> 43:09.920
+comfort for consumers.
+
+43:10.180 --> 43:10.300
+Right.
+
+43:10.700 --> 43:12.120
+But if creating and
+
+43:12.120 --> 43:13.120
+maintaining that comfort
+
+43:13.120 --> 43:15.640
+simply assigns severe,
+
+43:15.860 --> 43:18.040
+unrecorded, experiential cost
+
+43:18.040 --> 43:19.220
+to the working class, we are
+
+43:19.220 --> 43:20.460
+just hiding the misery
+
+43:20.460 --> 43:21.120
+offstage.
+
+43:21.120 --> 43:22.840
+It is a paradigm shift in how
+
+43:22.840 --> 43:23.660
+we judge innovation.
+
+43:24.440 --> 43:25.240
+And the author makes it
+
+43:25.240 --> 43:26.480
+clear that while freezing in
+
+43:26.480 --> 43:27.720
+winter workwear is the most
+
+43:27.720 --> 43:29.760
+visceral, tangible example
+
+43:29.760 --> 43:31.100
+of this physics-based
+
+43:31.100 --> 43:33.240
+misery, this framework bleeds
+
+43:33.240 --> 43:34.440
+into almost every corner of
+
+43:34.440 --> 43:35.040
+the working world.
+
+43:35.160 --> 43:36.660
+It is not just about the
+
+43:36.660 --> 43:36.840
+cold.
+
+43:37.400 --> 43:38.880
+Once you adopt the lens of
+
+43:38.880 --> 43:40.600
+the assigned experiential
+
+43:40.600 --> 43:42.680
+cost, you begin to see it
+
+43:42.680 --> 43:43.860
+everywhere in the built
+
+43:43.860 --> 43:44.320
+environment.
+
+43:44.700 --> 43:45.760
+The paper expands its
+
+43:45.760 --> 43:46.940
+analysis to several other
+
+43:46.940 --> 43:48.780
+forms of normalized
+
+43:48.780 --> 43:49.980
+occupational suffering.
+
+43:49.980 --> 43:50.480
+Like what?
+
+43:51.040 --> 43:52.260
+Consider something as basic
+
+43:52.260 --> 43:54.780
+as sanitation and
+
+43:54.780 --> 43:55.700
+washing facilities.
+
+43:56.340 --> 43:57.140
+If you work in a corporate
+
+43:57.140 --> 43:58.580
+office building or a bank
+
+43:58.580 --> 44:00.160
+or school, having access
+
+44:00.160 --> 44:01.360
+to a clean bathroom with
+
+44:01.360 --> 44:02.760
+flushing toilets, running
+
+44:02.760 --> 44:04.040
+warm water and soap is
+
+44:04.040 --> 44:05.520
+considered a bare minimum
+
+44:05.520 --> 44:06.200
+human right.
+
+44:06.420 --> 44:07.540
+It is unquestionable.
+
+44:08.220 --> 44:09.400
+If the water gets shut off,
+
+44:09.520 --> 44:10.480
+the office closes and
+
+44:10.480 --> 44:11.220
+everyone goes home.
+
+44:11.580 --> 44:13.060
+Yet for workers on temporary
+
+44:13.060 --> 44:15.360
+construction sites or utility
+
+44:15.360 --> 44:16.680
+maintenance workers descending
+
+44:16.680 --> 44:19.040
+into municipal excavations or
+
+44:19.040 --> 44:20.440
+night shift cleaners working
+
+44:20.440 --> 44:22.220
+in occupied buildings, they
+
+44:22.220 --> 44:23.420
+are routinely expected to
+
+44:23.420 --> 44:25.300
+forego those exact basic
+
+44:25.300 --> 44:25.920
+conditions.
+
+44:26.400 --> 44:26.500
+Right.
+
+44:26.620 --> 44:27.860
+They just get a plastic box.
+
+44:28.860 --> 44:30.360
+They rely on freezing,
+
+44:30.360 --> 44:32.780
+unsanitary portable toilets if
+
+44:32.780 --> 44:33.760
+they have access to
+
+44:33.760 --> 44:34.960
+facilities at all.
+
+44:35.380 --> 44:36.760
+They have nowhere to wash
+
+44:36.760 --> 44:37.900
+hazardous materials or
+
+44:37.900 --> 44:38.840
+biological waste off their
+
+44:38.840 --> 44:39.780
+hands before they eat their
+
+44:39.780 --> 44:40.060
+lunch.
+
+44:40.060 --> 44:42.360
+The production of the pristine
+
+44:42.360 --> 44:44.720
+hygienic office requires a
+
+44:44.720 --> 44:46.780
+massive class of people to
+
+44:46.780 --> 44:48.080
+temporarily surrender their
+
+44:48.080 --> 44:49.300
+own hygiene and dignity.
+
+44:50.200 --> 44:51.380
+The asymmetry is everywhere.
+
+44:52.200 --> 44:53.360
+The paper also brings up
+
+44:53.360 --> 44:55.500
+cumulative musculoskeletal pain
+
+44:55.500 --> 44:57.620
+from heavy repetitive work,
+
+44:58.040 --> 44:58.840
+postural strain.
+
+44:59.280 --> 44:59.580
+Yes.
+
+45:00.280 --> 45:01.780
+In the realm of consumption and
+
+45:01.780 --> 45:03.580
+knowledge work, office workers
+
+45:03.580 --> 45:05.280
+receive ergonomic assessments.
+
+45:06.000 --> 45:07.320
+They get prescribed highly
+
+45:07.320 --> 45:09.080
+engineered adjustable chairs by
+
+45:09.080 --> 45:11.020
+corporate occupational health
+
+45:11.020 --> 45:12.780
+departments to prevent mild
+
+45:12.780 --> 45:14.080
+lower back stiffness or
+
+45:14.080 --> 45:14.940
+carpal tunnel.
+
+45:15.200 --> 45:16.320
+We all know the fancy chairs.
+
+45:16.960 --> 45:18.520
+Meanwhile, manual laborers,
+
+45:18.780 --> 45:20.040
+the people physically assembling
+
+45:20.040 --> 45:21.660
+the infrastructure, endure
+
+45:21.660 --> 45:24.040
+continuous, heavy, repetitive
+
+45:24.040 --> 45:26.460
+postural strain, bending over
+
+45:26.460 --> 45:28.300
+rebar all day, lifting drywall
+
+45:28.300 --> 45:28.880
+overhead.
+
+45:29.060 --> 45:29.620
+Which hurts.
+
+45:30.220 --> 45:31.440
+This chronic strain isn't
+
+45:31.440 --> 45:32.920
+recorded as an injury on any
+
+45:32.920 --> 45:34.760
+ledger until a disc finally
+
+45:34.760 --> 45:36.420
+herniates and it becomes a
+
+45:36.420 --> 45:37.900
+documentable medical disability.
+
+45:37.900 --> 45:40.960
+The daily grinding pain is just
+
+45:40.960 --> 45:42.300
+part of the job.
+
+45:42.780 --> 45:44.360
+We obsessively optimize for the
+
+45:44.360 --> 45:45.960
+micro comfort of the consumer
+
+45:45.960 --> 45:47.600
+while completely ignoring the
+
+45:47.600 --> 45:49.120
+macro suffering of the physical
+
+45:49.120 --> 45:49.620
+laborer.
+
+45:50.120 --> 45:51.200
+The paper mentions noise
+
+45:51.200 --> 45:53.040
+pollution, dust inhalation,
+
+45:53.280 --> 45:54.600
+exposure to unpleasant and
+
+45:54.600 --> 45:55.540
+hazardous substances.
+
+45:55.960 --> 45:56.380
+Same thing there.
+
+45:56.900 --> 45:58.720
+Office workers demand quiet zones
+
+45:58.720 --> 45:59.880
+and HEPA filtered air.
+
+46:00.500 --> 46:01.460
+Construction workers and
+
+46:01.460 --> 46:02.680
+miners are simply told that
+
+46:02.680 --> 46:04.180
+deafening noise and inhaling
+
+46:04.180 --> 46:06.040
+silica dust is intrinsic to the
+
+46:06.040 --> 46:06.300
+work.
+
+46:06.300 --> 46:07.760
+Even when that noise and dust
+
+46:07.760 --> 46:09.400
+could absolutely be mitigated by
+
+46:09.400 --> 46:11.200
+designing tools and
+
+46:11.200 --> 46:12.560
+environments around the
+
+46:12.560 --> 46:13.720
+physiology of the operator
+
+46:13.720 --> 46:15.300
+rather than designing them
+
+46:15.300 --> 46:17.040
+purely for maximum output and
+
+46:17.040 --> 46:17.340
+speed.
+
+46:18.100 --> 46:19.740
+And this brings up a fascinating
+
+46:19.740 --> 46:21.420
+critique the author levels at how
+
+46:21.420 --> 46:22.860
+modern labor is organized,
+
+46:23.260 --> 46:24.720
+specifically regarding dispatch
+
+46:24.720 --> 46:25.300
+systems.
+
+46:25.340 --> 46:27.500
+Oh, the algorithms, the invisible
+
+46:27.500 --> 46:28.260
+middle managers.
+
+46:28.680 --> 46:29.100
+Exactly.
+
+46:29.620 --> 46:31.120
+Modern logistical and dispatch
+
+46:31.120 --> 46:32.560
+systems are marvels of
+
+46:32.560 --> 46:33.300
+computational efficiency,
+
+46:33.300 --> 46:35.660
+efficiency, but they assign jobs
+
+46:35.660 --> 46:37.200
+based purely on geographical
+
+46:37.200 --> 46:39.120
+proximity, traffic patterns and
+
+46:39.120 --> 46:39.600
+availability.
+
+46:39.800 --> 46:40.680
+Just data points.
+
+46:40.680 --> 46:42.360
+They treat workers purely as
+
+46:42.360 --> 46:44.280
+resources, as dots on a digital
+
+46:44.280 --> 46:44.640
+map.
+
+46:45.600 --> 46:47.180
+A dispatch algorithm will send a
+
+46:47.180 --> 46:48.800
+telecom technician to five
+
+46:48.800 --> 46:50.940
+consecutive outdoor repairs in
+
+46:50.940 --> 46:53.320
+freezing rain simply because it is
+
+46:53.320 --> 46:54.520
+the most mathematically efficient
+
+46:54.520 --> 46:56.180
+route to close the most tickets.
+
+46:56.720 --> 46:58.520
+The algorithm has no sensory input
+
+46:58.520 --> 46:59.280
+for human misery.
+
+46:59.440 --> 46:59.600
+None.
+
+46:59.600 --> 47:01.320
+It has no regard for the
+
+47:01.320 --> 47:02.840
+accumulated physical toll of the
+
+47:02.840 --> 47:04.320
+environment on that specific
+
+47:04.320 --> 47:06.320
+human body over an eight-hour
+
+47:06.320 --> 47:06.680
+shift.
+
+47:07.360 --> 47:08.560
+It doesn't calculate that the
+
+47:08.560 --> 47:09.880
+workers' boots are already
+
+47:09.880 --> 47:11.320
+saturated from the first two
+
+47:11.320 --> 47:13.620
+jobs, and that sending them to a
+
+47:13.620 --> 47:15.760
+third outdoor job without a
+
+47:15.760 --> 47:17.740
+drying break pushes them into
+
+47:17.740 --> 47:19.580
+severe physiological distress.
+
+47:19.980 --> 47:21.440
+The algorithm doesn't know that
+
+47:21.440 --> 47:23.500
+the dot on the map has wet socks
+
+47:23.500 --> 47:24.380
+and shivering muscles.
+
+47:24.680 --> 47:26.520
+It only knows that the dot is two
+
+47:26.520 --> 47:27.820
+miles away from the next broken
+
+47:27.820 --> 47:29.580
+heater, and efficiency dictates the
+
+47:29.580 --> 47:31.260
+dot must move there immediately.
+
+47:31.760 --> 47:32.540
+It's blind to the human.
+
+47:33.000 --> 47:34.440
+This connects to a concept that
+
+47:34.440 --> 47:35.620
+really struck me, and I want to
+
+47:35.620 --> 47:36.540
+highlight this for the listener
+
+47:36.540 --> 47:38.460
+because it reveals the hypocrisy of
+
+47:38.460 --> 47:39.220
+corporate metrics.
+
+47:39.680 --> 47:42.120
+It's the idea of the exemplary
+
+47:42.120 --> 47:42.980
+safety record.
+
+47:43.600 --> 47:45.420
+A massive infrastructure company can
+
+47:45.420 --> 47:47.020
+stand up at an industry conference
+
+47:47.020 --> 47:48.880
+and proudly accept awards for having
+
+47:48.880 --> 47:51.060
+an exemplary safety record.
+
+47:51.620 --> 47:53.200
+They can point to a dashboard that
+
+47:53.200 --> 47:55.040
+shows zero reportable accidents,
+
+47:55.440 --> 47:58.100
+zero broken bones, zero OSHA-defined
+
+47:58.100 --> 47:59.200
+cases of frostbite.
+
+47:59.200 --> 48:00.100
+Yeah, they love that.
+
+48:00.580 --> 48:02.060
+They can have a giant banner on the
+
+48:02.060 --> 48:02.880
+job site that says,
+
+48:03.260 --> 48:05.180
+1,000 days without an injury.
+
+48:05.840 --> 48:07.460
+While simultaneously, that exact
+
+48:07.460 --> 48:09.140
+same company is fostering a daily
+
+48:09.140 --> 48:11.560
+environment of absolute chronic,
+
+48:12.280 --> 48:14.100
+inescapable physical misery for its
+
+48:14.100 --> 48:14.380
+workers.
+
+48:14.740 --> 48:15.000
+Yes.
+
+48:15.540 --> 48:17.160
+Safety compliance is completely
+
+48:17.160 --> 48:18.720
+decoupled from human welfare.
+
+48:19.260 --> 48:21.000
+A company can follow every single
+
+48:21.000 --> 48:23.440
+regulatory rule, pass every government
+
+48:23.440 --> 48:25.580
+inspection, provide all the mandatory
+
+48:25.580 --> 48:27.680
+baseline gear, and their workers can
+
+48:27.680 --> 48:29.940
+still be living in a state of agonizing,
+
+48:30.280 --> 48:32.480
+mind-numbing discomfort for six months
+
+48:32.480 --> 48:33.060
+out of the year.
+
+48:33.060 --> 48:34.880
+Because of how we define safety.
+
+48:35.820 --> 48:37.440
+Because our regulatory metrics only
+
+48:37.440 --> 48:39.560
+measure the catastrophic explosive
+
+48:39.560 --> 48:41.600
+break, the severed finger, the fatal
+
+48:41.600 --> 48:43.580
+fall, the black frostbite.
+
+48:43.740 --> 48:45.980
+They do not have the vocabulary to measure
+
+48:45.980 --> 48:48.280
+the chronic daily grind of misery.
+
+48:48.280 --> 48:50.420
+Which perfectly sets up the conclusion
+
+48:50.420 --> 48:51.380
+of Flyxion's paper.
+
+48:52.220 --> 48:53.960
+Because if our current mechanisms for
+
+48:53.960 --> 48:56.500
+measuring society, GDP, corporate
+
+48:56.500 --> 48:58.660
+injury counts, wage premiums,
+
+48:58.720 --> 49:01.100
+algorithmic efficiency, if all of these
+
+49:01.100 --> 49:03.660
+fail to capture or care about this
+
+49:03.660 --> 49:05.940
+misery, then we need a completely new
+
+49:05.940 --> 49:07.540
+way to define and measure what
+
+49:07.540 --> 49:10.140
+technological progress actually means.
+
+49:10.540 --> 49:12.020
+We need a new yardstick.
+
+49:12.240 --> 49:12.560
+We do.
+
+49:12.560 --> 49:13.340
+The old one is broken.
+
+49:13.340 --> 49:15.800
+In the final section of the paper, the
+
+49:15.800 --> 49:17.700
+author introduces a new normative
+
+49:17.700 --> 49:19.240
+criterion for progress.
+
+49:19.760 --> 49:22.380
+It is a dense academic phrasing, but it
+
+49:22.380 --> 49:24.180
+is incredibly precise and powerful.
+
+49:24.760 --> 49:25.620
+Okay, let's hear it.
+
+49:26.020 --> 49:28.040
+The author proposes that true societal
+
+49:28.040 --> 49:30.720
+progress should be measured by the
+
+49:30.720 --> 49:33.440
+reduction of involuntary suffering per
+
+49:33.440 --> 49:35.960
+unit of socially necessary production and
+
+49:35.960 --> 49:36.340
+maintenance.
+
+49:36.700 --> 49:38.860
+I want to repeat that so it sinks in.
+
+49:38.860 --> 49:42.380
+The reduction of involuntary suffering per
+
+49:42.380 --> 49:44.660
+unit of socially necessary production
+
+49:44.660 --> 49:45.440
+and maintenance.
+
+49:46.560 --> 49:48.740
+And they add, subject of course to
+
+49:48.740 --> 49:50.500
+necessary constraints on safety,
+
+49:50.940 --> 49:52.960
+structural quality, and environmental
+
+49:52.960 --> 49:53.600
+sustainability.
+
+49:54.460 --> 49:56.420
+Let's break those words down because
+
+49:56.420 --> 49:58.780
+every single one is chosen carefully to
+
+49:58.780 --> 49:59.540
+close loopholes.
+
+50:00.640 --> 50:01.560
+Involuntary suffering.
+
+50:01.660 --> 50:02.820
+We touched on this with the skiing
+
+50:02.820 --> 50:03.280
+analogy.
+
+50:03.580 --> 50:03.700
+Right.
+
+50:03.980 --> 50:05.520
+This metric isn't concerned with the
+
+50:05.520 --> 50:07.780
+extreme athlete choosing to push their
+
+50:07.780 --> 50:08.520
+limits in the cold.
+
+50:08.520 --> 50:10.420
+It is focused on the worker who has to
+
+50:10.420 --> 50:12.340
+endure the cold to pay their rent and
+
+50:12.340 --> 50:13.040
+feed their family.
+
+50:13.500 --> 50:13.600
+Right.
+
+50:13.980 --> 50:15.760
+It targets the suffering that a person
+
+50:15.760 --> 50:18.300
+cannot simply opt out of without
+
+50:18.300 --> 50:20.400
+facing unacceptable economic ruin.
+
+50:20.660 --> 50:23.100
+And then socially necessary production
+
+50:23.100 --> 50:23.680
+and maintenance.
+
+50:24.300 --> 50:24.940
+This is crucial.
+
+50:25.480 --> 50:27.020
+It means we are focusing on the
+
+50:27.020 --> 50:29.260
+foundational systems, the power grid,
+
+50:29.420 --> 50:30.940
+the municipal plumbing, the heating
+
+50:30.940 --> 50:32.800
+systems, the roads, the agricultural
+
+50:32.800 --> 50:33.760
+supply chain.
+
+50:33.880 --> 50:34.440
+And the basics.
+
+50:34.640 --> 50:36.660
+The things civilization literally cannot
+
+50:36.660 --> 50:38.720
+exist without for more than a few days.
+
+50:39.440 --> 50:40.660
+The author is arguing that true
+
+50:40.660 --> 50:42.380
+progress isn't just making the end
+
+50:42.380 --> 50:44.640
+product faster, cheaper, or more
+
+50:44.640 --> 50:46.180
+frictionless for the consumer.
+
+50:46.940 --> 50:48.920
+True progress is fundamentally reducing
+
+50:48.920 --> 50:51.540
+the amount of raw human misery required
+
+50:51.540 --> 50:53.240
+to keep the lights on and the water
+
+50:53.240 --> 50:53.600
+flowing.
+
+50:53.600 --> 50:55.600
+Now, proposing a new economic framework
+
+50:55.600 --> 50:57.640
+like this is going to draw fire.
+
+50:57.980 --> 50:59.060
+And the author knows it.
+
+50:59.560 --> 51:01.860
+They address three major counter arguments
+
+51:01.860 --> 51:03.800
+to this proposal, anticipating how
+
+51:03.800 --> 51:05.340
+disruptive it is to traditional
+
+51:05.340 --> 51:07.480
+profit-driven economic thinking.
+
+51:07.640 --> 51:08.440
+It's very disruptive.
+
+51:08.740 --> 51:10.040
+Let's walk through these objections.
+
+51:11.160 --> 51:12.020
+Objection number one.
+
+51:12.580 --> 51:14.560
+Does focusing so much on suffering
+
+51:14.560 --> 51:16.240
+disparage manual labor?
+
+51:16.920 --> 51:18.900
+Does it paint tradespeople and laborers
+
+51:18.900 --> 51:20.800
+merely as victims, ignoring the pride
+
+51:20.800 --> 51:21.780
+they take in their work?
+
+51:22.300 --> 51:24.340
+Flyxion firmly rejects that notion.
+
+51:25.040 --> 51:26.640
+Finding deep satisfaction in building,
+
+51:26.900 --> 51:28.500
+repairing, and transforming the physical
+
+51:28.500 --> 51:31.340
+world is a real, vital, and noble human
+
+51:31.340 --> 51:31.900
+experience.
+
+51:32.660 --> 51:34.220
+A carpenter takes pride in a perfectly
+
+51:34.220 --> 51:34.920
+framed house.
+
+51:35.520 --> 51:37.100
+A lineman takes pride in restoring power
+
+51:37.100 --> 51:37.680
+to a neighborhood.
+
+51:38.280 --> 51:38.640
+Absolutely.
+
+51:38.920 --> 51:40.600
+But that professional satisfaction
+
+51:40.600 --> 51:43.560
+is entirely separate from the biological
+
+51:43.560 --> 51:45.980
+misery of being cold, wet, and exhausted.
+
+51:46.540 --> 51:48.420
+You can take immense pride in successfully
+
+51:48.420 --> 51:49.960
+fixing the shattered water main
+
+51:49.960 --> 51:52.200
+without having to be proud of the fact
+
+51:52.200 --> 51:53.700
+that you got frostnip on your nose
+
+51:53.700 --> 51:54.360
+while doing it.
+
+51:54.460 --> 51:54.820
+Exactly.
+
+51:55.140 --> 51:56.880
+We don't need to pretend that freezing
+
+51:56.880 --> 51:58.640
+in a muddy ditch is a necessary
+
+51:58.640 --> 52:01.160
+romantic ingredient for the pride
+
+52:01.160 --> 52:02.200
+of a hard day's work.
+
+52:02.600 --> 52:02.940
+Precisely.
+
+52:03.580 --> 52:05.140
+The second objection we already
+
+52:05.140 --> 52:06.420
+touched on with Adam Smith.
+
+52:07.340 --> 52:09.060
+Don't workers voluntarily choose
+
+52:09.060 --> 52:10.240
+these jobs in a free market?
+
+52:10.600 --> 52:12.340
+And isn't the market compensating
+
+52:12.340 --> 52:12.820
+them for it?
+
+52:13.160 --> 52:14.740
+And as we established, the conditions
+
+52:14.740 --> 52:16.760
+for fair, informed compensation
+
+52:16.760 --> 52:19.080
+simply don't exist for chronic,
+
+52:19.420 --> 52:20.540
+unmeasurable discomfort.
+
+52:21.200 --> 52:22.360
+Information is asymmetrical,
+
+52:22.760 --> 52:24.060
+and alternatives are scarce.
+
+52:24.180 --> 52:24.800
+Very scarce.
+
+52:24.800 --> 52:26.900
+And even if they did get a few extra dollars
+
+52:26.900 --> 52:27.740
+in a wage premium,
+
+52:28.340 --> 52:30.480
+paying for the pain does not extinguish
+
+52:30.480 --> 52:32.300
+the experiential cost.
+
+52:32.740 --> 52:34.160
+The physical damage and the mental drain
+
+52:34.160 --> 52:34.800
+still happen.
+
+52:35.140 --> 52:36.800
+Society still requires
+
+52:36.800 --> 52:38.260
+the suffering to occur.
+
+52:38.600 --> 52:40.220
+Which brings us to the third objection,
+
+52:40.460 --> 52:42.240
+which is perhaps the most deeply
+
+52:42.240 --> 52:43.360
+ingrained culturally,
+
+52:43.880 --> 52:45.600
+especially in regions with harsh winters.
+
+52:45.900 --> 52:46.560
+Okay, what is it?
+
+52:47.300 --> 52:48.900
+Doesn't enduring the cold
+
+52:48.900 --> 52:50.200
+build character?
+
+52:51.120 --> 52:52.840
+Isn't there a cultural machismo,
+
+52:52.840 --> 52:54.420
+a badge of honor,
+
+52:54.560 --> 52:55.460
+and toughing it out?
+
+52:56.000 --> 52:58.300
+Ah, they rub some dirt on it philosophy.
+
+52:58.620 --> 52:58.880
+Yes.
+
+52:59.840 --> 53:01.100
+And Flyxion's response to this
+
+53:01.100 --> 53:02.300
+is beautifully,
+
+53:03.060 --> 53:04.260
+brutally blunt.
+
+53:04.900 --> 53:05.560
+They state that
+
+53:05.560 --> 53:07.020
+physiological tolerance
+
+53:07.020 --> 53:08.120
+to extreme temperatures
+
+53:08.120 --> 53:09.860
+is a biological reality.
+
+53:10.300 --> 53:12.300
+It is not a moral accomplishment.
+
+53:12.300 --> 53:14.260
+Physiological tolerance
+
+53:14.260 --> 53:16.020
+is not a moral accomplishment.
+
+53:16.020 --> 53:17.380
+That is a quote to write down
+
+53:17.380 --> 53:18.200
+on a post-it note.
+
+53:18.680 --> 53:20.380
+Dignifying unnecessary suffering
+
+53:20.380 --> 53:22.080
+by calling it character building
+
+53:22.080 --> 53:24.840
+is just a psychological defense mechanism.
+
+53:24.960 --> 53:25.380
+Oh, wow.
+
+53:25.840 --> 53:26.740
+It's a narrative trick
+
+53:26.740 --> 53:28.260
+society uses to excuse
+
+53:28.260 --> 53:29.940
+the continuation of the suffering.
+
+53:30.340 --> 53:32.380
+It allows the consumer class,
+
+53:32.480 --> 53:33.000
+the managers,
+
+53:33.160 --> 53:33.760
+and the engineers
+
+53:33.760 --> 53:35.660
+to look away from the problem
+
+53:35.660 --> 53:37.040
+by labeling the victim
+
+53:37.040 --> 53:38.240
+as tough or resilient,
+
+53:38.820 --> 53:39.920
+rather than acknowledging
+
+53:39.920 --> 53:41.320
+that they are unequipped
+
+53:41.320 --> 53:42.180
+and unsupported.
+
+53:42.900 --> 53:43.880
+Just because a human being
+
+53:43.880 --> 53:46.260
+can endure freezing misery,
+
+53:46.380 --> 53:46.980
+just because they have
+
+53:46.980 --> 53:48.140
+the willpower to survive,
+
+53:48.240 --> 53:48.940
+it doesn't mean
+
+53:48.940 --> 53:51.140
+a technologically advanced society
+
+53:51.140 --> 53:53.200
+should require them to do so,
+
+53:53.560 --> 53:55.200
+especially not when the science
+
+53:55.200 --> 53:56.360
+and materials exist
+
+53:56.360 --> 53:57.160
+to prevent it.
+
+53:57.640 --> 53:59.180
+This raises an important question,
+
+53:59.260 --> 53:59.420
+though,
+
+53:59.700 --> 54:00.860
+which is the ultimate
+
+54:00.860 --> 54:02.400
+practical question of the paper.
+
+54:02.660 --> 54:04.280
+If we accept this new criterion,
+
+54:04.600 --> 54:05.420
+that we must reduce
+
+54:05.420 --> 54:06.500
+involuntary suffering,
+
+54:06.800 --> 54:08.140
+how do we actually measure
+
+54:08.140 --> 54:08.820
+and implement it?
+
+54:08.820 --> 54:09.300
+Right.
+
+54:09.400 --> 54:10.240
+How do you track that?
+
+54:10.660 --> 54:11.720
+Flyxion suggests that
+
+54:11.720 --> 54:12.880
+we cannot just rely
+
+54:12.880 --> 54:14.740
+on objective environmental proxies.
+
+54:15.120 --> 54:16.280
+We can't just mandate
+
+54:16.280 --> 54:17.300
+that an employer count
+
+54:17.300 --> 54:18.660
+how many hours a worker spent
+
+54:18.660 --> 54:20.040
+in wet clothing
+
+54:20.040 --> 54:21.560
+or in temperatures below freezing.
+
+54:21.940 --> 54:23.100
+Because if we do that,
+
+54:23.220 --> 54:24.100
+we fall right back
+
+54:24.100 --> 54:24.640
+into the trap
+
+54:24.640 --> 54:26.480
+of physiological heterogeneity.
+
+54:26.760 --> 54:28.220
+We saw how the math fails.
+
+54:28.460 --> 54:28.660
+Yep.
+
+54:28.820 --> 54:30.020
+Ten hours in the cold
+
+54:30.020 --> 54:31.480
+feels vastly different
+
+54:31.480 --> 54:33.380
+to ten different human bodies.
+
+54:33.680 --> 54:34.800
+If you just measure
+
+54:34.800 --> 54:35.360
+the temperature,
+
+54:35.580 --> 54:36.520
+you erase the subjective
+
+54:36.520 --> 54:37.340
+human experience
+
+54:37.340 --> 54:38.000
+all over again.
+
+54:38.260 --> 54:38.640
+Exactly.
+
+54:38.820 --> 54:39.300
+Therefore,
+
+54:39.440 --> 54:40.180
+the author concludes
+
+54:40.180 --> 54:41.000
+that a civilization
+
+54:41.000 --> 54:42.360
+shouldn't just be judged
+
+54:42.360 --> 54:43.620
+by the pristine,
+
+54:44.180 --> 54:44.840
+frictionless,
+
+54:45.020 --> 54:46.160
+perfectly heated environments
+
+54:46.160 --> 54:46.760
+it creates
+
+54:46.760 --> 54:48.020
+for its consumers.
+
+54:48.680 --> 54:49.620
+It must be judged
+
+54:49.620 --> 54:50.400
+by the actual
+
+54:50.400 --> 54:51.500
+human experience
+
+54:51.500 --> 54:52.800
+of the people required
+
+54:52.800 --> 54:53.720
+to build
+
+54:53.720 --> 54:54.260
+and maintain
+
+54:54.260 --> 54:55.040
+those environments.
+
+54:55.420 --> 54:56.800
+So we have to talk to them.
+
+54:57.120 --> 54:57.860
+We have to pair
+
+54:57.860 --> 54:59.600
+objective environmental measurements
+
+54:59.600 --> 55:00.920
+with the subjective
+
+55:00.920 --> 55:01.900
+human reporting
+
+55:01.900 --> 55:03.000
+of the workers themselves.
+
+55:03.000 --> 55:04.400
+If we want to claim
+
+55:04.400 --> 55:05.520
+we are making progress,
+
+55:05.920 --> 55:06.980
+we have to actually
+
+55:06.980 --> 55:07.820
+listen to the people
+
+55:07.820 --> 55:09.020
+wearing the wet socks
+
+55:09.020 --> 55:10.780
+and engineer solutions
+
+55:10.780 --> 55:11.480
+based on their
+
+55:11.480 --> 55:12.620
+biological reality.
+
+55:12.620 --> 55:14.400
+It fundamentally rewrites
+
+55:14.400 --> 55:15.220
+how you define
+
+55:15.220 --> 55:16.260
+an advanced society.
+
+55:16.940 --> 55:17.720
+An advanced society
+
+55:17.720 --> 55:18.380
+isn't just one
+
+55:18.380 --> 55:19.520
+where the food delivery app
+
+55:19.520 --> 55:20.220
+works instantly
+
+55:20.220 --> 55:20.860
+and the office
+
+55:20.860 --> 55:21.740
+is perfectly locked
+
+55:21.740 --> 55:22.860
+at 20 degrees Celsius.
+
+55:23.740 --> 55:25.060
+A truly advanced society
+
+55:25.060 --> 55:26.160
+is one where the person
+
+55:26.160 --> 55:27.120
+who fixes the broken
+
+55:27.120 --> 55:27.820
+AC unit
+
+55:27.820 --> 55:29.260
+or digs the trench
+
+55:29.260 --> 55:30.420
+for the fiber optic cable
+
+55:30.420 --> 55:31.760
+isn't sacrificing
+
+55:31.760 --> 55:32.340
+their physical
+
+55:32.340 --> 55:33.100
+and mental well-being
+
+55:33.100 --> 55:33.660
+to do it.
+
+55:33.660 --> 55:35.100
+It demands that we extend
+
+55:35.100 --> 55:36.020
+the exact same
+
+55:36.020 --> 55:37.420
+technological ambition,
+
+55:37.980 --> 55:39.040
+the exact same budget,
+
+55:39.440 --> 55:40.620
+and the exact same care
+
+55:40.620 --> 55:41.740
+that produced
+
+55:41.740 --> 55:42.760
+the comfortable office
+
+55:42.760 --> 55:43.840
+to the people
+
+55:43.840 --> 55:44.700
+whose physical labor
+
+55:44.700 --> 55:45.440
+makes that office
+
+55:45.440 --> 55:46.740
+possible in the first place.
+
+55:47.420 --> 55:48.020
+Which brings us
+
+55:48.020 --> 55:48.660
+full circle.
+
+55:49.060 --> 55:50.340
+So here is a final thought
+
+55:50.340 --> 55:51.420
+for you to mull over today
+
+55:51.420 --> 55:52.280
+building on everything
+
+55:52.280 --> 55:53.100
+we've just discussed
+
+55:53.100 --> 55:54.020
+about the hidden
+
+55:54.020 --> 55:55.180
+structural costs
+
+55:55.180 --> 55:56.000
+of our modern world.
+
+55:56.340 --> 55:56.880
+Let's hear it.
+
+55:57.220 --> 55:57.880
+Tomorrow morning
+
+55:57.880 --> 55:58.740
+when you walk into
+
+55:58.740 --> 56:00.440
+a perfectly climate-controlled room
+
+56:00.440 --> 56:01.900
+or you turn on your tap
+
+56:01.900 --> 56:03.020
+and clean hot water
+
+56:03.020 --> 56:03.880
+instantly comes out
+
+56:03.880 --> 56:05.680
+or you simply tap your phone
+
+56:05.680 --> 56:07.060
+to adjust your smart thermostat.
+
+56:08.000 --> 56:09.420
+I want you to walk over
+
+56:09.420 --> 56:10.780
+and look out the window.
+
+56:11.360 --> 56:12.420
+Look at the weather outside.
+
+56:12.600 --> 56:13.300
+Look at the rain
+
+56:13.300 --> 56:13.940
+or the snow
+
+56:13.940 --> 56:14.980
+or the blistering heat
+
+56:14.980 --> 56:16.420
+and ask yourself
+
+56:16.420 --> 56:20.100
+what assigned experiential cost
+
+56:20.100 --> 56:21.200
+is currently happening
+
+56:21.200 --> 56:21.640
+out there
+
+56:21.640 --> 56:23.280
+completely invisible to you
+
+56:23.280 --> 56:25.140
+just so your indoor environment
+
+56:25.140 --> 56:26.700
+can remain perfectly comfortable.
+
+56:27.340 --> 56:28.500
+Who is out there
+
+56:28.500 --> 56:29.880
+in the elements right now
+
+56:29.880 --> 56:31.940
+acting as the human shock absorber
+
+56:31.940 --> 56:32.600
+for the friction
+
+56:32.600 --> 56:33.340
+we engineered
+
+56:33.340 --> 56:34.320
+out of our own lives?
+
+56:34.780 --> 56:35.260
+It is a question
+
+56:35.260 --> 56:36.540
+we all need to start asking
+
+56:36.540 --> 56:38.500
+if we actually want to claim
+
+56:38.500 --> 56:39.420
+we are making progress.
+
+56:39.540 --> 56:40.200
+It really is.
+
+56:40.880 --> 56:41.720
+Thank you for joining us
+
+56:41.720 --> 56:42.380
+on this deep dive.
+
+56:42.520 --> 56:43.340
+We'll see you next time.
+

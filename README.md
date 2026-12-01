@@ -1,8 +1,21 @@
 # Research
 
+[The Heritability of a Definition](https://standardgalactic.github.io/research/heritability-of-a-definition.pdf)
+
+* [The Math Behind Diagnostic Labels](https://standardgalactic.github.io/research/heritability-of-a-definition-oscilloscope.html)
+
+[The Self-Undermining Character of Intelligence](https://standardgalactic.github.io/research/self-undermining-intelligence.pdf)
+
+* [Why Intelligence Sabotages Real Learning](https://standardgalactic.github.io/research/self-undermining-intelligence-oscilloscope.html)
+
 [The Privatization of Existence](https://standardgalactic.github.io/research/privatization-of-existence.pdf)
 
 * [Why Technology Cannot Fix Daily Exhaustion](https://standardgalactic.github.io/research/privatization-of-existence-oscilloscope.html)
+
+[Occupational Suffering](https://standardgalactic.github.io/research/occupational-suffering.pdf)
+
+* [Who Pays for Your Indoor Comfort](https://standardgalactic.github.io/research/occupational-suffering-oscilloscope.html)
+
 
 [The Retrospective Collapse of Anonymity](https://standardgalactic.github.io/research/retrospective_collapse_of_anonymity.pdf)
 

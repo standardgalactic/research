@@ -1,0 +1,6 @@
+rho=0 k=1 target share 0.2999 below-kappa 50.0
+rho=0.25 k=1 target share 0.2332 below-kappa 32.1
+rho=0.5 k=1 target share 0.1797 below-kappa 2.8
+rho=0.75 k=1 target share 0.2333 below-kappa 0.0
+rho=0.25 k=2 target share 0.0642 below-kappa 19.3
+rho=0.25 k=4 target share 0.0062 below-kappa 6.9
