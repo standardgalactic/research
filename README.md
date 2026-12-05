@@ -1,5 +1,13 @@
 # Research
 
+[Provenance and Projection in Generative and Sensing Systems](https://standardgalactic.github.io/research/provenance-and-projection.pdf)
+
+* [The Underdetermination of Input](https://standardgalactic.github.io/research/provenance-and-projection-oscilloscope.html)
+
+[Optimization of the Wrong World](https://standardgalactic.github.io/research/optimization-of-the-wrong-world.pdf)
+
+* [Why the Best Infrastructure Is Bad for Business](https://standardgalactic.github.io/research/optimization-of-the-wrong-world-oscilloscope.html)
+
 [The Heritability of a Definition](https://standardgalactic.github.io/research/heritability-of-a-definition.pdf)
 
 * [The Math Behind Diagnostic Labels](https://standardgalactic.github.io/research/heritability-of-a-definition-oscilloscope.html)
