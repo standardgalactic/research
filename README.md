@@ -1,5 +1,9 @@
 # Research
 
+[Optimization of the Wrong World](https://standardgalactic.github.io/research/optimization-of-the-wrong-world.pdf)
+
+* [Why the Best Infrastructure Is Bad for Business](https://standardgalactic.github.io/research/optimization-of-the-wrong-world-oscilloscope.html)
+
 [The Heritability of a Definition](https://standardgalactic.github.io/research/heritability-of-a-definition.pdf)
 
 * [The Math Behind Diagnostic Labels](https://standardgalactic.github.io/research/heritability-of-a-definition-oscilloscope.html)
