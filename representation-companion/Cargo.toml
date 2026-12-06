@@ -1,0 +1,10 @@
+[package]
+name = "representation-companion"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+authors = ["Flyxion"]
+description = "Reference semantics and conformance examples for Representation Is Not Execution"
+publish = false
+
+[dependencies]

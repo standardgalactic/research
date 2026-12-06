@@ -1,0 +1,25 @@
+Validation date: 2026-12-06
+Toolchain: rustc 1.100.1 (20ddd0171 2026-11-25), x86_64-unknown-linux-gnu
+Command: cargo test --offline
+Result: 8 integration tests passed; 0 failed; 0 ignored.
+Integration test runtime: 5.51 seconds (unoptimized debug build).
+Unit-test and documentation-test targets also completed successfully.
+
+Passed integration tests:
+packing_exhaustive
+flips_exhaustive
+rational_canonical_and_failures
+rational_small_domain_against_cross_products
+projection_examples
+dot_all_short_inputs
+dot_mixed_and_error_paths
+dot_full_boundary_and_rejection
+
+Includes actual evaluation at n=16,909,320 across the reference,
+scalar, table-driven and tree implementations, with positive and
+negative worst-case vectors. Includes length-bound rejection in
+all four APIs at n=16,909,321. Asymmetric -128 overflow is checked
+algebraically; implemented DOT operations reject -128.
+
+The declared minimum Rust version was not separately tested.
+No performance claim follows from these test timings.

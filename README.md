@@ -1,5 +1,13 @@
 # Research
 
+[Recognition Without Understanding](https://standardgalactic.github.io/research/recognition-without-understanding.pdf)
+
+* [The Math Behind Internet Cancel Culture](https://standardgalactic.github.io/research/recognition-without-understanding-oscilloscope.html)
+
+[Representation is Not Execution](https://standardgalactic.github.io/research/representation-is-not-execution.pdf)
+
+* [The Hidden Cost of Exactness](https://standardgalactic.github.io/research/representation-is-not-execution-oscilloscope.html)
+
 [Provenance and Projection in Generative and Sensing Systems](https://standardgalactic.github.io/research/provenance-and-projection.pdf)
 
 * [The Underdetermination of Input](https://standardgalactic.github.io/research/provenance-and-projection-oscilloscope.html)
