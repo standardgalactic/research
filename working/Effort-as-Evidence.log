@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2026.7.24)  9 DEC 2026 18:04
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2026.7.24)  9 DEC 2026 18:28
  restricted system commands enabled.
 **Effort-as-Evidence.tex
 (./Effort-as-Evidence.tex
@@ -577,18 +577,18 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <8> on input line 38.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <6> on input line 38.
- [2] [3] [4]
-<Webster-1923-Cartoon-Dynamo.png, id=80, 752.8125pt x 1010.77625pt>
+ [2] [3] [4] [5]
+<Webster-1923-Cartoon-Dynamo.png, id=86, 752.8125pt x 1010.77625pt>
 File: Webster-1923-Cartoon-Dynamo.png Graphic file (type png)
 <use Webster-1923-Cartoon-Dynamo.png>
-Package luatex.def Info: Webster-1923-Cartoon-Dynamo.png  used on input line 64
+Package luatex.def Info: Webster-1923-Cartoon-Dynamo.png  used on input line 66
 .
 (luatex.def)             Requested size: 281.85587pt x 378.43866pt.
- [5] [6
+ [6
 warning  (pdf backend): ignoring duplicate destination with the name 'figure.1'
-<./Webster-1923-Cartoon-Dynamo.png>] [7] [8] [9] [10] [11] [12]
+<./Webster-1923-Cartoon-Dynamo.png>] [7] [8] [9] [10] [11] [12] [13]
 LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 1
-46.
+48.
 
 (/usr/share/texmf/tex/latex/lm/t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
@@ -598,18 +598,18 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 
-Underfull \hbox (badness 7558) in paragraph at lines 161--165
+Underfull \hbox (badness 7558) in paragraph at lines 163--167
 []\T1/lmr/m/n/12 Fly-x-ion. 2026. ``The Self-Undermining Char-ac-ter of In-tel-l
 i-gence.'' In-de-pen-
  []
 
 
-Underfull \hbox (badness 1454) in paragraph at lines 161--165
+Underfull \hbox (badness 1454) in paragraph at lines 163--167
 \T1/lmr/m/n/12 dent es-say, pub-lic repos-i-tory. []$\T1/lmtt/m/n/12 https://sta
 ndardgalactic.github.io/research/
  []
 
-[13] [14] (./Effort-as-Evidence.aux)
+[14] [15] (./Effort-as-Evidence.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -619,12 +619,12 @@ Package rerunfilecheck Info: File `Effort-as-Evidence.out' has not changed.
 )
 
 Here is how much of LuaTeX's memory you used:
- 12879 strings out of 476553
+ 12880 strings out of 476553
  125240,1977958 words of node,token memory allocated
  543 words of node memory still in use:
    6 hlist, 2 vlist, 2 rule, 2 glue, 4 kern, 1 glyph, 12 attribute, 53 glue_spec
 , 12 attribute_list, 1 write, 5 pdf_action nodes
-   avail lists: 2:320,3:180,4:67,5:383,6:28,7:7873,8:80,9:183,10:23,11:645
+   avail lists: 2:333,3:223,4:69,5:426,6:26,7:7873,8:80,9:200,10:23,11:645
  34573 multiletter control sequences out of 65536+600000
  57 fonts using 3681111 bytes
  72i,6n,75p,1777b,484s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -638,10 +638,10 @@ ublic/lm/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr17.pfb></usr/share
 /texmf/fonts/type1/public/lm/lmri12.pfb></usr/share/texmf/fonts/type1/public/lm/
 lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy8.pfb></usr/share/texmf/f
 onts/type1/public/lm/lmtt12.pfb>
-Output written on Effort-as-Evidence.pdf (14 pages, 1342938 bytes).
+Output written on Effort-as-Evidence.pdf (15 pages, 1345433 bytes).
 
-PDF statistics: 225 PDF objects out of 1000 (max. 8388607)
- 195 compressed objects within 2 object streams
- 48 named destinations out of 1000 (max. 131072)
+PDF statistics: 228 PDF objects out of 1000 (max. 8388607)
+ 197 compressed objects within 2 object streams
+ 49 named destinations out of 1000 (max. 131072)
  65 words of extra memory for PDF output out of 10000 (max. 100000000)
 

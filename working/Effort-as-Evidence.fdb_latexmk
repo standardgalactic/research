@@ -1,5 +1,5 @@
 # Fdb version 4
-["lualatex"] 1796853843.15504 "Effort-as-Evidence.tex" "Effort-as-Evidence.pdf" "Effort-as-Evidence" 1796853844.33104 0
+["lualatex"] 1796855325.76096 "Effort-as-Evidence.tex" "Effort-as-Evidence.pdf" "Effort-as-Evidence" 1796855326.94026 0
   "/home/bonobo/.texlive2023/texmf-var/luatex-cache/generic/fonts/otl/lmroman12-regular.luc" 1784941685.4411 127652 a5bcc9609cb60f4b11aae93e79c7a0c6 ""
   "/home/bonobo/.texlive2023/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz" 1787908004.18145 397243 cfd52789ea4d17c2f8039d671c208f89 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm" 1246382020 916 f87d7c45f9c908e672703b83b72241a3 ""
@@ -162,10 +162,10 @@
   "/usr/share/texmf/tex/latex/lm/t1lmtt.fd" 1616454256 2682 555da1faa2e266801e4b221d01a42cb5 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1784932458.54121 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/luahbtex/lualatex.fmt" 1784932563 12239737 818422bb6d6c01bad0bd3277b631fd0c ""
-  "Effort-as-Evidence.aux" 1796853844.23538 2564 2d313c6f42e73b8e1e7ca569e92ed6b0 "lualatex"
-  "Effort-as-Evidence.out" 1796853844.23538 1466 16bcf395b956da9b26170e7fea926e6b "lualatex"
-  "Effort-as-Evidence.tex" 1796853817.70826 36727 c08cd30e03df7ddf2782bf20608b247e ""
-  "Webster-1923-Cartoon-Dynamo.png" 1796853835.30957 1183860 97649edde40552afc696f8c9756c99e3 ""
+  "Effort-as-Evidence.aux" 1796855326.83597 2564 92c3e3a5a9d58dfd86e2cded12a4acaf "lualatex"
+  "Effort-as-Evidence.out" 1796855326.83616 1466 16bcf395b956da9b26170e7fea926e6b "lualatex"
+  "Effort-as-Evidence.tex" 1796855315.26611 39322 2d2ab79b84c8d8d308df7b9c85183e31 ""
+  "Webster-1923-Cartoon-Dynamo.png" 1796853963.82073 1183860 97649edde40552afc696f8c9756c99e3 ""
   (generated)
   "Effort-as-Evidence.aux"
   "Effort-as-Evidence.log"
