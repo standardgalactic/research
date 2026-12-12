@@ -1,5 +1,13 @@
 # Research
 
+[The Compositional Keyboard](https://standardgalactic.github.io/research/compositional-keyboard.pdf)
+
+* [Why Your Keyboard Is an Instrument](https://standardgalactic.github.io/research/interfaces.html?track=compositional-keyboard)
+
+[The Filesystem as Lexicon](https://standardgalactic.github.io/research/filesystem-as-lexicon.pdf)
+
+* [The True Cost of a Keystroke](https://standardgalactic.github.io/research/interfaces.html?track=filesystem-as-lexicon)
+
 [Effort as Evidence](https://standardgalactic.github.io/research/Effort-as-Evidence.pdf)
 
 * [How AI Destroyed Proof of Effort](https://standardgalactic.github.io/research/)

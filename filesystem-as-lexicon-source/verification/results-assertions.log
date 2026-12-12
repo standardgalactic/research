@@ -1,0 +1,12 @@
+PASS dot-repeat-wrong-column
+PASS dot-repeat-j0
+PASS no-un-greedy-extension
+PASS no-un-restricted
+PASS nonotes-greedy
+PASS reverse-lines
+PASS transpose-xp
+PASS delete-then-read
+PASS signal-148
+PASS signal-20
+PASS guard-once
+PASS ls-newest-file-last

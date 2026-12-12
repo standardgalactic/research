@@ -1,0 +1,409 @@
+card	deck	command	meaning	notes
+1	1	X	Delete character before the cursor	Direct reading; photos 8518 and 8520; lightly normalized
+2	1	:setf[iletype]	Set 'filetype', unless it was set already	Direct reading; photos 8518 and 8520; lightly normalized
+3	1	:sil[ent]	Run a command silently	Direct reading; photos 8518 and 8520; lightly normalized
+4	1	:mod[e]	Show or change the screen mode	Direct reading; photos 8518 and 8520; lightly normalized
+5	1	:bro[wse]	Use file selection dialog	Direct reading; photos 8518 and 8520; lightly normalized
+6	1	:on[ly]	Close all windows except the current one	Direct reading; photos 8518 and 8520; lightly normalized
+7	1	:bd[elete]	Remove a buffer from the buffer list	Direct reading; photos 8518 and 8520; lightly normalized
+8	1	:norm[al]	Execute Normal mode commands	Direct reading; photos 8518 and 8520; lightly normalized
+9	1	:bad[d]	Add buffer to the buffer list	Direct reading; photos 8518 and 8520; lightly normalized
+10	1	:ba[ll]	Open a window for each buffer in the buffer list	Direct reading; photos 8518 and 8520; lightly normalized
+11	1	:b[uffer]	Go to specific buffer in the buffer list	Direct reading; photos 8518 and 8520; lightly normalized
+12	1	:argdo	Do a command on all items in the argument list	Direct reading; photos 8518 and 8520; lightly normalized
+13	1	:bf[irst]	Go to first buffer in the buffer list	Direct reading; photos 8518 and 8520; lightly normalized
+14	1	:al[l]	Open a window for each file in the argument list	Direct reading; photos 8518 and 8520; lightly normalized
+15	1	:prev[ious]	Go to previous file in argument list	Direct reading; photos 8518 and 8520; lightly normalized
+16	1	:argl[ocal]	Define a local argument list	Direct reading; photos 8518 and 8520; lightly normalized
+17	1	:sl[eep]	Do nothing for a few seconds	Direct reading; photos 8518 and 8520; lightly normalized
+18	1	:noh[lsearch]	Suspend 'hlsearch' highlighting	Direct reading; photos 8518 and 8520; lightly normalized
+19	1	:ar[gs]	Print the argument list	Direct reading; photos 8518 and 8520; lightly normalized
+20	1	:arge[dit]	Add item to the argument list and edit it	Direct reading; photos 8518 and 8520; lightly normalized
+21	1	:sim[alt]	Win32 GUI, simulate Windows ALT key	Direct reading; photos 8518 and 8520; lightly normalized
+22	1	:sig[n]	Manipulate signs	Direct reading; photos 8518 and 8520; lightly normalized
+23	1	:arga[dd]	Add items to the argument list	Direct reading; photos 8518 and 8520; lightly normalized
+24	1	:argd[elete]	Delete items from the argument list	Direct reading; photos 8518 and 8520; lightly normalized
+25	2	:argu[ment]	Go to a specific file in the argument list	Photos 8521/8523; lightly normalized; deck numbering provisional
+26	2	:bN[ext]	Go to previous buffer in the buffer list	Photos 8521/8523; lightly normalized; deck numbering provisional
+27	2	:setg[lobal]	Show global values of options	Photos 8521/8523; lightly normalized; deck numbering provisional
+28	2	:sbr[ewind]	Split window and go to first file in the buffer list	Photos 8521/8523; lightly normalized; deck numbering provisional
+29	2	:bo[tright]	Make split window appear at bottom or far right	Photos 8521/8523; lightly normalized; deck numbering provisional
+30	2	:N[ext]	Go to previous file in the argument list	Photos 8521/8523; lightly normalized; deck numbering provisional
+31	2	:spellw[rong]	Add spelling mistake	Photos 8521/8523; lightly normalized; deck numbering provisional
+32	2	:cabc[lear]	Clear all abbreviations for command-line mode	Photos 8521/8523; lightly normalized; deck numbering provisional
+33	2	:bel[owright]	Make split window appear right or bottom	Photos 8521/8523; lightly normalized; deck numbering provisional
+34	2	:mkv[imrc]	Write view of current window to a file	Photos 8521/8523; lightly normalized; deck numbering provisional; command and definition appear mismatched on original card
+35	2	:bun[load]	Unload a specific buffer	Photos 8521/8523; lightly normalized; deck numbering provisional
+36	2	:pe[rl]	Execute Perl command	Photos 8521/8523; lightly normalized; deck numbering provisional
+37	2	:opt[ions]	Open the options window	Photos 8521/8523; lightly normalized; deck numbering provisional
+38	2	:mk[exrc]	Write current mappings and settings to a file	Photos 8521/8523; lightly normalized; deck numbering provisional
+39	2	:bw[ipeout]	Really delete a buffer	Photos 8521/8523; lightly normalized; deck numbering provisional
+40	2	:perld[o]	Execute Perl command for each line	Photos 8521/8523; lightly normalized; deck numbering provisional
+41	2	:spelld[ump]	Split window and fill with all correct words	Photos 8521/8523; lightly normalized; deck numbering provisional
+42	2	:promptr[epl]	Open GUI dialog for search/replace	Photos 8521/8523; lightly normalized; deck numbering provisional
+43	2	:una[bbreviate]	Remove abbreviation	Photos 8521/8523; lightly normalized; deck numbering provisional
+44	2	cw	Change one word	Photos 8521/8523; lightly normalized; deck numbering provisional
+45	2	:argg[lobal]	Define the global argument list	Photos 8521/8523; lightly normalized; deck numbering provisional
+46	2	:spellu[ndo]	Remove good or bad word	Photos 8521/8523; lightly normalized; deck numbering provisional
+47	2	:scs[cope]	Split window and execute cscope command	Photos 8521/8523; lightly normalized; deck numbering provisional
+48	2	:as[cii]	Print ASCII value of character under the cursor	Photos 8521/8523; lightly normalized; deck numbering provisional
+49	3	:gr[ep]	Run 'grepprg' and jump to first match	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+50	3	:grepa[dd]	Like :grep, but append to current list	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+51	3	:lgr[ep]	Run 'grepprg' and jump to first match	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+52	3	:g[lobal]	Execute commands for matching lines	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+53	3	:prof[ile]	Profiling functions and scripts	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+54	3	:pro[mptfind]	Open GUI dialog for searching	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+55	3	:profd[el]	Stop profiling a function or script	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+56	3	:@ ( :@@ )	Execute contents of a register; repeat	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+57	3	:te[aroff]	Tear off a menu	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+58	3	:mapc[lear]	Clear all mappings for Normal and Visual	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+59	3	:v[global]	Execute command for not matching lines	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+60	3	:tabn[ext]	Go to next tab page	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+61	3	:tcld[o]	Execute Tcl command for each line	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+62	3	:unl[et]	Delete variable	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+63	3	:ts[elect]	List matching tags and select one	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+64	3	:t	Same as :copy	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+65	3	:to[pleft]	Make split window appear at top or far left	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+66	3	:foldd[oopen]	Execute command on lines not in a closed fold	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+67	3	:folddoc[losed]	Execute command on lines in a closed fold	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+68	3	:tabm[ove]	Move tab page to other position	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+69	3	:sus[pend]	Same as :stop	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+70	3	:laddb[uffer]	Add location from buffer	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+71	3	:tN[ext]	Jump to previous matching tag	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+72	3	:lgete[xpr]	Get locations from expr	Direct reading; photos 8564/8565; lightly normalized; deck numbering provisional
+73	4	S	Subst line	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+74	4	-	Previous line (one right of 0)	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+75	4	G	EOF / go to line	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+76	4	:stj[ump]	Do :tjump and split window	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+77	4	:unlo[ckvar]	Unlock variables	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+78	4	:undoj[oin]	Join next change with previous undo block	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+79	4	:tf[irst]	Jump to first matching tag	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+80	4	:tabr[ewind]	Go to first tab page	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+81	4	:sy[ntax]	Syntax highlighting	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+82	4	:sw[apname]	Show the name of the current swap file	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+83	4	:th[row]	Throw an exception	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+84	4	:tabs	List the tab pages and what they contain	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+85	4	:undol[ist]	List leaves of the undo tree	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+86	4	:tab	Create new tab when opening new window	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+87	4	:foldo[pen]	Open folds	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+88	4	:tabp[revious]	Go to previous tab page	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+89	4	:lf[ile]	Read file with locations and jump to first	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+90	4	:uns[ilent]	Run a command not silently	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+91	4	:sv[iew]	Split window and edit file read-only	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+92	4	:gu[i] / :gv[im]	Start the GUI	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+93	4	:ha[rdcopy]	Send text to the printer	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+94	4	:h[elp]	Open a help window	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+95	4	:fin[d]	Find file in 'path' and edit it	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+96	4	:redr[aw]	Force a redraw of the display	Direct reading; photos 8568/8567; lightly normalized; deck numbering provisional
+97	5	:reg[isters]	Display the contents of registers	Photos 8569/8570; lightly normalized; deck numbering provisional
+98	5	u	Undo (cmd)	Photos 8569/8570; lightly normalized; deck numbering provisional; parenthetical handwriting uncertain
+99	5	U	Undo line	Photos 8569/8570; lightly normalized; deck numbering provisional
+100	5	N	Previous (find)	Photos 8569/8570; lightly normalized; deck numbering provisional
+101	5	Shift + backtick	~ (tilde), toggle case	Photos 8569/8570; lightly normalized; deck numbering provisional
+102	5	x	Delete character	Photos 8569/8570; lightly normalized; deck numbering provisional
+103	5	`	Go to mark (character)	Photos 8569/8570; lightly normalized; deck numbering provisional
+104	5	B	Previous WORD	Photos 8569/8570; lightly normalized; deck numbering provisional
+105	5	s	Substitute character	Photos 8569/8570; lightly normalized; deck numbering provisional
+106	5	Ctrl + Shift + V (C-V)	Paste into file, if in paste mode	Photos 8569/8570; lightly normalized; deck numbering provisional; original notation retained; terminal-dependent
+107	5	j	Jump down	Photos 8569/8570; lightly normalized; deck numbering provisional
+108	5	J	Join lines	Photos 8569/8570; lightly normalized; deck numbering provisional
+109	5	C	Change to EOL	Photos 8569/8570; lightly normalized; deck numbering provisional
+110	5	:tc[l]	Execute Tcl command	Photos 8569/8570; lightly normalized; deck numbering provisional
+111	5	:lmapc[lear]	Like mapclear! but includes Lang-Arg mode	Photos 8569/8570; lightly normalized; deck numbering provisional
+112	5	v	Visual mode	Photos 8569/8570; lightly normalized; deck numbering provisional
+113	5	:tabf[ind]	Find file in 'path', edit it in a new tab page	Photos 8569/8570; lightly normalized; deck numbering provisional
+114	5	:dsp[lit]	Split window and jump to define	Photos 8569/8570; lightly normalized; deck numbering provisional
+115	5	4x	Delete four characters after cursor	Photos 8569/8570; lightly normalized; deck numbering provisional
+116	5	h	Move left	Photos 8569/8570; lightly normalized; deck numbering provisional; front mnemonic: hop back
+117	5	:tabe[dit]	Edit a file in a new tab page	Photos 8569/8570; lightly normalized; deck numbering provisional
+118	5	$	End of current line	Photos 8569/8570; lightly normalized; deck numbering provisional
+119	5	:bp[revious]	Go to previous buffer in the buffer list	Photos 8569/8570; lightly normalized; deck numbering provisional
+120	5	o	Insert a line below the current line, then enter Insert mode	Photos 8569/8570; lightly normalized; deck numbering provisional
+121	6	:tclf[ile]	Execute Tcl script file	Photos 8571/8572; lightly normalized; deck numbering provisional
+122	6	:tabl[ast]	Go to last tab page	Photos 8571/8572; lightly normalized; deck numbering provisional
+123	6	:tm[enu]	Define menu tooltip	Photos 8571/8572; lightly normalized; deck numbering provisional
+124	6	:!	Filter lines or execute an external command; repeat	Photos 8571/8572; lightly normalized; deck numbering provisional; repeat annotation appears to refer to :!!
+125	6	:nun[map]	Like :unmap but for Normal mode	Photos 8571/8572; lightly normalized; deck numbering provisional
+126	6	:nunme[nu]	Remove menu for Normal mode	Photos 8571/8572; lightly normalized; deck numbering provisional
+127	6	:ol[dfiles]	List files that have marks in the viminfo file	Photos 8571/8572; lightly normalized; deck numbering provisional
+128	6	:cex[pr]	Read errors from expr and jump to first	Photos 8571/8572; lightly normalized; deck numbering provisional
+129	6	:abo[veleft]	Make split window appear left or above	Photos 8571/8572; lightly normalized; deck numbering provisional
+130	6	cc	Change current line	Photos 8571/8572; lightly normalized; deck numbering provisional
+131	6	%	Move to matching parenthesis, bracket, or brace	Photos 8571/8572; lightly normalized; deck numbering provisional
+132	6	C	Change the rest of the current line	Photos 8571/8572; lightly normalized; deck numbering provisional
+133	6	:unme[nu]	Remove menu	Photos 8571/8572; lightly normalized; deck numbering provisional
+134	6	:se[t]	Show or set options	Photos 8571/8572; lightly normalized; deck numbering provisional
+135	6	:setl[ocal]	Show or set options locally	Photos 8571/8572; lightly normalized; deck numbering provisional
+136	6	:ptN[ext]	Like :tNext in preview window	Photos 8571/8572; lightly normalized; deck numbering provisional
+137	6	:sfir[st]	Split window and go to first file in the argument list	Photos 8571/8572; lightly normalized; deck numbering provisional
+138	6	:snoreme[nu]	Like :noremenu but for Select mode	Photos 8571/8572; lightly normalized; deck numbering provisional
+139	6	:set nopaste	Exit paste mode	Photos 8571/8572; lightly normalized; deck numbering provisional
+140	6	:sav newname	Save file as 'newname', edit new file	Photos 8571/8572; lightly normalized; deck numbering provisional
+141	6	:sunm[ap]	Like :unmap but for Select mode	Photos 8571/8572; lightly normalized; deck numbering provisional
+142	6	:tp[revious]	Jump to previous matching tag	Photos 8571/8572; lightly normalized; deck numbering provisional
+143	6	:scripte[ncoding]	Encoding used in sourced Vim script	Photos 8571/8572; lightly normalized; deck numbering provisional
+144	6	:sf[ind]	Split current window and edit file in 'path'	Photos 8571/8572; lightly normalized; deck numbering provisional
+145	7	:sno[magic]	:substitute with 'nomagic'	Photos 8573/8574; lightly normalized; deck numbering provisional
+146	7	:au[tocmd]	Enter or show autocommands	Photos 8573/8574; lightly normalized; deck numbering provisional
+147	7	:sunme[nu]	Remove menu for Select mode	Photos 8573/8574; lightly normalized; deck numbering provisional
+148	7	:am[enu]	Enter new menu item for all modes	Photos 8573/8574; lightly normalized; deck numbering provisional
+149	7	:an[oremenu]	Enter a new menu for all modes that will not be remapped	Photos 8573/8574; lightly normalized; deck numbering provisional
+150	7	:startr[eplace]	Start Replace mode	Photos 8573/8574; lightly normalized; deck numbering provisional
+151	7	:ou[nmap]	Like :unmap but for operator-pending mode	Photos 8573/8574; lightly normalized; deck numbering provisional
+152	7	:c[hange]	Replace a line or a series of lines	Photos 8573/8574; lightly normalized; deck numbering provisional
+153	7	:brea[k]	Break out of a while loop	Photos 8573/8574; lightly normalized; deck numbering provisional
+154	7	:spr[evious]	Split window and go to previous file in the argument list	Photos 8573/8574; lightly normalized; deck numbering provisional
+155	7	:pc[lose]	Close preview window	Photos 8573/8574; lightly normalized; deck numbering provisional
+156	7	:pop[up]	Pop up a menu by name	Photos 8573/8574; lightly normalized; deck numbering provisional
+157	7	:pp[op]	:pop in preview window	Photos 8573/8574; lightly normalized; deck numbering provisional
+158	7	:ped[it]	Edit file in the preview window	Photos 8573/8574; lightly normalized; deck numbering provisional
+159	7	:po[p]	Jump to older entry in tag stack	Photos 8573/8574; lightly normalized; deck numbering provisional
+160	7	:ps[earch]	Like :ijump but shows match in preview window	Photos 8573/8574; lightly normalized; deck numbering provisional
+161	7	:pt[ag]	Show tag in preview window	Photos 8573/8574; lightly normalized; deck numbering provisional
+162	7	V	Enter visual line mode (highlighting lines)	Photos 8573/8574; lightly normalized; deck numbering provisional
+163	7	:&	Repeat last :substitute	Photos 8573/8574; lightly normalized; deck numbering provisional
+164	7	:=	Print the cursor line number	Photos 8573/8574; lightly normalized; deck numbering provisional; original definition retained, not verified
+165	7	:sh[ell]	Escape to a shell	Photos 8573/8574; lightly normalized; deck numbering provisional
+166	7	:sre[wind]	Split window and go to the first file in the argument list	Photos 8573/8574; lightly normalized; deck numbering provisional
+167	7	:snor[emap]	Like :noremap but for Select mode	Photos 8573/8574; lightly normalized; deck numbering provisional
+168	7	:cs[cope]	Execute cscope command	Photos 8573/8574; lightly normalized; deck numbering provisional
+169	8	:X	Ask for encryption key	Photos 8575/8576; lightly normalized; deck numbering provisional
+170	8	:x	Write any changes to the file and close it	Photos 8575/8576; lightly normalized; deck numbering provisional
+171	8	:buffers	List all files in the buffer list	Photos 8575/8576; lightly normalized; deck numbering provisional
+172	8	:spe[llgood]	Add good word for spelling	Photos 8575/8576; lightly normalized; deck numbering provisional
+173	8	a	Insert after current character	Photos 8575/8576; lightly normalized; deck numbering provisional
+174	8	:<	Shift lines one 'shiftwidth' left	Photos 8575/8576; lightly normalized; deck numbering provisional
+175	8	:>	Shift lines one 'shiftwidth' right	Photos 8575/8576; lightly normalized; deck numbering provisional
+176	8	:sbn[ext]	Split window and go to next file in the buffer	Photos 8575/8576; lightly normalized; deck numbering provisional
+177	8	:scrip[tnames]	List names of all sourced Vim scripts	Photos 8575/8576; lightly normalized; deck numbering provisional
+178	8	:sp[lit]	Split current window	Photos 8575/8576; lightly normalized; deck numbering provisional
+179	8	:tr[ewind]	Jump to first matching tag	Photos 8575/8576; lightly normalized; deck numbering provisional
+180	8	:sbm[odified]	Split window and go to modified file in the buffer list	Photos 8575/8576; lightly normalized; deck numbering provisional
+181	8	:sta[g]	Split window and jump to a tag	Photos 8575/8576; lightly normalized; deck numbering provisional
+182	8	:aun[menu]	Remove menu for all modes	Photos 8575/8576; lightly normalized; deck numbering provisional
+183	8	:q!	Close a file without saving	Photos 8575/8576; lightly normalized; deck numbering provisional
+184	8	:be[have]	Set mouse and selection behaviour	Photos 8575/8576; lightly normalized; deck numbering provisional
+185	8	:up[date]	Write buffer if modified	Photos 8575/8576; lightly normalized; deck numbering provisional
+186	8	:helpf[ind]	Dialog to open a help window	Photos 8575/8576; lightly normalized; deck numbering provisional
+187	8	:wq	Save current file and close it, exit Vim if no open files remain	Photos 8575/8576; lightly normalized; deck numbering provisional
+188	8	:sma[p]	Like :map but for Select mode	Photos 8575/8576; lightly normalized; deck numbering provisional
+189	8	:sts[elect]	Do :tselect and split window	Photos 8575/8576; lightly normalized; deck numbering provisional
+190	8	:sun[hide]	Same as :unhide	Photos 8575/8576; lightly normalized; deck numbering provisional
+191	8	:so[urce]	Read Vim or Ex commands from a file	Photos 8575/8576; lightly normalized; deck numbering provisional
+192	8	:w	Save the current file	Photos 8575/8576; lightly normalized; deck numbering provisional
+193	9	:spelli[nfo]	Show info about loaded spell files	Lightly normalized from photographs
+194	9	:sme[nu]	Add menu for Select mode	Lightly normalized from photographs
+195	9	:sbp[revious]	Split window and go to previous file in buffer list	Lightly normalized from photographs
+196	9	:sn[ext]	Split window and go to next file in argument list	Lightly normalized from photographs
+197	9	:cN[ext]	Go to previous error	Lightly normalized from photographs
+198	9	:sla[st]	Split window and go to last file in argument list	Lightly normalized from photographs
+199	9	:o[pen]	Start open mode (not implemented)	Lightly normalized from photographs
+200	9	:aug[roup]	Select autocommand group to use	Lightly normalized from photographs
+201	9	:ow[nsyntax]	Set new local syntax highlighting for this window	Lightly normalized from photographs
+202	9	:ono[remap]	Like :noremap but for operator-pending mode	Lightly normalized from photographs
+203	9	:onoreme[nu]	Like :noremenu but for operator-pending mode	Lightly normalized from photographs
+204	9	:ounme[nu]	Remove menu for operator-pending mode	Lightly normalized from photographs
+205	9	:new	Create a new empty window	Lightly normalized from photographs
+206	9	:n[ext]	Go to next file in argument list	Lightly normalized from photographs
+207	9	:nm[ap]	Like :map but for Normal mode	Lightly normalized from photographs
+208	9	:nmapc[lear]	Clear all mappings for Normal mode	Lightly normalized from photographs
+209	9	:nme[nu]	Add menu for Normal mode	Lightly normalized from photographs
+210	9	:nnoreme[nu]	Like :noremenu but for Normal mode	Lightly normalized from photographs
+211	9	:nn[oremap]	Like :noremap but for Normal mode	Lightly normalized from photographs
+212	9	:no[remap]	Enter a mapping that will not be remapped	Lightly normalized from photographs
+213	9	:noa[utocmd]	Following command does not trigger autocommands	Lightly normalized from photographs
+214	9	:dr[op]	Jump to window editing file or edit file in current window	Lightly normalized from photographs
+215	9	:doautoa[ll]	Apply autocommands for all loaded buffers	Lightly normalized from photographs
+216	9	:do[autocmd]	Apply autocommands to current buffer	Lightly normalized from photographs
+217	10	:dl[ist]	List #defines	Lightly normalized from photographs
+218	10	:dj[ump]	Jump to #define	Lightly normalized from photographs
+219	10	:di[splay]	Display registers	Lightly normalized from photographs
+220	10	:diffthis	Make current window a diff window	Lightly normalized from photographs
+221	10	:dig[raphs]	Show or enter digraphs	Lightly normalized from photographs
+222	10	:diffs[plit]	Show differences with another file	Lightly normalized from photographs
+223	10	:diffp[atch]	Apply a patch and show differences	Lightly normalized from photographs
+224	10	:diffo[ff]	Switch off diff mode	Lightly normalized from photographs
+225	10	:diffg[et]	Remove differences in current buffer	Lightly normalized from photographs
+226	10	:le[ft]	Left align lines	Lightly normalized from photographs
+227	10	:cunme[nu]	Remove menu for Command-line mode	Lightly normalized from photographs
+228	10	:cw[indow]	Open or close quickfix window	Lightly normalized from photographs
+229	10	:cu[nmap]	Like :unmap but for Command-line mode	Lightly normalized from photographs
+230	10	:dif[fupdate]	Update diff buffers	Lightly normalized from photographs
+231	10	:delf[unction]	Delete a user function	Lightly normalized from photographs
+232	10	:delc[ommand]	Delete user-defined command	Lightly normalized from photographs
+233	10	:pu[t]	Insert contents of register in text	Lightly normalized from photographs
+234	10	:pw[d]	Print current directory	Lightly normalized from photographs
+235	10	:py3	Execute Python 3 command	Lightly normalized from photographs
+236	10	:python3	Same as :py3	Lightly normalized from photographs
+237	10	:py3f[ile]	Execute a Python 3 script file	Lightly normalized from photographs
+238	10	:py[thon]	Execute a Python command	Lightly normalized from photographs
+239	10	:pyf[ile]	Execute Python script file	Lightly normalized from photographs
+240	10	:q[uit]	Quit current window (when one window, quit Vim)	Lightly normalized from photographs
+241	11	:qa[ll]	Quit Vim	Lightly normalized from photographs
+242	11	:r[ead]	Read file into text	Lightly normalized from photographs
+243	11	:filet[ype]	Switch file type detection on/off	Lightly normalized from photographs
+244	11	:files	List all files in buffer list	Lightly normalized from photographs
+245	11	:f[ile]	Show or set current file name	Lightly normalized from photographs
+246	11	:exu[sage]	Overview of Ex commands	Lightly normalized from photographs
+247	11	:exi[t]	Same as :xit	Lightly normalized from photographs
+248	11	:exe[cute]	Execute result of expressions	Lightly normalized from photographs
+249	11	:endw[hile]	End previous :while	Lightly normalized from photographs
+250	11	:ene[w]	Edit a new unnamed buffer	Lightly normalized from photographs
+251	11	:endt[ry]	End previous :try	Lightly normalized from photographs
+252	11	:endf[unction]	End of a user function	Lightly normalized from photographs
+253	11	:endfo[r]	End previous :for	Lightly normalized from photographs
+254	11	:en[dif]	End previous :if	Lightly normalized from photographs
+255	11	:em[enu]	Execute a menu by name	Lightly normalized from photographs
+256	11	:elsei[f]	Part of an :if command (elif)	Lightly normalized from photographs
+257	11	:el[se]	Part of an :if command	Lightly normalized from photographs
+258	11	:echon	Same as :echo but without EOL	Lightly normalized from photographs
+259	11	:echom[sg]	Same as :echo, put message in history	Lightly normalized from photographs
+260	11	:echoh[l]	Set highlighting for echo commands	Lightly normalized from photographs
+261	11	:echoe[rr]	Like :echo, show like an error and use history	Lightly normalized from photographs
+262	11	:ec[ho]	Echoes result of expressions	Lightly normalized from photographs
+263	11	:ea[rlier]	Go to older change, undo	Lightly normalized from photographs
+264	11	:e[dit]	Edit a file	Lightly normalized from photographs
+265	12	:lcs[cope]	Like :cscope but uses location list	Lightly normalized from photographs
+266	12	:lcl[ose]	Close location window	Lightly normalized from photographs
+267	12	:lb[uffer]	Parse locations and jump to first location	Lightly normalized from photographs
+268	12	:lc[d]	Change directory locally	Lightly normalized from photographs
+269	12	:lch[dir]	Change directory locally (long)	Lightly normalized from photographs
+270	12	:wN[ext]	Write to a file and go to previous file in argument list	Lightly normalized from photographs
+271	12	:wa[ll]	Write all changed buffers	Lightly normalized from photographs
+272	12	:winc[md]	Execute a window (CTRL-W) command	Lightly normalized from photographs
+273	12	:wi[nsize]	Get or set window size (obsolete)	Lightly normalized from photographs
+274	12	:wh[ile]	Execute loop for as long as condition met	Lightly normalized from photographs
+275	12	:y[ank]	Yank lines into a register	Lightly normalized from photographs
+276	12	:winp[os]	Get or set window position	Lightly normalized from photographs
+277	12	:xnoreme[nu]	Like :noremenu but for Visual mode	Lightly normalized from photographs
+278	12	:xu[nmap]	Like :unmap but for Visual mode	Lightly normalized from photographs
+279	12	:xunme[nu]	Remove menu for Visual mode	Lightly normalized from photographs
+280	12	:xme[nu]	Add menu for Visual mode	Lightly normalized from photographs
+281	12	:xn[oremap]	Like :noremap but for Visual mode	Lightly normalized from photographs
+282	12	:windo	Execute command in each window	Lightly normalized from photographs
+283	12	:wp[revious]	Write to a file and go to previous file in argument list	Lightly normalized from photographs
+284	12	:wn[ext]	Write to a file and go to next file in argument list	Lightly normalized from photographs
+285	12	:xmapc[lear]	Remove all mappings for Visual mode	Lightly normalized from photographs
+286	12	:xm[ap]	Like :map but for Visual mode	Lightly normalized from photographs
+287	12	:vn[oremap]	Like :noremap but for Visual and Select mode	Lightly normalized from photographs
+288	12	:vnoreme[nu]	Like :noremenu but for Visual and Select mode	Lightly normalized from photographs
+289	13	:vs[plit]	Split current window vertically	Lightly normalized from photographs
+290	13	:vu[nmap]	Like :unmap but for Visual and Select mode	Lightly normalized from photographs
+291	13	:vunme[nu]	Remove menu for Visual and Select mode	Lightly normalized from photographs
+292	13	:vert[ical]	Make following command split vertically	Lightly normalized from photographs
+293	13	:wu[ndo]	Write undo information to a file	Lightly normalized from photographs
+294	13	:wv[iminfo]	Write to viminfo file	Lightly normalized from photographs
+295	13	:vne[w]	Create a new empty window, vertically split	Lightly normalized from photographs
+296	13	:vie[w]	Edit a file read-only	Lightly normalized from photographs
+297	13	:verb[ose]	Execute command with verbose set	Lightly normalized from photographs
+298	13	:~	Repeat last :substitute	Lightly normalized from photographs
+299	13	:x[it]	Write if buffer changed and quit window or Vim	Lightly normalized from photographs
+300	13	:lpf[ile]	Go to last location in previous file	Lightly normalized from photographs
+301	13	:w[rite]	Write to a file	Lightly normalized from photographs
+302	13	:wq	Write to a file and quit window or Vim	Lightly normalized from photographs
+303	13	:wqa[ll]	Write all changed buffers and quit Vim	Lightly normalized from photographs
+304	13	:ws[verb]	Pass the verb to Workshop over IPC	Lightly normalized from photographs
+305	13	:vimgrepa[dd]	Like :vimgrep but append to current list	Lightly normalized from photographs
+306	13	:vim[grep]	Search for pattern in files	Lightly normalized from photographs
+307	13	:vme[nu]	Add menu for Visual and Select mode	Lightly normalized from photographs
+308	13	:vi[sual]	Same as :edit but turns off Ex mode	Lightly normalized from photographs
+309	13	:vmapc[lear]	Remove all mappings for Visual and Select mode	Lightly normalized from photographs
+310	13	:red[o]	Redo one undone change	Lightly normalized from photographs
+311	13	:rec[over]	Recover a file from a swap file	Lightly normalized from photographs
+312	13	:lgetb[uffer]	Get locations from buffer	Lightly normalized from photographs
+313	14	:fini[sh]	Quit sourcing a Vim script	Lightly normalized from photographs
+314	14	:fina[lly]	Part of a :try command	Lightly normalized from photographs
+315	14	:fir[st]	Go to first file in argument list	Lightly normalized from photographs
+316	14	:fix[del]	Set key code of Del	Lightly normalized from photographs
+317	14	:fo[ld]	Create a fold	Lightly normalized from photographs
+318	14	:foldc[lose]	Close folds	Lightly normalized from photographs
+319	14	:ptj[ump]	:tjump and show tag in preview window	Lightly normalized from photographs
+320	14	:lefta[bove]	Make split window appear left or above	Lightly normalized from photographs
+321	14	d	Delete	Lightly normalized from photographs
+322	14	D	Delete rest of current line	Lightly normalized from photographs
+323	14	:lfir[st]	Go to specified location, default first one	Lightly normalized from photographs
+324	14	:me[nu]	Enter a new menu item	Lightly normalized from photographs
+325	14	:map	Show or enter a mapping	Lightly normalized from photographs
+326	14	:lp[revious]	Go to previous location	Lightly normalized from photographs
+327	14	:menut[ranslate]	Add a menu translation item	Lightly normalized from photographs
+328	14	:lo[adview]	Load view for current window from a file	Lightly normalized from photographs
+329	14	:lh[elpgrep]	Like :helpgrep but uses location list	Lightly normalized from photographs
+330	14	O	Open above	Lightly normalized from photographs
+331	14	Shift + minus	_ (soft BOL down); right pinky, semicolon finger, up and right one	Lightly normalized from photographs
+332	14	:helpg[rep]	Like :grep but searches help files	Lightly normalized from photographs
+333	14	:helpt[ags]	Generate help tags for a directory	Lightly normalized from photographs
+334	14	:hi[ghlight]	Specify highlighting methods	Lightly normalized from photographs
+335	14	:hid[e]	Hide current buffer for a command	Lightly normalized from photographs
+336	14	:ll	Go to a specific location	Lightly normalized from photographs
+337	15	:ia[bbrev]	Like :abbrev but for Insert mode	
+338	15	:i[nsert]	Insert text	
+339	15	:iabc[lear]	Like :abclear but for Insert mode	
+340	15	:im[ap]	Like :map but for Insert mode	
+341	15	:imapc[lear]	Like :mapclear but for Insert mode	
+342	15	:inoreme[nu]	Like :noremenu but for Insert mode	
+343	15	:ino[remap]	Like :noremap but for Insert mode	
+344	15	:il[ist]	List line where identifier matches	
+345	15	:if	Execute commands when condition met	
+346	15	:ij[ump]	Jump to definition of identifier	
+347	15	:ime[nu]	Add menu for Insert mode	
+348	15	:his[tory]	Print a history list	
+349	15	:is[earch]	List one line where identifier matches	
+350	15	:int[ro]	Print the introductory message	
+351	15	:iuna[bbrev]	Like :unabbrev but for Insert mode	
+352	15	:iu[nmap]	Like :unmap but for Insert mode	
+353	15	:isp[lit]	Split window and jump to definition of identifier	
+354	15	:j[oin]	Join lines	
+355	15	:iunme[nu]	Remove menu for Insert mode	
+356	15	:k	Set a mark	
+357	15	:keepa[lt]	Following command keeps the alternate file	
+358	15	:ju[mps]	Print the jump list	
+359	15	:keepj[umps]	Following command keeps jump list and marks	
+360	15	:ln[oremap]	Like :noremap! but includes Lang-Arg mode	
+361	16	:lr[ewind]	Go to specified location, default first one	
+362	16	:loc[kmarks]	Following command keeps marks where they are	
+363	16	:lockv[ar]	Lock variables	
+364	16	:lv[imgrep]	Search for pattern in files	
+365	16	:ma[rk]	Set a mark	
+366	16	:lope[n]	Open location window	
+367	16	:lvimgrepa[dd]	Like :vimgrep but append to current list	
+368	16	:lua	Execute Lua command	
+369	16	A	Append at EOL	
+370	16	:ls	List all buffers	
+371	16	:lm[ap]	Like :map! but includes Lang-Arg mode	
+372	16	:lol[der]	Go to older location list	
+373	16	:luad[o]	Execute Lua command for each line	
+374	16	:mak[e]	Execute external command makeprg and parse error messages	
+375	16	:lla[st]	Go to specified location, default last one	
+376	16	:ca[bbrev]	Like :abbreviate but for Command-line mode	
+377	16	:caddf[ile]	Add error messages to current quickfix list	
+378	16	:cad[dexpr]	Add errors from expression	
+379	16	:m[ove]	Move lines	
+380	16	D	Delete to EOL	
+381	16	i	Insert mode	
+382	16	z	Extra commands: zt top, zz centre, zb bottom	
+383	16	:lli[st]	List all locations	
+384	16	:lgrepa[dd]	Like :grep but append to current list	
+385	17	:loadk[eymap]	Load following keymaps until EOF	
+386	17	:mat[ch]	Define a match to highlight	
+387	17	:luaf[ile]	Execute Lua script file	
+388	17	:lne[xt]	Go to next location	
+389	17	:lex[pr]	Read locations from expression and jump to first	
+390	17	:lnf[ile]	Go to first location in next file	
+391	17	:lnew[er]	Go to newer location list	
+392	17	:lt[ag]	Jump to tag and add matching tags to location list	
+393	17	:lu[nmap]	Like :unmap! but includes Lang-Arg mode	
+394	17	:lw[indow]	Open or close location window	
+395	17	:lmak[e]	Execute external command makeprg and parse error messages	
+396	17	M	Screen middle	
+397	17	:marks	List all marks	
+398	17	:mks[ession]	Write session info to a file	
+399	17	:mes[sages]	View previously displayed messages	
+400	17	""""	Register specification	
+401	17	Shift + backtick	~ (tilde)	
+402	17	;	Move down	Front uncertain; meaning inconsistent with standard Vim semicolon.
+403	17	^	Shift 6	Caret; soft BOL; right index, H finger, up and left one.
+404	17	Shift + equals	+ (plus), next line	Right pinky, semicolon finger, up and right two.
+405	17	}	Shift ]	End paragraph; semicolon finger, two right of P.
+406	17	*	Shift 8	Next identifier; asterisk; right middle, K finger up.
+407	17	,	Reverse t/T/f/F	
+408	17	Esc	Normal mode	

@@ -1,0 +1,149 @@
+## C01a-dot-repeat-wrong-column
+pick 1a2b3c4 first
+squash 5d6e7f8 second
+pick squash third
+pick 0f1e2d3 fourth
+## C01b-dot-repeat-j0
+pick 1a2b3c4 first
+squash 5d6e7f8 second
+squash 9a8b7c6 third
+squash 0f1e2d3 fourth
+## C01c-dot-repeat-plus
+pick 1a2b3c4 first
+squash 5d6e7f8 second
+squash 9a8b7c6 third
+squash 0f1e2d3 fourth
+## C02-macro-count
+fixup a
+fixup b
+fixup c
+pick d
+pick e
+## C03-macro-overshoot-stops
+fixup a
+fixup b
+fixup c
+## C04-dot-ignores-motions
+abc,d
+## C05-line-address
+15100
+:15100 -> 15100
+G -> 20000
++15100 -> 15100
+## C07-ci-bracket
+see [new] ok
+## C08-transplant
+name.mp3
+
+name.mp3
+[](x)
+## C09-join
+dir/file- name.txt
+## C10-n-N
+a Qx
+b x
+c x
+## C11-f-F
+a-b-cd
+## C12-o-O
+ABOVE
+mid
+BELOW
+## C13-p-P
+aaab
+## C14-x-X
+ad
+## C15-w-W
+aQ-b Rc
+## C16-A-I
+<mid>
+## C17-g-delete
+keep
+x
+keep2
+## C18-v-delete
+keep
+keep2
+## C19-read-command
+seed
+one.mp3
+two.mp3
+## C20-filter-line
+hi
+x
+## C21-filter-range
+a
+b
+c
+## C22-file-report
+
+"NAME" [Modified] line 3 of 3 --100%-- col 1## C23-no-un
+my file name
+second_name.pdf
+## C24-nonotes-greedy
+a c
+## C25-blanks
+x
+
+y
+
+z
+## C26-reverse
+c
+b
+a
+## S01-signal-numbers
+20
+TSTP
+## S02-ls-order
+with -a:
+new
+..
+.
+regular files only:
+old
+mid
+new
+## S03-find-delete
+a.pdf
+## S04-tail-follow
+one
+two
+## S05-set-o-vi
+vi             	on
+## S06-tee
+a
+b
+2
+## S07-assert-replace
+x = 2; y = 1
+AssertionError
+## S08-latexmk-clean
+a.aux a.fdb_latexmk a.fls a.log a.pdf a.tex 
+a.pdf a.tex 
+## S09-glob-copy
+a.pdf
+a.tex
+## C27-xp-transpose
+the
+## C28-no-un-version-suffix
+notes v1
+## S10-vim-startup-100
+100 launches in .369544806 s
+## S11-readline-vi-v
+# edit-and-execute-command (not bound)
+"v": vi-edit-and-execute-command
+## C29-sync-by-read
+master1
+master2
+## C30-D-C
+one 
+four X
+## C31-slash-question
+x1 Bx2 Ax3
+## C32-star-hash
+foo bar Sfoo baz Hfoo
+## C33-no-un-restricted
+notes v1.2
+Talk One
+paper final

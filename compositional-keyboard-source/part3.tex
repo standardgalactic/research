@@ -1,0 +1,172 @@
+\part{Text as a Computational Medium}
+
+\chapter{Pattern Matching and Regular Expressions}
+
+A pattern describes a family of strings without listing them. The elementary components are shared by every tool of the Unix tradition and are taught in the historical handbooks as the foundation of searching and substitution. A caret at the start of a pattern anchors it to the beginning of a line and a dollar sign at the end anchors it to the end. A bracketed set matches any one of the characters it contains, a caret as the first character of the set complements it, a dot matches any one character, and a star repeats the preceding item zero or more times. A backslash removes the special meaning of the character that follows, which is how a literal dot or star is written. The command \texttt{/} searches forward for a pattern, \texttt{?} searches backward, and the same patterns serve as addresses in the line-oriented language and as arguments to substitution.
+
+Vim extends this core in several directions. Its patterns accept alternation with the escaped bar, grouping with escaped parentheses, counted repetition with escaped braces, and a family of character-class shorthands. The default interpretation, called magic, treats some characters as literal unless escaped, and a prefix selects very magic, in which nearly all punctuation carries its special meaning without escaping and which is closer to the notation of other languages. Backreferences allow a later part of a pattern or a replacement to refer to the text matched by a group, and zero-width assertions allow a match to depend on its surroundings without consuming them.
+
+\section{Patterns as Languages}
+
+Fix a finite alphabet $\Sigma$ and let $\Sigma^{*}$ denote the set of all finite strings over it. A language is a subset $L\subseteq\Sigma^{*}$, and a pattern is a finite description of a language. The notation of patterns corresponds to the operations by which regular languages are built.
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Mathematical concept & Vim pattern \\
+\midrule
+Beginning boundary & \texttt{\textasciicircum{}} \\
+Ending boundary & \texttt{\$} \\
+Character class & \texttt{[abc]} \\
+Complemented class & \texttt{[\textasciicircum{}abc]} \\
+Concatenation & \texttt{abc} \\
+Alternation & \texttt{a\textbackslash{}|b} \\
+Kleene star & \texttt{a*} \\
+Empty line & \texttt{\textasciicircum{}\$} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The regular languages are exactly those described by expressions built from the empty language, the empty string and single symbols of the alphabet by concatenation, alternation and the star, and they are exactly the languages recognized by finite automata \cite{kleene1956,thompson1968}. The finite-state view explains why such patterns can be matched in a single pass over the text, and it identifies the boundary of what they can express. No regular expression in the mathematical sense can match strings with arbitrarily deep balanced parentheses. Practical engines routinely exceed this boundary, but the features that do so must be distinguished from those that do not. Backtracking is an implementation strategy and does not change which language a pattern describes. Lookaround assertions over regular subpatterns can still describe regular languages, though they may change how conveniently a language is written. A backreference, by contrast, genuinely increases expressive power, since it permits the pattern that matches a repeated word, a language that is not regular. A pattern that uses such features may also take far longer to evaluate on adversarial input, and the distinction matters to anyone who applies patterns to large files.
+
+A sequence of constructs of increasing expressive reach organizes the practical material. The examples assume the default magic setting unless a very magic prefix is stated.
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Concept & Vim example \\
+\midrule
+Character class & \texttt{[a-z]} \\
+Optional occurrence & \texttt{a\textbackslash{}?} \\
+Positive repetition & \texttt{a\textbackslash{}+} \\
+Bounded repetition & \texttt{a\textbackslash{}\{2,5\}} \\
+Word boundaries & \texttt{\textbackslash{}<word\textbackslash{}>} \\
+Grouping & \texttt{\textbackslash{}(abc\textbackslash{})} \\
+Alternation & \texttt{cat\textbackslash{}|dog} \\
+Backreference & \texttt{\textbackslash{}(\textbackslash{}w\textbackslash{}+\textbackslash{}) \textbackslash{}1} \\
+Match boundaries & \texttt{\textbackslash{}zs} and \texttt{\textbackslash{}ze} \\
+Positive lookahead & \texttt{\textbackslash{}(abc\textbackslash{})\textbackslash{}@=} \\
+Negative lookahead & \texttt{\textbackslash{}(abc\textbackslash{})\textbackslash{}@!} \\
+Multiline matching & \texttt{\textbackslash{}\_s} and \texttt{\textbackslash{}\_.} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Distinguishability and the Copy Language}
+
+Define the copy language $L=\{\,w\#w\mid w\in\{a,b\}^{*}\,\}$. A pattern with a backreference describes it, and the pattern \texttt{\textasciicircum{}\textbackslash{}([ab]*\textbackslash{})\#\textbackslash{}1\$} was executed on a file of four lines and selected exactly the two that belong to $L$. No finite automaton recognizes the language, and the reason is a statement about memory. Two strings $x$ and $y$ are distinguishable by a language when some continuation $z$ is accepted after one and rejected after the other. The strings $a^{m}$ and $a^{n}$ with $m\ne n$ are distinguished by the continuation $\#a^{m}$, which completes a member of $L$ after the first and not after the second. A finite automaton has finitely many states, and strings that reach the same state cannot be distinguished, so an infinite family of pairwise distinguishable strings is impossible for it. This is the Myhill--Nerode argument, and it shows that recognizing a continuation requires retaining information that grows with the length of what has been read \cite{nerode1958}. The backreference supplies that memory.
+
+\emph{Exercise.} Write a pattern that matches lines consisting of exactly two identical words separated by a single space, and use distinguishability to explain why the notion of regular language excludes it.
+
+\chapter{Substitution, Global Execution and Line Transformations}
+
+The substitution command replaces text that matches a pattern. In its standard form, \texttt{:s/pattern/replacement/flags}, it acts on the current line unless a range is given, and the range \texttt{\%} extends it to the whole file. The flag \texttt{g} replaces every match on a line and not only the first, \texttt{c} requests confirmation of each replacement, \texttt{i} ignores case, and \texttt{e} suppresses the error that results when nothing matches. In the replacement, an ampersand stands for the whole match, a backslash followed by a digit stands for a captured group, and a backslash followed by the letter \texttt{r} introduces a line break. The commands \texttt{:\&} and \texttt{:\textasciitilde{}} on the cards repeat the last substitution, the second using the most recent search pattern in place of the pattern originally used.
+
+The global command executes an Ex command on every line that matches a pattern. The form \texttt{:g/pattern/command} marks the matching lines first and then runs the command on each, and \texttt{:v/pattern/command}, equivalently \texttt{:g!}, runs it on those that do not match. When no command is given the default is to print the line, which makes \texttt{:g/pattern/} a search that lists all its results. The copy command \texttt{:t}, the move command \texttt{:m}, the delete command \texttt{:d}, and the \texttt{:normal} command, which executes keystrokes as though typed in Normal mode, are all valid in this position, so that the global command turns any sequence of editing actions into a repeated operation over a selected set of lines. One syntactic fact deserves emphasis. The global command takes the entire remainder of the line as its command, including any bar characters, so that a second command intended to run after the global command must be entered separately.
+
+\section{Global Execution as Quantification}
+
+A document is a finite sequence of lines $D=(\ell_1,\ell_2,\ldots,\ell_n)$. A predicate $P$ defined by a pattern selects the indices $I_P=\{\,i\mid P(\ell_i)\,\}$. The command \texttt{:g/pattern/d} deletes the lines indexed by $I_P$, and the command \texttt{:v/pattern/d} deletes those indexed by the complement of $I_P$ within $\{1,\ldots,n\}$. Selection by predicate, negation of the predicate as complementation of the selected set, and conditional execution on the selected set are therefore performed directly, and a small test on a short file exhibits all of them.
+
+The command
+\begin{lstlisting}
+:g/^/m0
+\end{lstlisting}
+reverses the order of the lines. The pattern \texttt{\textasciicircum{}} matches every line, so every line is selected. The selected lines are then processed in their original order, and each is moved to the position after line zero, that is, to the top of the file. The first line is moved to the top and remains there, the second line is then moved above it, and so on, so that the final order is the reverse of the original,
+\[
+(\ell_1,\ldots,\ell_n)\longmapsto(\ell_n,\ldots,\ell_1).
+\]
+Writing $R$ for the reversal, $R\circ R=\operatorname{id}$, so that reversal is an involution. A reader can verify the property by running the command twice and observing that the original file returns, the second run being entered as a separate command and not joined to the first with a bar, since the global command absorbs everything after it. A mathematical property is discovered and confirmed in a few seconds in the editor, and the order of presentation, execution before formalization, is the order that the book follows throughout.
+
+\emph{Exercise.} Using only the global command with \texttt{:m}, produce a command that reverses only the lines between two marked positions, and test it on a file whose first and last lines must remain in place.
+
+
+\section{Invariants of Transformations}
+
+Let $I$ be an observable property of a document and $T$ a transformation. The property is invariant under $T$ on a domain of documents when $I(T(D))=I(D)$ for every $D$ in the domain. Document transformations are usefully classified by what they preserve. Reversal preserves the multiset of lines and the line count and changes their order. Sorting with removal of duplicates preserves the set of distinct lines and loses their multiplicity. Deleting lines that satisfy a predicate may lose both content and position. Removing trailing whitespace preserves the line count and every non-whitespace character. The practice that follows is to name the invariants of a transformation before running it, then to check them afterwards, which converts an editing command into a small specification. A property test over random documents confirmed that reversal preserved the multiset of lines, that sorting with removal of duplicates preserved their set, and that both whitespace trimming and sorting were idempotent.
+
+Several useful transformations belong in this classification. The command \texttt{:g/\textasciicircum{}\$/d} removes empty lines, \texttt{:\%s/\textbackslash{}s\textbackslash{}+\$//e} removes trailing whitespace, \texttt{:\%sort u} sorts and removes duplicates, and \texttt{:g/TODO/normal! I-} prefixes every line that satisfies a predicate with a marker, and each was executed on a fixture.
+
+The qualification on reversal deserves to be stated precisely. It is an involution on the sequence of lines, and not on the whole state of the editor, since after two reversals the undo history and other components of the state differ from those of the original. The principle that a claim about the text is not a claim about the editor applies throughout.
+
+\chapter{Shell Escapes, Filters and External Processes}
+
+An editor is one program among many in a Unix environment, and its power increases when it can delegate work to the others. The Unix tradition holds that small programs that read from standard input and write to standard output can be combined indefinitely, and that the combination is itself a program \cite{kernighan1984}. The editor participates in this tradition through three mechanisms. A shell escape runs an external command and shows its output, as in \texttt{:!ls}, and \texttt{:sh[ell]} on the cards suspends the editor in an interactive shell. A read command inserts the output of a command into the buffer, as in \texttt{:r !date}. A filter replaces text with the output of a command to which the text has been supplied as input. A fourth relationship supplies text to a command without replacing it, as in \texttt{:w !wc -l}, which sends the buffer to a line counter and leaves the buffer unchanged, and the count of three lines it produced on a three-line file was confirmed by execution.
+
+The filter operator \texttt{!} takes a motion and then a command line, so that \texttt{!ip sort} sorts the lines of the current paragraph, and doubling it, \texttt{!!}, applies it to the current line. The corresponding Ex form is a range followed by a bang, as in \texttt{:\%!sort}, which sorts the whole file. The card recorded for \texttt{:!} describes it as filtering lines or executing an external command, depending on whether a range is present, with the repeat form \texttt{:!!} re-executing the previous command.
+
+\section{Filters as Function Composition}
+
+If $D$ is a document, $S$ the sorting transformation and $U$ the removal of adjacent duplicate lines, then the command
+\begin{lstlisting}
+:%!sort | uniq
+\end{lstlisting}
+produces $D'=U(S(D))$. The bar here is interpreted by the shell and not by the editor, because the filter command takes the rest of the line, so that the pipeline is composed outside the editor and the result is returned as a replacement for the selected range. This is a direct instance of function composition, and the example brings along several related ideas. Sorting before removal of adjacent duplicates produces a canonical form, in which equal lines are adjacent, and the removal then discards information, since the number of repetitions is lost. The filter is a pure transformation when its output depends only on its input, and an operation with side effects when the command writes files or contacts a network, and the editor's undo history can restore the changes that a filter made to the buffer, but it cannot reverse effects that the command had outside the buffer.
+
+The filter operator on a single line makes a further possibility available. When the line is itself a command, filtering it through the shell replaces the command with its output, so that the text being edited is no longer only data and has become a specification of a computation that the editor can run and then replace with its result. The editor thus acts as a surface on which representation, execution and result are exchanged, and the same line may be edited, evaluated and edited again. The distinction between the text and the world can be stated by splitting the state into an editor component and an environment component, $S=S_{\mathrm{editor}}\times S_{\mathrm{environment}}$. Undo can recover the first component and has no authority over the second. A command that writes a file, contacts a network or alters another process changes $S_{\mathrm{environment}}$, and the recoverability of the document says nothing about the recoverability of those changes. For this reason a line should be executed with \texttt{!!bash} only when its effects are understood, and a reader learning the technique should practise on disposable examples.
+
+\chapter{Macros, Mappings and Abbreviations}
+
+A macro is a recording of keystrokes. The command \texttt{q} followed by a register name begins recording, a further \texttt{q} ends it, and \texttt{@} followed by the register name replays it, with \texttt{@@} repeating the most recent replay and a count prefix repeating several times. The recorded keystrokes reside in an ordinary register and are therefore ordinary text. A macro that ends by invoking itself repeats until some command in it fails, such as a motion that has no further place to go, and this gives iteration whose stopping condition is the failure of an action and not a stated count. A macro recorded in register \texttt{q} that appends a semicolon and moves down one line, for example, will, when it ends with \texttt{@q}, run to the end of a file and stop. The register should be emptied before the recording by typing \texttt{qqq}, so that a leftover recursive call from an earlier attempt is not replayed while recording. The procedure is then to record the body, to end with a call to the register, to confirm that the macro stops by running it on a short file, and, if it does not stop, to interrupt it with Control-C. A macro that depends on failure to terminate fails to terminate when its motion never fails, and the test on a short file is what exposes the case. A recursive macro of this kind was executed on a three-line buffer and stopped after the last line.
+
+Four mechanisms for storing a procedure should be distinguished, since they differ in generality.
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Mechanism & Stored representation \\
+\midrule
+Dot repetition & The most recent repeatable change \\
+Macro & A sequence of input events \\
+Mapping & A translation from one key sequence to another \\
+Function & An explicit program with parameters and control flow \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A macro reproduces one procedure, whereas a function parameterizes it and makes its assumptions explicit. Mappings accept modifiers that govern their scope and behaviour: \texttt{<buffer>} restricts a mapping to the current buffer, \texttt{<silent>} suppresses its echo, \texttt{<expr>} evaluates its right-hand side as an expression, \texttt{<Plug>} names an indirection that other mappings can target, and \texttt{<Leader>} stands for a user-chosen prefix key. When several mappings could apply, the more specific takes precedence, and a pending key sequence waits for a timeout before the shorter mapping is taken. The question of where a mapping was last defined is answered by \texttt{:verbose map}.
+
+Mappings give a name to a key sequence in a particular mode. The command \texttt{:map} defines a mapping for several modes, and the mode-specific variants \texttt{:nmap}, \texttt{:imap}, \texttt{:vmap}, \texttt{:xmap}, \texttt{:omap}, \texttt{:cmap} and their relatives restrict it. The recursive default means that the right-hand side of a mapping is itself subject to mapping, which can produce loops or unintended interactions, and the nonrecursive forms \texttt{:noremap}, \texttt{:nnoremap} and the others avoid this. Abbreviations expand a word as it is typed, in Insert mode with \texttt{:iabbrev} and in Command-line mode with \texttt{:cabbrev}, and they are the editor's counterpart to the hotstrings of Part V. The large number of commands on the cards in this family, several dozen in all, reflects a single generative scheme of mode prefixes and stems, and the scheme is learned once.
+
+\section{Registers, Quotation and Homoiconicity}
+
+The register that holds a macro can contain ordinary text, and the same text can be interpreted as a sequence of editor instructions. A recording begins with \texttt{qq}, replays with \texttt{@q}, and may be constructed or altered by assignment, as with \texttt{:let @q = '...'}, or by pasting the register into the buffer, editing it as text, and yanking it back. An executable representation therefore becomes an object that can itself be edited, and this separation of the instructions from their representation is the beginning of metaprogramming. Let $\operatorname{Exec}$ denote an interpretation that takes a string of keystrokes and a state of the editor and returns a new state,
+\[
+\operatorname{Exec}\colon\Sigma^{*}\times S\rightharpoonup S.
+\]
+The arrow is partial because not every sequence has a terminating, successful interpretation, since a command may fail and a recursive macro may not halt. The relationship between code and data that this exposes is that described by the term homoiconicity, in which a program's representation is available as data of the language that it manipulates. Vim shows some of the characteristics of such a language, since instructions can be stored as text, edited and run again, but it is not homoiconic in the sense in which a Lisp is, because the stored text is a sequence of keystrokes and not a structured term, and no tree of the program is available.
+
+\emph{Exercise.} Record a macro that increments the first number on a line and moves down, edit its register contents as text so that it increments by ten, and apply it to a column of numbers with a recursive call.
+
+\chapter{Expressions, Variables, Conditionals, Loops and Functions}
+
+Vim contains a scripting language, and its commands appear in the card collection as a coherent family. Variables are assigned with \texttt{:let} and removed with \texttt{:unl[et]}, and a variable can be locked against change with \texttt{:lockv[ar]}. Conditional execution uses \texttt{:if}, \texttt{:el[se]}, \texttt{:elsei[f]} and \texttt{:en[dif]}, and loops use \texttt{:wh[ile]} with \texttt{:endw[hile]}, with \texttt{:brea[k]} to leave a loop. Iteration over a list is written with \texttt{:for} and \texttt{:endfo[r]}, and exceptions are raised by \texttt{:th[row]} and handled by \texttt{:try}, \texttt{:fina[lly]} and \texttt{:endt[ry]}. User functions end with \texttt{:endf[unction]} and are removed with \texttt{:delf[unction]}, user commands are removed with \texttt{:delc[ommand]}, and \texttt{:exe[cute]} evaluates an expression and runs the result as an Ex command, which is the bridge from computed strings to editor actions. The commands \texttt{:ec[ho]}, \texttt{:echon}, \texttt{:echom[sg]}, \texttt{:echoe[rr]} and \texttt{:echoh[l]} display values, differing in whether a newline follows, whether the message is retained in history, and how it is highlighted.
+
+Recent versions of Vim also provide a second scripting syntax, selected by placing \texttt{vim9script} at the top of a file, which is compiled and has stricter typing, and the two dialects differ in details that matter when copying code between them. The commands on the cards belong to the older and still widely used dialect. A script file is read with \texttt{:so[urce]}, the cards list loaded scripts with \texttt{:scrip[tnames]}, the command \texttt{:fini[sh]} ends a script early, and \texttt{:scripte[ncoding]} declares its character encoding.
+
+A minimal function with a range illustrates parameterization. The definition
+\begin{lstlisting}
+function! TrimWhitespace() range
+  execute a:firstline . "," . a:lastline . "s/\s\+$//e"
+endfunction
+command! -range=% Trim <line1>,<line2>call TrimWhitespace()
+\end{lstlisting}
+defines a command that removes trailing whitespace from the lines it is given and from the whole file when no range is given, and it was executed on a three-line buffer with the range \texttt{2}, where it changed only the second line. The function can be extended to take a pattern and a replacement as arguments, and each extension turns an assumption that was implicit in a macro into a parameter that can be inspected.
+
+Three dialects must be kept apart. The legacy script language of the examples above is the one documented by the cards. The newer Vim9 script, selected by \texttt{vim9script} at the top of a file, is compiled and typed and differs in syntax and in the scoping of variables. Neovim provides a Lua interface that has no counterpart in Vim, and code written for one cannot be assumed to run in another.
+
+The language is not a replacement for general-purpose programming, and the interfaces to other languages on the cards, \texttt{:perl}, \texttt{:py[thon]}, \texttt{:py3}, \texttt{:lua} and \texttt{:tcl} with their file and per-line variants, are present or absent depending on how a given build was compiled. The existence of the command name in the editor does not establish that the interpreter behind it is available, and a build should be queried before such a command is relied upon.
+
+\chapter{Programmatic Editing and Noninteractive Execution}
+
+The editor can be driven by a script. Started in silent Ex mode, it reads commands from its argument list or from a file and exits when they are complete, with no screen involved, so that the same commands that are issued interactively can be applied to many files from a shell script. A complete invocation makes the technique concrete.
+\begin{lstlisting}
+vim -Nu NONE -i NONE -n -es \
+    -c '%s/\s\+$//e' \
+    -c 'update' \
+    -c 'qa' \
+    example.txt
+\end{lstlisting}
+The option \texttt{-N} selects the improved mode, \texttt{-u NONE} skips configuration, \texttt{-i NONE} suppresses the persistent information file, \texttt{-n} disables the swap file, and \texttt{-es} selects silent Ex mode. The substitution trims whitespace, \texttt{update} writes only if the file changed, and \texttt{qa} leaves. The invocation was executed on a two-line file and left both lines trimmed. The options \texttt{-es}, which selects silent Ex mode, \texttt{-u NONE}, which skips the startup file, and \texttt{-c}, which supplies a command to execute after loading, are the working set, and the option \texttt{-S} sources a file of commands. The commands \texttt{:argdo} and \texttt{:bufdo}, which execute a command in every file of the argument list or every buffer, and \texttt{:windo} for every window, apply a transformation across a set of files, and a typical use is a substitution followed by a write of each changed file. The \texttt{:update} command writes a file only if it has been modified, and combining it with a substitution that has the \texttt{e} flag gives a command that is safe to run over files that contain no match.
+
+This mode is also how the examples in this book were verified. A command stated in the text was executed in a headless instance on a small buffer and its output compared with the stated result, and the same technique can be used to build exercises that check themselves. Starting from a stated initial buffer and an expected final buffer, a script can load the buffer, apply a candidate sequence of keystrokes and compare the result, which is the machinery behind any automated assessment of an editing puzzle.

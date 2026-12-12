@@ -1,0 +1,9 @@
+usr-bin: N=1454 mean length=9.59 mean distinguishing length=6.49
+installed-package-names: N=1047 mean length=12.63 mean distinguishing length=7.89
+usr-bin-prefix-free: N=1200 mean length=9.97 mean distinguishing length=5.43
+usr-bin-prefix-free-lengthened: N=1200 mean length=38.97 mean distinguishing length=5.43
+prefix-free suffix invariance exact: True
+usr-bin-lengthened (all names): N=1454 mean length=38.59 mean distinguishing length=6.68
+subset 50: 200 draws, mean of means=3.35 sd=0.59 5%=2.52 95%=4.52
+subset 200: 200 draws, mean of means=4.44 sd=0.29 5%=4.01 95%=4.92
+subset 800: 200 draws, mean of means=5.76 sd=0.13 5%=5.55 95%=5.98

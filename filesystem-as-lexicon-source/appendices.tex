@@ -1,0 +1,120 @@
+\appendix
+
+\chapter{Verified Examples}
+
+The examples in the text were executed in a headless instance of Vim started without configuration, or in a shell, on a small input constructed for the purpose, and the principal claims are also checked by assertions that compare each result with an explicit expected value and report a pass or a failure. Interactive terminal behavior, including the suspension of a job and the appearance of the screen, was not exercised. The tests were run with Vim 9.1, GNU Bash 5.2.21, Python 3.13, latexmk 4.83 and LuaHBTeX 1.17 on Linux 6.18. The tables list what was observed. The recording of a macro by the editor's own recording command cannot be driven from inside a scripted session, so the macro examples set the register directly and then execute it with a count.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{4.8cm}>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+\textbf{Operation} & \textbf{Input} & \textbf{Observed result}\\
+\midrule
+\endhead
+Change word, move down, repeat & four-line rebase list & third line becomes a squash line with its identifier replaced\\
+Change word, move down and to line start, repeat & same list & lines two to four become squash lines\\
+Change word, move to first non-blank of next line, repeat & same list & lines two to four become squash lines\\
+Recorded sequence with a count of three & five lines & first three lines changed\\
+Recorded sequence with a count of one hundred & three lines & all three changed, stops at the end\\
+Repeat key after a character search & \texttt{a,b,c,d} & change repeated, motion not repeated\\
+Count then go-to-end & file of 20000 lines & cursor at line 15100\\
+Colon then number & same file & cursor at line 15100\\
+Number as start-up argument & same file & cursor at line 15100\\
+End and start of file commands & same file & lines 20000 and 1\\
+Change inside brackets & line with bracketed title & brackets kept, contents replaced\\
+Yank and put & two lines & line duplicated above\\
+Join & two lines & joined with one space\\
+Search, forward and backward, and repeats & line with three matches & each direction behaves as described\\
+Star and hash search & line with three words alike & forward and backward jumps, wrapping at the ends\\
+Delete matching and non-matching lines & mixed lines & whitespace-only lines removed, or only matching lines kept\\
+Read command output & empty buffer and a print command & output appended below the cursor\\
+Filter current line & line holding an echo command & line replaced by its output\\
+Filter range with sort & unsorted lines & sorted lines\\
+Report command & three-line file after a change & name, modified flag, line 3 of 3, 100 percent\\
+Reverse lines with global and move & four lines & order reversed\\
+Delete then put one character & \texttt{teh} & \texttt{the}\\
+Delete or change to end of line & one line & rest of the line removed\\
+Greedy bracket-removal substitution & \texttt{a[1] b [2] c} & \texttt{a c}\\
+Underscore and extension substitution & \texttt{my\_file\_name.mp3} & \texttt{my file name}\\
+Same substitution & \texttt{notes\_v1.2} & \texttt{notes v1}\\
+Restricted-extension substitution & \texttt{notes\_v1.2}, \texttt{Talk\_One.mp3}, \texttt{paper\_final.pdf} & \texttt{notes v1.2}, \texttt{Talk One}, \texttt{paper final}\\
+Delete all, then read master file at line 0 & any buffer & exactly the master contents\\
+\bottomrule
+\end{longtable}
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.8cm}>{\raggedright\arraybackslash}p{9.0cm}@{}}
+\toprule
+\textbf{Shell and system} & \textbf{Observed result}\\
+\midrule
+\endhead
+Signal listing & name for 20 is the stop signal, and the name for 148 resolves to the same signal\\
+Long listing by time, reversed, with hidden entries & the directory entries appear last, so the newest regular file precedes them, and a first version of the test that kept only the last three lines did not establish the order of the files\\
+Long listing by time, reversed, without hidden entries & oldest, middle and newest file in that order\\
+Find and delete by name ending & only marker files removed\\
+Follow a growing file & new lines appear as appended\\
+Vi option of the shell & vi editing mode turned on\\
+Copy output to a file & lines pass through and are logged, two lines in the test\\
+Guarded textual replacement & replaced when the pattern occurs once, assertion error when it occurs twice\\
+Clean command of the build tool & auxiliary, record, list and log files removed, source and output kept\\
+Wildcard copy after cleaning & only source and output copied\\
+Repeated start of Ex mode & one hundred launches in 0.35 seconds\\
+Edit-and-execute binding & bound to the vi-style command key in the line editor\\
+\bottomrule
+\end{longtable}
+
+\chapter{Vocabulary Families}
+
+The configurations studied contain 868 and 952 text replacements in two versions, with 53 and 51 key bindings. The distinct triggers number 851 and 936, of which 685 are shared, and 49 of the shared triggers have different replacements in the two versions. Seventeen and sixteen triggers are defined more than once within a version. The largest families by shared first word are the retrieval family beginning with \texttt{get} (55 and 62 members), the removal and normalization family beginning with \texttt{no} (49 and 41), the construction family beginning with \texttt{make} (17 and 11), a family of 33 and 34 entries introduced by a vertical bar for symbols, and a family of 26 entries in each version for superscripts and subscripts. The table lists entries that appear in the text, in terms of what they do and in which versions they occur. Entries whose replacements contain personal file names, addresses, credentials or free text are omitted.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{6.6cm}>{\raggedright\arraybackslash}p{3.2cm}@{}}
+\toprule
+\textbf{Trigger} & \textbf{Effect} & \textbf{Versions}\\
+\midrule
+\endhead
+\texttt{do ne} & push the current branch with force, the plain form in one version and the lease form in the other & both, differing\\
+\texttt{ls now} & long listing sorted by time, reversed, with human-readable sizes in one version & both, differing\\
+\texttt{bopit} & make a file executable with elevated rights & both\\
+\texttt{nozone} & delete marker files from another system & one version\\
+\texttt{no un} & underscores to spaces and trailing extension removed on the current line & one version\\
+\texttt{makex}, \texttt{makelatex} & build a document with the XeLaTeX engine through the build tool & both\\
+\bottomrule
+\end{longtable}
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{9.4cm}@{}}
+\toprule
+\textbf{Key} & \textbf{Effect}\\
+\midrule
+\endhead
+Control with \texttt{e} & types the command that opens the current directory in the Windows file browser, unconditionally\\
+Alt with \texttt{r}, Alt with \texttt{p} & open working scripts in a plain editor\\
+\texttt{F8} & reloads the script\\
+\bottomrule
+\end{longtable}
+
+\chapter{Method for the Prefix Measurements}
+
+For a set of names, the shortest unique prefix of a name is the shortest initial segment that is not an initial segment of any other name in the set, and a name that is itself a prefix of another is charged its full length. The measurement uses an explicit terminator that occurs in no name, so that a name which is a proper prefix of another is charged its full length plus one. It sorts the names and compares each name with its neighbours, since the longest shared prefix with any other name is attained at an adjacent name in sorted order. The mean distinguishing length is reported with the mean name length. The lists of executable names and package names were stored as fixtures, and random subsets were drawn 200 times at each size from the sorted list with a fixed seed. The results are in the tables.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{6.4cm}rrr@{}}
+\toprule
+\textbf{Set} & \textbf{Names} & \textbf{Mean length} & \textbf{Mean distinguishing length}\\
+\midrule
+\endhead
+Installed executables & 1454 & 9.59 & 6.49\\
+Installed package names & 1047 & 12.63 & 7.89\\
+Executables with no name a prefix of another & 1200 & 9.97 & 5.43\\
+The same, each with a 29-letter suffix & 1200 & 38.97 & 5.43\\
+All executables with a 29-letter suffix & 1454 & 38.59 & 6.68\\
+\bottomrule
+\end{longtable}
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.4cm}rrrr@{}}
+\toprule
+\textbf{Random subsets of executables} & \textbf{Mean} & \textbf{Std. dev.} & \textbf{5th percentile} & \textbf{95th percentile}\\
+\midrule
+\endhead
+50 names, 200 draws & 3.35 & 0.59 & 2.52 & 4.52\\
+200 names, 200 draws & 4.44 & 0.29 & 4.01 & 4.92\\
+800 names, 200 draws & 5.76 & 0.13 & 5.55 & 5.98\\
+\bottomrule
+\end{longtable}
+
+The combinatorial measure does not reproduce the behavior of Bash or Readline completion, which depends on configuration, case sensitivity and programmable completion rules, and a test through a pseudoterminal would be needed for that. The collections are program and package names and not project titles, and the cost of reaching a name through completion adds one key to the distinguishing length.

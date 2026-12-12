@@ -1,0 +1,422 @@
+\chapter{Alphabetical Command Reference}
+The recovered corpus contains 408 records on 408 cards. Entries are reproduced with their original abbreviation notation, in which the square brackets of an Ex command enclose the optional tail of its name, so that \texttt{:bd[elete]} may be typed as \texttt{:bd}, \texttt{:bdel} or \texttt{:bdelete}. A dagger marks a card whose transcription, or whose pairing of command and definition, was flagged as uncertain when the cards were photographed and transcribed. A double dagger marks a command that the Vim 9.1 build used for verification does not recognise. All remaining Ex commands were confirmed to exist in that build by querying the editor itself, which establishes existence and not the accuracy of each definition. Four commands appear on two cards each (\texttt{C}, \texttt{D}, \texttt{:wq} and the shifted backtick), and both cards are retained.
+
+\section{Normal-Mode Keys and Key Notation}
+\begin{longtable}{@{}r>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.50\textwidth}@{}}
+\toprule Card & Command & Meaning \\ \midrule \endhead
+400 & \texttt{""""} & Register specification \\
+118 & \texttt{\$} & End of current line \\
+131 & \texttt{\%} & Move to matching parenthesis, bracket, or brace \\
+406 & \texttt{*} & Shift 8 \\
+407 & \texttt{,} & Reverse t/T/f/F \\
+74 & \texttt{-} & Previous line (one right of 0) \\
+115 & \texttt{4x} & Delete four characters after cursor \\
+402 & \texttt{;} & Move down$^{\dagger}$ \\
+403 & \texttt{\textasciicircum{}} & Shift 6 \\
+103 & \texttt{\textasciigrave{}} & Go to mark (character) \\
+369 & \texttt{A} & Append at EOL \\
+173 & \texttt{a} & Insert after current character \\
+104 & \texttt{B} & Previous WORD \\
+109 & \texttt{C} & Change to EOL \\
+132 & \texttt{C} & Change the rest of the current line \\
+130 & \texttt{cc} & Change current line \\
+106 & \texttt{Ctrl + Shift + V (C-V)} & Paste into file, if in paste mode \\
+44 & \texttt{cw} & Change one word \\
+322 & \texttt{D} & Delete rest of current line \\
+380 & \texttt{D} & Delete to EOL \\
+321 & \texttt{d} & Delete \\
+408 & \texttt{Esc} & Normal mode \\
+75 & \texttt{G} & EOF / go to line \\
+116 & \texttt{h} & Move left \\
+381 & \texttt{i} & Insert mode \\
+108 & \texttt{J} & Join lines \\
+107 & \texttt{j} & Jump down \\
+396 & \texttt{M} & Screen middle \\
+100 & \texttt{N} & Previous (find) \\
+330 & \texttt{O} & Open above \\
+120 & \texttt{o} & Insert a line below the current line, then enter Insert mode \\
+73 & \texttt{S} & Subst line \\
+105 & \texttt{s} & Substitute character \\
+101 & \texttt{Shift + backtick} & \textasciitilde{} (tilde), toggle case \\
+401 & \texttt{Shift + backtick} & \textasciitilde{} (tilde) \\
+404 & \texttt{Shift + equals} & + (plus), next line \\
+331 & \texttt{Shift + minus} & \_ (soft BOL down); right pinky, semicolon finger, up and right one \\
+99 & \texttt{U} & Undo line \\
+98 & \texttt{u} & Undo (cmd)$^{\dagger}$ \\
+162 & \texttt{V} & Enter visual line mode (highlighting lines) \\
+112 & \texttt{v} & Visual mode \\
+1 & \texttt{X} & Delete character before the cursor \\
+102 & \texttt{x} & Delete character \\
+382 & \texttt{z} & Extra commands: zt top, zz centre, zb bottom \\
+405 & \texttt{\}} & Shift ] \\
+\bottomrule
+\end{longtable}
+\section{Ex Commands}
+\begin{longtable}{@{}r>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.50\textwidth}@{}}
+\toprule Card & Command & Meaning \\ \midrule \endhead
+124 & \texttt{:!} & Filter lines or execute an external command; repeat \\
+163 & \texttt{:\&} & Repeat last :substitute \\
+174 & \texttt{:<} & Shift lines one 'shiftwidth' left \\
+164 & \texttt{:=} & Print the cursor line number$^{\dagger}$ \\
+175 & \texttt{:>} & Shift lines one 'shiftwidth' right \\
+56 & \texttt{:@ ( :@@ )} & Execute contents of a register; repeat \\
+129 & \texttt{:abo[veleft]} & Make split window appear left or above \\
+14 & \texttt{:al[l]} & Open a window for each file in the argument list \\
+148 & \texttt{:am[enu]} & Enter new menu item for all modes \\
+149 & \texttt{:an[oremenu]} & Enter a new menu for all modes that will not be remapped \\
+23 & \texttt{:arga[dd]} & Add items to the argument list \\
+24 & \texttt{:argd[elete]} & Delete items from the argument list \\
+12 & \texttt{:argdo} & Do a command on all items in the argument list \\
+20 & \texttt{:arge[dit]} & Add item to the argument list and edit it \\
+45 & \texttt{:argg[lobal]} & Define the global argument list \\
+16 & \texttt{:argl[ocal]} & Define a local argument list \\
+19 & \texttt{:ar[gs]} & Print the argument list \\
+25 & \texttt{:argu[ment]} & Go to a specific file in the argument list \\
+48 & \texttt{:as[cii]} & Print ASCII value of character under the cursor \\
+200 & \texttt{:aug[roup]} & Select autocommand group to use \\
+182 & \texttt{:aun[menu]} & Remove menu for all modes \\
+146 & \texttt{:au[tocmd]} & Enter or show autocommands \\
+9 & \texttt{:bad[d]} & Add buffer to the buffer list \\
+10 & \texttt{:ba[ll]} & Open a window for each buffer in the buffer list \\
+7 & \texttt{:bd[elete]} & Remove a buffer from the buffer list \\
+184 & \texttt{:be[have]} & Set mouse and selection behaviour \\
+33 & \texttt{:bel[owright]} & Make split window appear right or bottom \\
+13 & \texttt{:bf[irst]} & Go to first buffer in the buffer list \\
+26 & \texttt{:bN[ext]} & Go to previous buffer in the buffer list \\
+29 & \texttt{:bo[tright]} & Make split window appear at bottom or far right \\
+119 & \texttt{:bp[revious]} & Go to previous buffer in the buffer list \\
+153 & \texttt{:brea[k]} & Break out of a while loop \\
+5 & \texttt{:bro[wse]} & Use file selection dialog \\
+11 & \texttt{:b[uffer]} & Go to specific buffer in the buffer list \\
+171 & \texttt{:buffers} & List all files in the buffer list \\
+35 & \texttt{:bun[load]} & Unload a specific buffer \\
+39 & \texttt{:bw[ipeout]} & Really delete a buffer \\
+376 & \texttt{:ca[bbrev]} & Like :abbreviate but for Command-line mode \\
+32 & \texttt{:cabc[lear]} & Clear all abbreviations for command-line mode \\
+378 & \texttt{:cad[dexpr]} & Add errors from expression \\
+377 & \texttt{:caddf[ile]} & Add error messages to current quickfix list \\
+128 & \texttt{:cex[pr]} & Read errors from expr and jump to first \\
+152 & \texttt{:c[hange]} & Replace a line or a series of lines \\
+197 & \texttt{:cN[ext]} & Go to previous error \\
+168 & \texttt{:cs[cope]} & Execute cscope command \\
+229 & \texttt{:cu[nmap]} & Like :unmap but for Command-line mode \\
+227 & \texttt{:cunme[nu]} & Remove menu for Command-line mode \\
+228 & \texttt{:cw[indow]} & Open or close quickfix window \\
+232 & \texttt{:delc[ommand]} & Delete user-defined command \\
+231 & \texttt{:delf[unction]} & Delete a user function \\
+225 & \texttt{:diffg[et]} & Remove differences in current buffer \\
+224 & \texttt{:diffo[ff]} & Switch off diff mode \\
+223 & \texttt{:diffp[atch]} & Apply a patch and show differences \\
+222 & \texttt{:diffs[plit]} & Show differences with another file \\
+220 & \texttt{:diffthis} & Make current window a diff window \\
+230 & \texttt{:dif[fupdate]} & Update diff buffers \\
+221 & \texttt{:dig[raphs]} & Show or enter digraphs \\
+219 & \texttt{:di[splay]} & Display registers \\
+218 & \texttt{:dj[ump]} & Jump to \#define \\
+217 & \texttt{:dl[ist]} & List \#defines \\
+215 & \texttt{:doautoa[ll]} & Apply autocommands for all loaded buffers \\
+216 & \texttt{:do[autocmd]} & Apply autocommands to current buffer \\
+214 & \texttt{:dr[op]} & Jump to window editing file or edit file in current window \\
+114 & \texttt{:dsp[lit]} & Split window and jump to define \\
+263 & \texttt{:ea[rlier]} & Go to older change, undo \\
+262 & \texttt{:ec[ho]} & Echoes result of expressions \\
+261 & \texttt{:echoe[rr]} & Like :echo, show like an error and use history \\
+260 & \texttt{:echoh[l]} & Set highlighting for echo commands \\
+259 & \texttt{:echom[sg]} & Same as :echo, put message in history \\
+258 & \texttt{:echon} & Same as :echo but without EOL \\
+264 & \texttt{:e[dit]} & Edit a file \\
+257 & \texttt{:el[se]} & Part of an :if command \\
+256 & \texttt{:elsei[f]} & Part of an :if command (elif) \\
+255 & \texttt{:em[enu]} & Execute a menu by name \\
+253 & \texttt{:endfo[r]} & End previous :for \\
+252 & \texttt{:endf[unction]} & End of a user function \\
+254 & \texttt{:en[dif]} & End previous :if \\
+251 & \texttt{:endt[ry]} & End previous :try \\
+249 & \texttt{:endw[hile]} & End previous :while \\
+250 & \texttt{:ene[w]} & Edit a new unnamed buffer \\
+248 & \texttt{:exe[cute]} & Execute result of expressions \\
+247 & \texttt{:exi[t]} & Same as :xit \\
+246 & \texttt{:exu[sage]} & Overview of Ex commands \\
+245 & \texttt{:f[ile]} & Show or set current file name \\
+244 & \texttt{:files} & List all files in buffer list \\
+243 & \texttt{:filet[ype]} & Switch file type detection on/off \\
+314 & \texttt{:fina[lly]} & Part of a :try command \\
+95 & \texttt{:fin[d]} & Find file in 'path' and edit it \\
+313 & \texttt{:fini[sh]} & Quit sourcing a Vim script \\
+315 & \texttt{:fir[st]} & Go to first file in argument list \\
+316 & \texttt{:fix[del]} & Set key code of Del \\
+317 & \texttt{:fo[ld]} & Create a fold \\
+318 & \texttt{:foldc[lose]} & Close folds \\
+67 & \texttt{:folddoc[losed]} & Execute command on lines in a closed fold \\
+66 & \texttt{:foldd[oopen]} & Execute command on lines not in a closed fold \\
+87 & \texttt{:foldo[pen]} & Open folds \\
+52 & \texttt{:g[lobal]} & Execute commands for matching lines \\
+49 & \texttt{:gr[ep]} & Run 'grepprg' and jump to first match \\
+50 & \texttt{:grepa[dd]} & Like :grep, but append to current list \\
+92 & \texttt{:gu[i] / :gv[im]} & Start the GUI \\
+93 & \texttt{:ha[rdcopy]} & Send text to the printer \\
+94 & \texttt{:h[elp]} & Open a help window \\
+186 & \texttt{:helpf[ind]} & Dialog to open a help window \\
+332 & \texttt{:helpg[rep]} & Like :grep but searches help files \\
+333 & \texttt{:helpt[ags]} & Generate help tags for a directory \\
+335 & \texttt{:hid[e]} & Hide current buffer for a command \\
+334 & \texttt{:hi[ghlight]} & Specify highlighting methods \\
+348 & \texttt{:his[tory]} & Print a history list \\
+337 & \texttt{:ia[bbrev]} & Like :abbrev but for Insert mode \\
+339 & \texttt{:iabc[lear]} & Like :abclear but for Insert mode \\
+345 & \texttt{:if} & Execute commands when condition met \\
+346 & \texttt{:ij[ump]} & Jump to definition of identifier \\
+344 & \texttt{:il[ist]} & List line where identifier matches \\
+340 & \texttt{:im[ap]} & Like :map but for Insert mode \\
+341 & \texttt{:imapc[lear]} & Like :mapclear but for Insert mode \\
+347 & \texttt{:ime[nu]} & Add menu for Insert mode \\
+343 & \texttt{:ino[remap]} & Like :noremap but for Insert mode \\
+342 & \texttt{:inoreme[nu]} & Like :noremenu but for Insert mode \\
+338 & \texttt{:i[nsert]} & Insert text \\
+350 & \texttt{:int[ro]} & Print the introductory message \\
+349 & \texttt{:is[earch]} & List one line where identifier matches \\
+353 & \texttt{:isp[lit]} & Split window and jump to definition of identifier \\
+351 & \texttt{:iuna[bbrev]} & Like :unabbrev but for Insert mode \\
+352 & \texttt{:iu[nmap]} & Like :unmap but for Insert mode \\
+355 & \texttt{:iunme[nu]} & Remove menu for Insert mode \\
+354 & \texttt{:j[oin]} & Join lines \\
+358 & \texttt{:ju[mps]} & Print the jump list \\
+356 & \texttt{:k} & Set a mark \\
+357 & \texttt{:keepa[lt]} & Following command keeps the alternate file \\
+359 & \texttt{:keepj[umps]} & Following command keeps jump list and marks \\
+70 & \texttt{:laddb[uffer]} & Add location from buffer \\
+267 & \texttt{:lb[uffer]} & Parse locations and jump to first location \\
+268 & \texttt{:lc[d]} & Change directory locally \\
+269 & \texttt{:lch[dir]} & Change directory locally (long) \\
+266 & \texttt{:lcl[ose]} & Close location window \\
+265 & \texttt{:lcs[cope]} & Like :cscope but uses location list \\
+226 & \texttt{:le[ft]} & Left align lines \\
+320 & \texttt{:lefta[bove]} & Make split window appear left or above \\
+389 & \texttt{:lex[pr]} & Read locations from expression and jump to first \\
+89 & \texttt{:lf[ile]} & Read file with locations and jump to first \\
+323 & \texttt{:lfir[st]} & Go to specified location, default first one \\
+312 & \texttt{:lgetb[uffer]} & Get locations from buffer \\
+72 & \texttt{:lgete[xpr]} & Get locations from expr \\
+51 & \texttt{:lgr[ep]} & Run 'grepprg' and jump to first match \\
+384 & \texttt{:lgrepa[dd]} & Like :grep but append to current list \\
+329 & \texttt{:lh[elpgrep]} & Like :helpgrep but uses location list \\
+336 & \texttt{:ll} & Go to a specific location \\
+375 & \texttt{:lla[st]} & Go to specified location, default last one \\
+383 & \texttt{:lli[st]} & List all locations \\
+395 & \texttt{:lmak[e]} & Execute external command makeprg and parse error messages \\
+371 & \texttt{:lm[ap]} & Like :map! but includes Lang-Arg mode \\
+111 & \texttt{:lmapc[lear]} & Like mapclear! but includes Lang-Arg mode \\
+391 & \texttt{:lnew[er]} & Go to newer location list \\
+388 & \texttt{:lne[xt]} & Go to next location \\
+390 & \texttt{:lnf[ile]} & Go to first location in next file \\
+360 & \texttt{:ln[oremap]} & Like :noremap! but includes Lang-Arg mode \\
+385 & \texttt{:loadk[eymap]} & Load following keymaps until EOF \\
+328 & \texttt{:lo[adview]} & Load view for current window from a file \\
+362 & \texttt{:loc[kmarks]} & Following command keeps marks where they are \\
+363 & \texttt{:lockv[ar]} & Lock variables \\
+372 & \texttt{:lol[der]} & Go to older location list \\
+366 & \texttt{:lope[n]} & Open location window \\
+300 & \texttt{:lpf[ile]} & Go to last location in previous file \\
+326 & \texttt{:lp[revious]} & Go to previous location \\
+361 & \texttt{:lr[ewind]} & Go to specified location, default first one \\
+370 & \texttt{:ls} & List all buffers \\
+392 & \texttt{:lt[ag]} & Jump to tag and add matching tags to location list \\
+368 & \texttt{:lua} & Execute Lua command \\
+373 & \texttt{:luad[o]} & Execute Lua command for each line \\
+387 & \texttt{:luaf[ile]} & Execute Lua script file \\
+393 & \texttt{:lu[nmap]} & Like :unmap! but includes Lang-Arg mode \\
+364 & \texttt{:lv[imgrep]} & Search for pattern in files \\
+367 & \texttt{:lvimgrepa[dd]} & Like :vimgrep but append to current list \\
+394 & \texttt{:lw[indow]} & Open or close location window \\
+374 & \texttt{:mak[e]} & Execute external command makeprg and parse error messages \\
+325 & \texttt{:map} & Show or enter a mapping \\
+58 & \texttt{:mapc[lear]} & Clear all mappings for Normal and Visual \\
+365 & \texttt{:ma[rk]} & Set a mark \\
+397 & \texttt{:marks} & List all marks \\
+386 & \texttt{:mat[ch]} & Define a match to highlight \\
+324 & \texttt{:me[nu]} & Enter a new menu item \\
+327 & \texttt{:menut[ranslate]} & Add a menu translation item \\
+399 & \texttt{:mes[sages]} & View previously displayed messages \\
+38 & \texttt{:mk[exrc]} & Write current mappings and settings to a file \\
+398 & \texttt{:mks[ession]} & Write session info to a file \\
+34 & \texttt{:mkv[imrc]} & Write view of current window to a file$^{\dagger}$ \\
+4 & \texttt{:mod[e]} & Show or change the screen mode \\
+379 & \texttt{:m[ove]} & Move lines \\
+205 & \texttt{:new} & Create a new empty window \\
+30 & \texttt{:N[ext]} & Go to previous file in the argument list \\
+206 & \texttt{:n[ext]} & Go to next file in argument list \\
+207 & \texttt{:nm[ap]} & Like :map but for Normal mode \\
+208 & \texttt{:nmapc[lear]} & Clear all mappings for Normal mode \\
+209 & \texttt{:nme[nu]} & Add menu for Normal mode \\
+211 & \texttt{:nn[oremap]} & Like :noremap but for Normal mode \\
+210 & \texttt{:nnoreme[nu]} & Like :noremenu but for Normal mode \\
+213 & \texttt{:noa[utocmd]} & Following command does not trigger autocommands \\
+18 & \texttt{:noh[lsearch]} & Suspend 'hlsearch' highlighting \\
+212 & \texttt{:no[remap]} & Enter a mapping that will not be remapped \\
+8 & \texttt{:norm[al]} & Execute Normal mode commands \\
+125 & \texttt{:nun[map]} & Like :unmap but for Normal mode \\
+126 & \texttt{:nunme[nu]} & Remove menu for Normal mode \\
+127 & \texttt{:ol[dfiles]} & List files that have marks in the viminfo file \\
+6 & \texttt{:on[ly]} & Close all windows except the current one \\
+202 & \texttt{:ono[remap]} & Like :noremap but for operator-pending mode \\
+203 & \texttt{:onoreme[nu]} & Like :noremenu but for operator-pending mode \\
+199 & \texttt{:o[pen]} & Start open mode (not implemented) \\
+37 & \texttt{:opt[ions]} & Open the options window \\
+151 & \texttt{:ou[nmap]} & Like :unmap but for operator-pending mode \\
+204 & \texttt{:ounme[nu]} & Remove menu for operator-pending mode \\
+201 & \texttt{:ow[nsyntax]} & Set new local syntax highlighting for this window \\
+155 & \texttt{:pc[lose]} & Close preview window \\
+158 & \texttt{:ped[it]} & Edit file in the preview window \\
+36 & \texttt{:pe[rl]} & Execute Perl command \\
+40 & \texttt{:perld[o]} & Execute Perl command for each line \\
+159 & \texttt{:po[p]} & Jump to older entry in tag stack \\
+156 & \texttt{:pop[up]} & Pop up a menu by name \\
+157 & \texttt{:pp[op]} & :pop in preview window \\
+15 & \texttt{:prev[ious]} & Go to previous file in argument list \\
+55 & \texttt{:profd[el]} & Stop profiling a function or script \\
+53 & \texttt{:prof[ile]} & Profiling functions and scripts \\
+54 & \texttt{:pro[mptfind]} & Open GUI dialog for searching \\
+42 & \texttt{:promptr[epl]} & Open GUI dialog for search/replace \\
+160 & \texttt{:ps[earch]} & Like :ijump but shows match in preview window \\
+161 & \texttt{:pt[ag]} & Show tag in preview window \\
+319 & \texttt{:ptj[ump]} & :tjump and show tag in preview window \\
+136 & \texttt{:ptN[ext]} & Like :tNext in preview window \\
+233 & \texttt{:pu[t]} & Insert contents of register in text \\
+234 & \texttt{:pw[d]} & Print current directory \\
+235 & \texttt{:py3} & Execute Python 3 command \\
+237 & \texttt{:py3f[ile]} & Execute a Python 3 script file \\
+239 & \texttt{:pyf[ile]} & Execute Python script file \\
+238 & \texttt{:py[thon]} & Execute a Python command \\
+236 & \texttt{:python3} & Same as :py3 \\
+183 & \texttt{:q!} & Close a file without saving \\
+241 & \texttt{:qa[ll]} & Quit Vim \\
+240 & \texttt{:q[uit]} & Quit current window (when one window, quit Vim) \\
+242 & \texttt{:r[ead]} & Read file into text \\
+311 & \texttt{:rec[over]} & Recover a file from a swap file \\
+310 & \texttt{:red[o]} & Redo one undone change \\
+96 & \texttt{:redr[aw]} & Force a redraw of the display \\
+97 & \texttt{:reg[isters]} & Display the contents of registers \\
+140 & \texttt{:sav newname} & Save file as 'newname', edit new file \\
+180 & \texttt{:sbm[odified]} & Split window and go to modified file in the buffer list \\
+176 & \texttt{:sbn[ext]} & Split window and go to next file in the buffer \\
+195 & \texttt{:sbp[revious]} & Split window and go to previous file in buffer list \\
+28 & \texttt{:sbr[ewind]} & Split window and go to first file in the buffer list \\
+143 & \texttt{:scripte[ncoding]} & Encoding used in sourced Vim script \\
+177 & \texttt{:scrip[tnames]} & List names of all sourced Vim scripts \\
+47 & \texttt{:scs[cope]} & Split window and execute cscope command \\
+134 & \texttt{:se[t]} & Show or set options \\
+139 & \texttt{:set nopaste} & Exit paste mode \\
+2 & \texttt{:setf[iletype]} & Set 'filetype', unless it was set already \\
+27 & \texttt{:setg[lobal]} & Show global values of options \\
+135 & \texttt{:setl[ocal]} & Show or set options locally \\
+144 & \texttt{:sf[ind]} & Split current window and edit file in 'path' \\
+137 & \texttt{:sfir[st]} & Split window and go to first file in the argument list \\
+165 & \texttt{:sh[ell]} & Escape to a shell \\
+22 & \texttt{:sig[n]} & Manipulate signs \\
+3 & \texttt{:sil[ent]} & Run a command silently \\
+21 & \texttt{:sim[alt]} & Win32 GUI, simulate Windows ALT key \\
+198 & \texttt{:sla[st]} & Split window and go to last file in argument list \\
+17 & \texttt{:sl[eep]} & Do nothing for a few seconds \\
+188 & \texttt{:sma[p]} & Like :map but for Select mode \\
+194 & \texttt{:sme[nu]} & Add menu for Select mode \\
+196 & \texttt{:sn[ext]} & Split window and go to next file in argument list \\
+145 & \texttt{:sno[magic]} & :substitute with 'nomagic' \\
+167 & \texttt{:snor[emap]} & Like :noremap but for Select mode \\
+138 & \texttt{:snoreme[nu]} & Like :noremenu but for Select mode \\
+191 & \texttt{:so[urce]} & Read Vim or Ex commands from a file \\
+41 & \texttt{:spelld[ump]} & Split window and fill with all correct words \\
+172 & \texttt{:spe[llgood]} & Add good word for spelling \\
+193 & \texttt{:spelli[nfo]} & Show info about loaded spell files \\
+46 & \texttt{:spellu[ndo]} & Remove good or bad word \\
+31 & \texttt{:spellw[rong]} & Add spelling mistake \\
+178 & \texttt{:sp[lit]} & Split current window \\
+154 & \texttt{:spr[evious]} & Split window and go to previous file in the argument list \\
+166 & \texttt{:sre[wind]} & Split window and go to the first file in the argument list \\
+181 & \texttt{:sta[g]} & Split window and jump to a tag \\
+150 & \texttt{:startr[eplace]} & Start Replace mode \\
+76 & \texttt{:stj[ump]} & Do :tjump and split window \\
+189 & \texttt{:sts[elect]} & Do :tselect and split window \\
+190 & \texttt{:sun[hide]} & Same as :unhide \\
+141 & \texttt{:sunm[ap]} & Like :unmap but for Select mode \\
+147 & \texttt{:sunme[nu]} & Remove menu for Select mode \\
+69 & \texttt{:sus[pend]} & Same as :stop \\
+91 & \texttt{:sv[iew]} & Split window and edit file read-only \\
+82 & \texttt{:sw[apname]} & Show the name of the current swap file \\
+81 & \texttt{:sy[ntax]} & Syntax highlighting \\
+64 & \texttt{:t} & Same as :copy \\
+86 & \texttt{:tab} & Create new tab when opening new window \\
+117 & \texttt{:tabe[dit]} & Edit a file in a new tab page \\
+113 & \texttt{:tabf[ind]} & Find file in 'path', edit it in a new tab page \\
+122 & \texttt{:tabl[ast]} & Go to last tab page \\
+68 & \texttt{:tabm[ove]} & Move tab page to other position \\
+60 & \texttt{:tabn[ext]} & Go to next tab page \\
+88 & \texttt{:tabp[revious]} & Go to previous tab page \\
+80 & \texttt{:tabr[ewind]} & Go to first tab page \\
+84 & \texttt{:tabs} & List the tab pages and what they contain \\
+110 & \texttt{:tc[l]} & Execute Tcl command \\
+61 & \texttt{:tcld[o]} & Execute Tcl command for each line \\
+121 & \texttt{:tclf[ile]} & Execute Tcl script file \\
+57 & \texttt{:te[aroff]} & Tear off a menu \\
+79 & \texttt{:tf[irst]} & Jump to first matching tag \\
+83 & \texttt{:th[row]} & Throw an exception \\
+123 & \texttt{:tm[enu]} & Define menu tooltip \\
+71 & \texttt{:tN[ext]} & Jump to previous matching tag \\
+65 & \texttt{:to[pleft]} & Make split window appear at top or far left \\
+142 & \texttt{:tp[revious]} & Jump to previous matching tag \\
+179 & \texttt{:tr[ewind]} & Jump to first matching tag \\
+63 & \texttt{:ts[elect]} & List matching tags and select one \\
+43 & \texttt{:una[bbreviate]} & Remove abbreviation \\
+78 & \texttt{:undoj[oin]} & Join next change with previous undo block \\
+85 & \texttt{:undol[ist]} & List leaves of the undo tree \\
+62 & \texttt{:unl[et]} & Delete variable \\
+77 & \texttt{:unlo[ckvar]} & Unlock variables \\
+133 & \texttt{:unme[nu]} & Remove menu \\
+90 & \texttt{:uns[ilent]} & Run a command not silently \\
+185 & \texttt{:up[date]} & Write buffer if modified \\
+297 & \texttt{:verb[ose]} & Execute command with verbose set \\
+292 & \texttt{:vert[ical]} & Make following command split vertically \\
+59 & \texttt{:v[global]} & Execute command for not matching lines \\
+296 & \texttt{:vie[w]} & Edit a file read-only \\
+306 & \texttt{:vim[grep]} & Search for pattern in files \\
+305 & \texttt{:vimgrepa[dd]} & Like :vimgrep but append to current list \\
+308 & \texttt{:vi[sual]} & Same as :edit but turns off Ex mode \\
+309 & \texttt{:vmapc[lear]} & Remove all mappings for Visual and Select mode \\
+307 & \texttt{:vme[nu]} & Add menu for Visual and Select mode \\
+295 & \texttt{:vne[w]} & Create a new empty window, vertically split \\
+287 & \texttt{:vn[oremap]} & Like :noremap but for Visual and Select mode \\
+288 & \texttt{:vnoreme[nu]} & Like :noremenu but for Visual and Select mode \\
+289 & \texttt{:vs[plit]} & Split current window vertically \\
+290 & \texttt{:vu[nmap]} & Like :unmap but for Visual and Select mode \\
+291 & \texttt{:vunme[nu]} & Remove menu for Visual and Select mode \\
+192 & \texttt{:w} & Save the current file \\
+271 & \texttt{:wa[ll]} & Write all changed buffers \\
+274 & \texttt{:wh[ile]} & Execute loop for as long as condition met \\
+272 & \texttt{:winc[md]} & Execute a window (CTRL-W) command \\
+282 & \texttt{:windo} & Execute command in each window \\
+276 & \texttt{:winp[os]} & Get or set window position \\
+273 & \texttt{:wi[nsize]} & Get or set window size (obsolete) \\
+270 & \texttt{:wN[ext]} & Write to a file and go to previous file in argument list \\
+284 & \texttt{:wn[ext]} & Write to a file and go to next file in argument list \\
+283 & \texttt{:wp[revious]} & Write to a file and go to previous file in argument list \\
+187 & \texttt{:wq} & Save current file and close it, exit Vim if no open files remain \\
+302 & \texttt{:wq} & Write to a file and quit window or Vim \\
+303 & \texttt{:wqa[ll]} & Write all changed buffers and quit Vim \\
+301 & \texttt{:w[rite]} & Write to a file \\
+304 & \texttt{:ws[verb]} & Pass the verb to Workshop over IPC$^{\ddagger}$ \\
+293 & \texttt{:wu[ndo]} & Write undo information to a file \\
+294 & \texttt{:wv[iminfo]} & Write to viminfo file \\
+169 & \texttt{:X} & Ask for encryption key \\
+170 & \texttt{:x} & Write any changes to the file and close it \\
+299 & \texttt{:x[it]} & Write if buffer changed and quit window or Vim \\
+286 & \texttt{:xm[ap]} & Like :map but for Visual mode \\
+285 & \texttt{:xmapc[lear]} & Remove all mappings for Visual mode \\
+280 & \texttt{:xme[nu]} & Add menu for Visual mode \\
+281 & \texttt{:xn[oremap]} & Like :noremap but for Visual mode \\
+277 & \texttt{:xnoreme[nu]} & Like :noremenu but for Visual mode \\
+278 & \texttt{:xu[nmap]} & Like :unmap but for Visual mode \\
+279 & \texttt{:xunme[nu]} & Remove menu for Visual mode \\
+275 & \texttt{:y[ank]} & Yank lines into a register \\
+298 & \texttt{:\textasciitilde{}} & Repeat last :substitute \\
+\bottomrule
+\end{longtable}
+\noindent\textbf{Notes on flagged cards.} Card 34 (\texttt{:mkv[imrc]}): Photos 8521/8523; lightly normalized; deck numbering provisional; command and definition appear mismatched on original card. Card 98 (\texttt{u}): Photos 8569/8570; lightly normalized; deck numbering provisional; parenthetical handwriting uncertain. Card 164 (\texttt{:=}): Photos 8573/8574; lightly normalized; deck numbering provisional; original definition retained, not verified. Card 402 (\texttt{;}): Front uncertain; meaning inconsistent with standard Vim semicolon. The pairing on card 34 is resolved by the editor itself: \texttt{:mkv[imrc]} writes mappings and settings to a startup file, whereas the definition recorded on the card, writing the view of the current window, belongs to \texttt{:mkvie[w]}. Card 164 records \texttt{:=} as printing the cursor line number, whereas without a range it prints the number of the last line and \texttt{:.=} prints the current line. Card 402 records the semicolon as moving down, which does not match any Normal-mode meaning of the key in Vim, where it repeats the latest \texttt{f}, \texttt{F}, \texttt{t} or \texttt{T} search in the same direction; the transcription is retained unchanged and the discrepancy is left unresolved.

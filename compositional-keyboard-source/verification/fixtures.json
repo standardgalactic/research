@@ -1,0 +1,433 @@
+[
+{
+"id": "F01",
+"chapter": "Operators, Counts and Composition",
+"note": "Count multiplication",
+"initial": "one two three four five six\n",
+"commands": [
+"1",
+"exe \"normal! wd2w\""
+],
+"expected": "one four five six\n"
+},
+{
+"id": "F02",
+"chapter": "Operators, Counts and Composition",
+"note": "Counted form equals single count",
+"initial": "a b c d e f g h\n",
+"commands": [
+"1",
+"exe \"normal! 3d2w\""
+],
+"expected": "g h\n"
+},
+{
+"id": "F03",
+"chapter": "Operators, Counts and Composition",
+"note": "Equivalent single count",
+"initial": "a b c d e f g h\n",
+"commands": [
+"1",
+"exe \"normal! d6w\""
+],
+"expected": "g h\n"
+},
+{
+"id": "F04",
+"chapter": "Operators, Counts and Composition",
+"note": "Text object from inside parentheses",
+"initial": "f(a, (b))\n",
+"commands": [
+"1",
+"exe \"normal! f(ci(X\\<Esc>\""
+],
+"expected": "f(X)\n"
+},
+{
+"id": "F05",
+"chapter": "Motions and Addressing",
+"note": "dw is exclusive",
+"initial": "abc def\n",
+"commands": [
+"1",
+"exe \"normal! dw\""
+],
+"expected": "def\n"
+},
+{
+"id": "F06",
+"chapter": "Motions and Addressing",
+"note": "de is inclusive",
+"initial": "abc def\n",
+"commands": [
+"1",
+"exe \"normal! de\""
+],
+"expected": " def\n"
+},
+{
+"id": "F07",
+"chapter": "Motions and Addressing",
+"note": "dj is linewise",
+"initial": "l1\nl2\nl3\nl4\n",
+"commands": [
+"1",
+"exe \"normal! dj\""
+],
+"expected": "l3\nl4\n"
+},
+{
+"id": "F08",
+"chapter": "Historical Foundations",
+"note": "3dd equals :.,+2d",
+"initial": "l1\nl2\nl3\nl4\n",
+"commands": [
+"2",
+"exe \"normal! 3dd\""
+],
+"expected": "l1\n"
+},
+{
+"id": "F09",
+"chapter": "Historical Foundations",
+"note": "Ex form of the same deletion",
+"initial": "l1\nl2\nl3\nl4\n",
+"commands": [
+"2",
+".,+2d"
+],
+"expected": "l1\n"
+},
+{
+"id": "F10",
+"chapter": "Historical Foundations",
+"note": "yyp equals :t.",
+"initial": "l1\nl2\nl3\n",
+"commands": [
+"2",
+"exe \"normal! yyp\""
+],
+"expected": "l1\nl2\nl2\nl3\n"
+},
+{
+"id": "F11",
+"chapter": "Historical Foundations",
+"note": "Ex copy",
+"initial": "l1\nl2\nl3\n",
+"commands": [
+"2",
+"t."
+],
+"expected": "l1\nl2\nl2\nl3\n"
+},
+{
+"id": "F12",
+"chapter": "Historical Foundations",
+"note": "ddggP equals :m0",
+"initial": "l1\nl2\nl3\n",
+"commands": [
+"3",
+"exe \"normal! ddggP\""
+],
+"expected": "l3\nl1\nl2\n"
+},
+{
+"id": "F13",
+"chapter": "Historical Foundations",
+"note": "Ex move",
+"initial": "l1\nl2\nl3\n",
+"commands": [
+"3",
+"m0"
+],
+"expected": "l3\nl1\nl2\n"
+},
+{
+"id": "F14",
+"chapter": "Historical Foundations",
+"note": "dG equals :.,$d",
+"initial": "l1\nl2\nl3\nl4\n",
+"commands": [
+"2",
+"exe \"normal! dG\""
+],
+"expected": "l1\n"
+},
+{
+"id": "F15",
+"chapter": "Historical Foundations",
+"note": "Ex delete to end",
+"initial": "l1\nl2\nl3\nl4\n",
+"commands": [
+"2",
+".,$d"
+],
+"expected": "l1\n"
+},
+{
+"id": "F16",
+"chapter": "Constrained Problem Solving",
+"note": "Register swap of two lines",
+"initial": "first\nsecond\n",
+"commands": [
+"1",
+"exe \"normal! ddp\""
+],
+"expected": "second\nfirst\n"
+},
+{
+"id": "F17",
+"chapter": "Constrained Problem Solving",
+"note": "Block append, six keys",
+"initial": "a\nbb\nccc\ndd\ne\n",
+"commands": [
+"1",
+"exe \"normal! \\<C-v>G$A;\\<Esc>\""
+],
+"expected": "a;\nbb;\nccc;\ndd;\ne;\n"
+},
+{
+"id": "F18",
+"chapter": "Constrained Problem Solving",
+"note": "Dot repetition, eleven keys",
+"initial": "a\nbb\nccc\ndd\ne\n",
+"commands": [
+"1",
+"exe \"normal! A;\\<Esc>j.j.j.j.\""
+],
+"expected": "a;\nbb;\nccc;\ndd;\ne;\n"
+},
+{
+"id": "F19",
+"chapter": "Constrained Problem Solving",
+"note": "Substitution, nine keys",
+"initial": "a\nbb\nccc\ndd\ne\n",
+"commands": [
+"%s/$/;/"
+],
+"expected": "a;\nbb;\nccc;\ndd;\ne;\n"
+},
+{
+"id": "F20",
+"chapter": "Registers and Undo",
+"note": "Substitutions in order give c",
+"initial": "a\n",
+"commands": [
+"%s/a/b/ge",
+"%s/b/c/ge"
+],
+"expected": "c\n"
+},
+{
+"id": "F21",
+"chapter": "Registers and Undo",
+"note": "Substitutions in reverse order give b",
+"initial": "a\n",
+"commands": [
+"%s/b/c/ge",
+"%s/a/b/ge"
+],
+"expected": "b\n"
+},
+{
+"id": "F22",
+"chapter": "Global Execution",
+"note": "Reversal",
+"initial": "1\n2\n3\n",
+"commands": [
+"g/^/m0"
+],
+"expected": "3\n2\n1\n"
+},
+{
+"id": "F23",
+"chapter": "Global Execution",
+"note": "Reversal twice as separate commands",
+"initial": "1\n2\n3\n",
+"commands": [
+"g/^/m0",
+"g/^/m0"
+],
+"expected": "1\n2\n3\n"
+},
+{
+"id": "F24",
+"chapter": "Global Execution",
+"note": "Complement deletion",
+"initial": "keep\ndrop1\nkeep2\ndrop3\n",
+"commands": [
+"v/keep/d"
+],
+"expected": "keep\nkeep2\n"
+},
+{
+"id": "F25",
+"chapter": "Global Execution",
+"note": "Remove empty lines",
+"initial": "a\n\nb\n\n\nc\n",
+"commands": [
+"g/^$/d"
+],
+"expected": "a\nb\nc\n"
+},
+{
+"id": "F26",
+"chapter": "Global Execution",
+"note": "Trailing whitespace removal",
+"initial": "x  \ny \n",
+"commands": [
+"%s/\\s\\+$//e"
+],
+"expected": "x\ny\n"
+},
+{
+"id": "F27",
+"chapter": "Global Execution",
+"note": "Trailing whitespace removal is idempotent",
+"initial": "x  \ny \n",
+"commands": [
+"%s/\\s\\+$//e",
+"%s/\\s\\+$//e"
+],
+"expected": "x\ny\n"
+},
+{
+"id": "F28",
+"chapter": "Global Execution",
+"note": "Sort unique",
+"initial": "b\na\nb\nb\n",
+"commands": [
+"%sort u"
+],
+"expected": "a\nb\n"
+},
+{
+"id": "F29",
+"chapter": "Global Execution",
+"note": "Prefix lines satisfying a predicate",
+"initial": "x\nTODO a\nTODO b\n",
+"commands": [
+"g/TODO/normal! I-"
+],
+"expected": "x\n-TODO a\n-TODO b\n"
+},
+{
+"id": "F30",
+"chapter": "Filters",
+"note": "Sort then remove adjacent duplicates in the shell",
+"initial": "b\na\nb\nb\n",
+"commands": [
+"%!sort | uniq"
+],
+"expected": "a\nb\n"
+},
+{
+"id": "F31",
+"chapter": "Filters",
+"note": "Undo restores buffer after a filter",
+"initial": "x\ny\nz\n",
+"commands": [
+"%!sort -r",
+"undo"
+],
+"expected": "x\ny\nz\n"
+},
+{
+"id": "F32",
+"chapter": "Macros",
+"note": "Recursive macro stops at the last line",
+"initial": "a\nb\nc\n",
+"commands": [
+"let @q=\"A;\\<Esc>j@q\"",
+"1",
+"normal @q"
+],
+"expected": "a;\nb;\nc;\n"
+},
+{
+"id": "F33",
+"chapter": "Macros",
+"note": "Global with normal and a register",
+"initial": "a\nb\nc\n",
+"commands": [
+"let @q=\"Ax\"",
+"g/./normal @q"
+],
+"expected": "ax\nbx\ncx\n"
+},
+{
+"id": "F34",
+"chapter": "Patterns",
+"note": "Copy language via backreference",
+"initial": "ab#ab\nab#ba\na#a\nb\n",
+"commands": [
+"v/^\\([ab]*\\)#\\1$/d"
+],
+"expected": "ab#ab\na#a\n"
+},
+{
+"id": "F35",
+"chapter": "Quickfix",
+"note": "cgetexpr parses file:line:col",
+"initial": "x\n",
+"commands": [
+"cgetexpr [\"a.tex:3:1: Undefined control sequence\",\"b.tex:9: Missing $ inserted\"]",
+"call setline(1, string([len(getqflist()), getqflist()[0].lnum, getqflist()[1].lnum]))"
+],
+"expected": "[2, 3, 9]\n"
+},
+{
+"id": "F36",
+"chapter": "Customization",
+"note": "Menus run in a terminal through emenu",
+"initial": "x\n",
+"commands": [
+"menu Test.Say :let g:v=7<CR>",
+"emenu Test.Say",
+"call setline(1, g:v)"
+],
+"expected": "7\n"
+},
+{
+"id": "F37",
+"chapter": "Puzzles",
+"note": "Swap adjacent letters, cursor on e, two keys",
+"initial": "teh\n",
+"commands": [
+"call cursor(1,2)",
+"exe \"normal! xp\""
+],
+"expected": "the\n"
+},
+{
+"id": "F38",
+"chapter": "Puzzles",
+"note": "Conditional substitution with global, twenty keys",
+"initial": "keep foo\ndrop foo\nkeep foo foo\n",
+"commands": [
+"g/keep/s/foo/bar/g"
+],
+"expected": "keep bar\ndrop foo\nkeep bar bar\n"
+},
+{
+"id": "F39",
+"chapter": "Puzzles",
+"note": "Quote a word with change and put, seven keys",
+"initial": "say hello now\n",
+"commands": [
+"call cursor(1,6)",
+"exe \"normal! ciw\\\"\\\"\\<Esc>P\""
+],
+"expected": "say \"hello\" now\n"
+},
+{
+"id": "F40",
+"chapter": "Puzzles",
+"note": "Collapse repeated lines with uniq, eight keys",
+"initial": "a\na\nb\nb\nb\nc\n",
+"commands": [
+"%!uniq"
+],
+"expected": "a\nb\nc\n"
+}
+]

@@ -1,0 +1,7 @@
+150/150  reversal matches Python reversed
+150/150  reversal twice is identity
+150/150  trim is idempotent
+150/150  sort u is idempotent
+150/150  sort u keeps the set of lines
+150/150  reversal preserves the multiset of lines
+noncommuting pair: 'c\n' versus 'b\n'

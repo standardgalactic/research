@@ -1,0 +1,57 @@
+\documentclass[11pt,letterpaper,openany]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,longtable,array}
+\usepackage{listings}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{setspace}
+\setstretch{1.08}
+\lstset{basicstyle=\ttfamily\small,columns=fullflexible,keepspaces=true,showstringspaces=false,frame=single,framerule=0.3pt,aboveskip=0.8em,belowskip=0.8em,xleftmargin=1em,xrightmargin=1em}
+\title{The Filesystem as Lexicon\\[0.6em]\large Names, Streams and the Command-Line Environment}
+\author{Flyxion\\Independent Researcher}
+\date{December 2026}
+
+\usepackage{needspace}
+\begin{document}
+\frontmatter
+\maketitle
+\thispagestyle{empty}
+\newpage
+\thispagestyle{empty}
+\begin{center}\textbf{Abstract}\end{center}
+\vspace{0.6em}
+\noindent
+Fluency in a command-line environment is usually described as speed, but speed is a symptom of a more specific condition, which is that the person has a large and well-organized map from names to things and a small set of operations that compose over them. The book examines the practices of one long-term practitioner in that light. Names for files are reached by their shortest unique prefix, so that the length of a name is nearly free, and a measurement on installed program and package names shows that a 29-letter suffix leaves the distinguishing length of every name exactly unchanged when no name is a prefix of another, and in a real collection of program names raises the mean length from 9.6 to 38.6 letters while raising the mean distinguishing length only from 6.5 to 6.7. Repetition is converted from a linear to a constant cost by the repeat key and by recorded sequences with counts, and a worked failure shows that the repeat key acts at the cursor and must be preceded by a deliberate placement. Navigation by address, the shifted forms of commands as inversions and widenings, the transplanting of output into documents, the thin boundary between editor, shell and multiplexer, and the pipelines for version control, publishing and long-running jobs are each treated as consequences of the same economy. A final part states the limits, including the hazard of credentials in text-based customization and a case in which a validity check passed a proposition that inverted its source. Selected editor and shell examples were executed in a headless instance of the editor or in a shell, with machine-checked assertions for the principal claims, and the results are tabulated; interactive terminal behavior was not exercised.
+
+\vspace{2em}
+\noindent\textbf{Keywords:} command line, prefix completion, modal editing, pipelines, text interfaces, procedural fluency
+\newpage
+\tableofcontents
+\mainmatter
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{appendices}
+
+\backmatter
+\begin{thebibliography}{99}
+\bibitem{anderson1982} Anderson, J. R. Acquisition of Cognitive Skill. \emph{Psychological Review} 89(4), 369--406, 1982.
+\bibitem{card1980} Card, S. K., Moran, T. P., and Newell, A. The Keystroke-Level Model for User Performance Time with Interactive Systems. \emph{Communications of the ACM} 23(7), 396--410, 1980.
+\bibitem{cepeda2006} Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., and Rohrer, D. Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis. \emph{Psychological Bulletin} 132(3), 354--380, 2006.
+\bibitem{gitdoc} Git Project. \emph{Git Reference Manual}. \texttt{https://git-scm.com/docs}.
+\bibitem{kernighan1984} Kernighan, B. W., and Pike, R. \emph{The UNIX Programming Environment}. Prentice-Hall, Englewood Cliffs, 1984.
+\bibitem{keyboard2026} Flyxion. \emph{The Compositional Keyboard: Modal Editing and Programmable Environments}. December 2026.
+\bibitem{mcilroy1978} McIlroy, M. D., Pinson, E. N., and Tague, B. A. UNIX Time-Sharing System: Foreword. \emph{Bell System Technical Journal} 57(6), 1899--1904, 1978.
+\bibitem{ritchie1974} Ritchie, D. M., and Thompson, K. The UNIX Time-Sharing System. \emph{Communications of the ACM} 17(7), 365--375, 1974.
+\bibitem{roediger2006} Roediger, H. L., and Karpicke, J. D. Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention. \emph{Psychological Science} 17(3), 249--255, 2006.
+\bibitem{young1974} Young, J. W. A First Order Approximation to the Optimum Checkpoint Interval. \emph{Communications of the ACM} 17(9), 530--531, 1974.
+\end{thebibliography}
+\end{document}

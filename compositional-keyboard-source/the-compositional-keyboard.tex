@@ -1,0 +1,74 @@
+\documentclass[11pt,letterpaper,openany]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,longtable,array}
+\usepackage{listings}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{setspace}
+\setstretch{1.08}
+\lstset{basicstyle=\ttfamily\small,columns=fullflexible,keepspaces=true,showstringspaces=false,frame=single,framerule=0.3pt,aboveskip=0.8em,belowskip=0.8em,xleftmargin=1em,xrightmargin=1em}
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection}{0.8em}{}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0pt}
+\setlength{\LTpre}{0.6em}
+\setlength{\LTpost}{0.6em}
+
+\title{The Compositional Keyboard\\[0.6em]\large Modal Editing and Programmable Environments}
+\author{Flyxion\\Independent Researcher}
+\date{December 2026}
+
+\usepackage{needspace}
+\begin{document}
+\frontmatter
+\maketitle
+\thispagestyle{empty}
+\newpage
+\thispagestyle{empty}
+\begin{center}\textbf{Abstract}\end{center}
+\vspace{0.6em}
+\noindent
+Modal editing in the vi tradition is usually taught as a catalogue of keystrokes, and a catalogue is the wrong object for a learner to hold. The editor is better described as a small grammar in which operators, motions, selectors, counts and registers combine, together with a line-oriented language of addresses, patterns and filters, and the apparent breadth of several hundred commands is largely the product of a few generative rules. The book develops that grammar from the physical layer of the keyboard, through the operators and the pattern language of Vim, to the surrounding environment of key remapping, shell line editing and terminal multiplexing, and it treats each layer as an instance of one principle, that a useful interface provides a means of constructing operations that were never individually taught. Mathematical structures are introduced where the editor exhibits them: gesture cost, finite-state control, the algebra of operators and counts, regular languages, predicates over documents, function composition in filters, stored procedures as data, shortest paths in editing puzzles, and the bijection between commands and their definitions. Every example was executed in a headless instance of the editor. A recovered collection of 408 handwritten command cards supplies the reference corpus, and its uncertain readings are preserved and marked.
+
+\vspace{2em}
+\noindent\textbf{Keywords:} modal editing, Vim, compositional interfaces, procedural fluency, keyboard ergonomics, terminal environments
+\newpage
+\tableofcontents
+\mainmatter
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{appendices}
+
+\backmatter
+\begin{thebibliography}{99}
+\bibitem{ahkdoc} AutoHotkey Foundation. \emph{AutoHotkey Documentation}. \texttt{https://www.autohotkey.com/docs/}.
+\bibitem{anderson1982} Anderson, J. R. Acquisition of Cognitive Skill. \emph{Psychological Review} 89(4), 369--406, 1982.
+\bibitem{card1980} Card, S. K., Moran, T. P., and Newell, A. The Keystroke-Level Model for User Performance Time with Interactive Systems. \emph{Communications of the ACM} 23(7), 396--410, 1980.
+\bibitem{cepeda2006} Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., and Rohrer, D. Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis. \emph{Psychological Bulletin} 132(3), 354--380, 2006.
+\bibitem{ebbinghaus1885} Ebbinghaus, H. \emph{Uber das Gedachtnis}. Duncker and Humblot, Leipzig, 1885.
+\bibitem{fitts1954} Fitts, P. M. The Information Capacity of the Human Motor System in Controlling the Amplitude of Movement. \emph{Journal of Experimental Psychology} 47(6), 381--391, 1954.
+\bibitem{hoare1969} Hoare, C. A. R. An Axiomatic Basis for Computer Programming. \emph{Communications of the ACM} 12(10), 576--580, 1969.
+\bibitem{hp2000} Hewlett-Packard Company. \emph{UNIX User's Handbook: vi}. 2000.
+\bibitem{joy1986} Joy, W. N., and Horton, M. An Introduction to Display Editing with Vi. In \emph{UNIX User's Supplementary Documents, 4.3 Berkeley Software Distribution}, University of California, Berkeley, 1986.
+\bibitem{kernighan1984} Kernighan, B. W., and Pike, R. \emph{The UNIX Programming Environment}. Prentice-Hall, Englewood Cliffs, 1984.
+\bibitem{kirsh1994} Kirsh, D., and Maglio, P. On Distinguishing Epistemic from Pragmatic Action. \emph{Cognitive Science} 18(4), 513--549, 1994.
+\bibitem{kleene1956} Kleene, S. C. Representation of Events in Nerve Nets and Finite Automata. In \emph{Automata Studies}, 3--41, Princeton University Press, 1956.
+\bibitem{leitner1972} Leitner, S. \emph{So lernt man lernen}. Herder, Freiburg, 1972.
+\bibitem{linder2012} Linder, D. \emph{VIM Adventures}. Browser game, 2012. \texttt{https://vim-adventures.com}.
+\bibitem{mikkelsen2017} Mikkelsen, M. \emph{Byobu Keybindings Cheat Sheet}. 2017. \texttt{https://cheatography.com/mikemikk/cheat-sheets/byobu-keybindings/}.
+\bibitem{muhlestein2025} Muhlestein, R. S. \emph{Terminal Velocity: Master the Fastest Human-Computer Interface}. Online book, version 0.0.1, 2025. \texttt{https://rwxrob.github.io/books/terminal-velocity}.
+\bibitem{nerode1958} Nerode, A. Linear Automaton Transformations. \emph{Proceedings of the American Mathematical Society} 9(4), 541--544, 1958.
+\bibitem{roediger2006} Roediger, H. L., and Karpicke, J. D. Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention. \emph{Psychological Science} 17(3), 249--255, 2006.
+\bibitem{shannon1948} Shannon, C. E. A Mathematical Theory of Communication. \emph{Bell System Technical Journal} 27, 379--423 and 623--656, 1948.
+\bibitem{thompson1968} Thompson, K. Programming Techniques: Regular Expression Search Algorithm. \emph{Communications of the ACM} 11(6), 419--422, 1968.
+\bibitem{vimdoc} Moolenaar, B. \emph{Vim Reference Documentation}. Distributed with Vim 9.1 and read with \texttt{:help}.
+\end{thebibliography}
+\end{document}

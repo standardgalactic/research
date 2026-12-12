@@ -1,0 +1,192 @@
+\part{The Grammar of vi}
+
+\chapter{Historical Foundations}
+
+The editor now called Vim descends from a line of programs that began with the line editors of the early Unix period. The editor \texttt{ed} addressed a file by line numbers and patterns and changed it by issuing short textual commands, and its successors \texttt{ex} and \texttt{vi} retained that command language while adding a screen on which the effect of each command was visible. The program \texttt{vi} was written by Bill Joy at the University of California, Berkeley, as the visual mode of \texttt{ex}, and the two names refer to one program in two interaction styles that can be exchanged at any moment: the command \texttt{:} enters the line-oriented language from the screen, and the command \texttt{Q} returns to it as a standing mode \cite{joy1986}. Vim, written by Bram Moolenaar and first released publicly in 1991, began as an imitation of \texttt{vi} for another platform and grew into a substantially larger program whose documentation describes it as an improved version \cite{vimdoc}.
+
+The significance of this lineage for a student is that the two interaction styles retain separate vocabularies with a shared core. The line-oriented language is a language of addresses and commands, in which a range of lines is named first and an action is named second, and it is the source of the substitution, global and filter commands that make up much of Part III. The screen-oriented language is a language of motions and operators, in which a place is named by moving to it and an action is named by a single letter that waits for that movement. The recovered cards divide almost exactly along this line, with most of the 408 records being commands of the first kind and a smaller number being keys of the second kind, and the proportion reflects how much of Vim's breadth lives in the line-oriented language.
+
+Historical handbooks written for commercial Unix systems at the end of the twentieth century document the behaviour of \texttt{vi} as it was commonly found in that period \cite{hp2000}. They remain useful because they describe a smaller and more stable core than the current editor, and because differences between that core and present behaviour mark the places where a command written long ago may fail on a modern installation, or where a modern command has no counterpart in older systems. Features such as text objects, the undo tree, multiple windows and the embedded scripting languages were later additions, and the corresponding sections of the book identify them as such.
+
+
+\section{Two Languages in One Program}
+
+The two interaction languages can be placed side by side on the same operations. The table gives five tasks, each in the screen-oriented language and in the line-oriented language.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Operation & Normal mode & Ex command \\
+\midrule
+Delete the current line & \texttt{dd} & \texttt{:d} \\
+Delete three lines from the current one & \texttt{3dd} & \texttt{:.,+2d} \\
+Copy the current line below itself & \texttt{yyp} & \texttt{:t.} \\
+Move the current line to the top & \texttt{ddggP} & \texttt{:m0} \\
+Delete through the end of the file & \texttt{dG} & \texttt{:.,\$d} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Each pair was executed and gives the same text. The equivalence concerns the resulting text under the stated initial conditions and not the cursor position, the register contents or the undo history, which differ between the two forms. The Ex forms leave the unnamed register untouched in the copy and move cases, whereas the Normal forms overwrite it, and the qualification is itself instructive, since it separates the effect on the document from the effect on the rest of the editor's state.
+
+\chapter{Modes and Transitions}
+
+A modal editor interprets the same key differently depending on which mode is active. The mode in which text is inserted, Insert mode, treats keys as characters. The mode in which the editor is normally at rest, Normal mode, treats keys as commands. Replace mode overwrites existing characters, Visual mode extends a selection that subsequent commands act upon, and Command-line mode collects a line of text, which begins with a colon, a slash or a question mark, until it is executed or abandoned. A further mode, operator-pending, exists briefly between an operator and the motion that completes it. The key that returns from any of these to Normal mode is Escape, and the recovered cards record it simply as the key that restores Normal mode.
+
+\section{Modal Control as a State Machine}
+
+Let $M$ be a set of editing modes and let $\Sigma$ be a set of input symbols. A simplified model of the modal control layer is a transition function
+\[
+\delta\colon M\times\Sigma\longrightarrow M,
+\]
+under which the pair of the current mode and the next key determines the mode that follows. The same physical input has different meaning in different states, as the following small table shows for four keys.
+
+\begin{center}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Key & Normal mode & Insert mode \\
+\midrule
+\texttt{h} & Move left & Insert the letter h \\
+\texttt{i} & Enter Insert mode & Insert the letter i \\
+\texttt{x} & Delete the character under the cursor & Insert the letter x \\
+\texttt{Esc} & Cancel any pending command & Return to Normal mode \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The model is a first example of state-dependent interpretation, and it explains the characteristic error of a beginner, which is to apply the meaning appropriate to one state while the editor is in another. It is not, however, a complete description of the editor. A finite automaton has no memory beyond its current state, whereas Vim carries buffers, registers, marks, counts, pending operators and an undo history, and these contribute computational state that the set $M$ does not capture. The finite-state model describes the control layer only, and a full account would pair it with a store, so that each transition also reads or writes the store. The distinction between the modal layer and the data it controls reappears in the treatment of registers and macros.
+
+The simplified function above also cannot represent a pending command prefix. The interpretation of a key that follows \texttt{g}, \texttt{z}, \texttt{"} or an operator depends on more than the named mode, since after \texttt{g} the key \texttt{u} lowercases and after \texttt{z} it means something else. A more accurate model separates a control state $Q$, which includes the mode and any pending prefix together with its count, from a store $S$ of buffers, registers, marks and history, and takes a transition to be a partial function
+\[
+\delta\colon Q\times S\times\Sigma\rightharpoonup Q\times S,
+\]
+partial because some inputs are errors that leave the state unchanged. The control layer alone is a finite automaton, but the pair is not, and the later discussions of macros and command interpretation assume this fuller form.
+
+\chapter{Motions and Addressing}\label{ch:motions}
+
+A motion names a place in the text by describing how to reach it from the cursor. The simplest motions move by one character, \texttt{h} and \texttt{l}, or by one line, \texttt{j} and \texttt{k}. Words are the next unit, with \texttt{w} moving to the start of the next word, \texttt{b} to the start of the previous word and \texttt{e} to the end of the current or next word. A word in this sense is a run of letters, digits and underscores or a run of other non-blank characters, and the capital letters \texttt{W}, \texttt{B} and \texttt{E} use a coarser definition in which a word is any run of non-blank characters. The cards record the capital form \texttt{B} as moving to the previous coarse word and \texttt{G} as moving to a line or to the end of the file.
+
+Within a line, \texttt{0} moves to the first column, \texttt{\textasciicircum{}} to the first non-blank character, and \texttt{\$} to the last character. The key \texttt{-} moves to the first non-blank character of the previous line and \texttt{+} to that of the next line, while \texttt{\_}, which the cards record as the shifted minus key, moves to the first non-blank character of the current line and, with a count, down by one fewer lines than the count. The percent sign jumps to the matching parenthesis, bracket or brace, \texttt{*} searches forward for the identifier under the cursor, and \texttt{n} and \texttt{N} repeat the latest search in the same and opposite directions. The key \texttt{M} moves to the middle line of the screen, with \texttt{H} and \texttt{L} for the top and bottom, and the \texttt{z} family, of which the cards record \texttt{zt}, \texttt{zz} and \texttt{zb}, scrolls the window so that the current line lies at the top, the centre or the bottom. Searches within a line are made with \texttt{f} and \texttt{t}, which move to or just before the next occurrence of a character, and their backward forms \texttt{F} and \texttt{T}, with the comma reversing the direction of the most recent such search and the semicolon repeating it.
+
+Every motion is also an address in the line-oriented language, where a range is written before the command. The symbols \texttt{.} and \texttt{\$} name the current and last lines, the percent sign names the whole file, a quoted mark such as \texttt{'a} names a marked line, and a pattern between slashes names the next line that matches. Offsets may be added, and the range \texttt{2,3} followed by a command acts on the second and third lines. The identity of the two systems is not exact, since motions that move within a line have no counterpart among addresses, but the correspondence is close enough that skill with one transfers to the other.
+
+
+\section{Characterwise, Linewise, Inclusive and Exclusive}
+
+A motion has a type, and the type decides what an operator does with it. A characterwise motion spans a range of characters, and it is either exclusive, in which case the character at the destination is not included, or inclusive, in which case it is. A linewise motion spans whole lines regardless of columns. The motion \texttt{w} is exclusive, so that \texttt{dw} on \texttt{abc def} leaves \texttt{def}, whereas \texttt{e} is inclusive, so that \texttt{de} leaves a leading space and then \texttt{def}. The motion \texttt{j} is linewise, so that \texttt{dj} removes the current line and the next whole line. Both outcomes were executed. The type of a motion can be overridden by following the operator with \texttt{v}, \texttt{V} or Control-V, which force characterwise, linewise and blockwise treatment respectively. The distinction matters in practice because a solution that appears reasonable can fail only because the range it selects is not of the type that the following command requires, for example when a put command places linewise text on its own line while characterwise text is placed inside the current one.
+
+\chapter{Operators, Counts and Composition}
+
+An operator is a command that waits for a motion and then acts on the text that the motion spans. The deletion operator is \texttt{d}, the change operator is \texttt{c}, which deletes and enters Insert mode, and the yank operator is \texttt{y}, which copies without deleting. The shift operators \texttt{>} and \texttt{<}, the filter operator \texttt{!}, the case operators \texttt{gu}, \texttt{gU} and \texttt{g\textasciitilde{}}, and the formatting operator \texttt{gq} complete the family. Doubling an operator applies it to the current line, so that \texttt{dd}, \texttt{cc} and \texttt{yy} act on whole lines, and a capital letter often acts from the cursor to the end of the line, so that \texttt{D} deletes and \texttt{C} changes the remainder of the current line. These are the abbreviations recorded on the cards for the same commands written longhand as \texttt{d\$} and \texttt{c\$}.
+
+Vim extends the original pairing of operators with motions by adding text objects, which name regions in terms of structure and not distance. The object \texttt{iw} is the inner word, \texttt{aw} is a word with its surrounding space, \texttt{ip} and \texttt{ap} are the inner and surrounding paragraph, and the objects \texttt{i(}, \texttt{a(}, \texttt{i"} and \texttt{a"} select the interior or the whole of a parenthesized or quoted region. An operator followed by a text object acts on the region regardless of where within it the cursor happens to lie, so that \texttt{ci(} replaces the contents of the nearest enclosing parentheses from any position inside them. Text objects are an addition of Vim to the original editor and have no counterpart in the historical handbooks.
+
+One exception to the pure composition of operators and motions must be learned explicitly. The command \texttt{cw}, which the cards record as changing one word, behaves as \texttt{ce} when the cursor is on a non-blank character, so that it changes to the end of the word and not through the following space. Exceptions of this kind are rare, but they show that the grammar is an abstraction over an implementation and not a specification of it.
+
+\section{The Algebra of Operators and Motions}
+
+Let $O$ be a set of operators and $S$ a set of selectors, which include both motions and text objects. Every operator in the table below may be paired with every selector shown, giving twelve commands.
+
+\begin{center}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Operator & \texttt{w} & \texttt{\$} & \texttt{iw} & \texttt{ap} \\
+\midrule
+\texttt{d} & \texttt{dw} & \texttt{d\$} & \texttt{diw} & \texttt{dap} \\
+\texttt{c} & \texttt{cw} & \texttt{c\$} & \texttt{ciw} & \texttt{cap} \\
+\texttt{y} & \texttt{yw} & \texttt{y\$} & \texttt{yiw} & \texttt{yap} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+If there are $m$ operators and $n$ compatible selectors, the number of potential commands is $N=mn$. Adding a single new operator contributes $n$ new commands without any further definition, and adding a single new selector contributes $m$. A finer account separates the two roles. Given an editor state $s$, a selector $R$ determines a region $R(s)$, and an operator $O$ transforms the state with respect to that region,
+\[
+s'=O\bigl(s,R(s)\bigr).
+\]
+Selection and transformation are then independent functions that compose, a rudimentary form of typed functional composition in which the type of a selector is a region and the type of an operator is a function from a state and a region to a state. The abstraction is useful and not complete. Not every syntactically possible pairing is semantically admissible, so the available combinations are better described by a relation $\mathcal{A}\subseteq O\times S$ of admissible pairs, and their number is
+\[
+N=|\mathcal{A}|\le|O|\,|S|,
+\]
+with the product formula recovered when every operator is compatible with every selector. Context-sensitive rules such as the behaviour of \texttt{cw}, and restrictions on which selectors are valid in which modes, are what separate $\mathcal{A}$ from the full product. The distinction is between grammatical productivity, in which a small grammar generates many admissible operations, and unrestricted proliferation, in which arbitrary strings of symbols are produced.
+
+\emph{Exercise.} Construct the twelve commands in the table on a paragraph of sample text and predict in advance the text that each will leave. Then find one pairing among those listed whose result differs from the prediction that the product structure would give.
+
+\section{Quantification and Multiplicative Counts}
+
+A numerical prefix repeats a command, and counts compose. The command \texttt{3d2w} deletes across six words, because the count given to the operator and the count given to the motion multiply, so that $3\cdot 2=6$ and the command is equivalent to \texttt{d6w}. For an elementary repeatable transformation $T$, iteration may be written
+\[
+T^{n}=\underbrace{T\circ T\circ\cdots\circ T}_{n},
+\]
+and under suitable conditions the iterates obey $T^{m}\circ T^{n}=T^{m+n}$ and $(T^{m})^{n}=T^{mn}$. These are the laws of exponents for a monoid generated by a single element, and they are encountered here in a form that the reader can execute at once.
+
+The correspondence has limits that a careful reader must respect. A counted Vim command is not in every case equivalent to repeating the uncounted command. Register contents, undo boundaries, cursor placement and the semantics of counts for particular commands can differ, and a counted command is recorded as a single change in the undo history where repeated invocations are recorded separately. The algebra describes the effect on the text and omits these side conditions, and the divergence is a reminder that the model concerns text and not the whole editor.
+
+\emph{Exercise.} Compare the result of \texttt{3d2w}, \texttt{d6w} and six repetitions of \texttt{dw} on the same line, then compare the contents of the unnamed register and the number of presses of \texttt{u} needed to restore the line in each case.
+
+\chapter{Registers, Marks, Jumps, Repetition and Undo}
+
+Text that is deleted or yanked is stored in a register. The unnamed register holds the most recent deletion or yank, and a family of named registers, selected by prefixing a command with a quotation mark and a letter, retains text under the user's control. The sequence \texttt{"ayy} yanks the current line into register \texttt{a}, and the sequence \texttt{"Ayy} appends to it. Numbered registers hold the most recent yank and a history of recent deletions, a black-hole register discards text without disturbing the others, and further registers hold the name of the current file, the last command line and the last search pattern. The cards record the register specifier as the quotation mark, and the commands \texttt{:reg[isters]} and \texttt{:di[splay]} list the contents.
+
+Marks name positions. The command \texttt{ma} sets mark \texttt{a} at the cursor, the backtick followed by the letter returns to the exact position, and the apostrophe followed by the letter returns to the line. The list of positions visited by large movements is the jump list, which can be traversed backward and forward, and the cards record the commands that list marks and jumps. The dot command repeats the last change, which makes any editing action that was performed once available as a single key thereafter, and it is the simplest case of the more general repetition facilities of Part III.
+
+Undo is bound to \texttt{u}, redo to Control-R, and the capital \texttt{U} restores the line to its state before the most recent sequence of changes made on it. Vim retains undo history as a tree and not as a line, so that changes undone and then followed by new changes remain reachable, and the commands \texttt{:ea[rlier]}, \texttt{:undol[ist]} and \texttt{:undoj[oin]} on the cards operate on that structure. Chapter~\ref{ch:recovery} returns to persistent undo and recovery.
+
+
+Vim keeps several different kinds of memory, and they are different architectures for retaining and recovering information. Registers retain text and recorded instructions. Marks retain named positions. The jump list retains a history of navigation, and the change list retains the locations of previous modifications, reached with \texttt{g;} and \texttt{g,}. The undo tree retains historical states of the document together with the changes that connect them. The command history and the search history retain previously issued instructions and patterns. Each answers a different question about the past, and recovering information from the wrong one is a common source of frustration.
+
+The undo tree repays closer study, since it is a rooted tree whose nodes are document states and whose edges are changes. Undoing a change and then making a different one creates a new branch and does not destroy the old, so that every state ever reached remains an ancestor or a relative of the present one. Moving to a state is not the same as executing an inverse operation. Stepping along the chronological order of states, with \texttt{g-} and \texttt{g+} or \texttt{:earlier} and \texttt{:later}, visits branches that \texttt{u} and Control-R, which follow ancestry only, can never reach, and the choice between the two is the choice between navigating the tree and navigating its history.
+
+\section{Noncommutativity and the Algebra of Editing}
+
+Editing operations do not commute in general. Consider two substitutions applied to a buffer that contains the single letter \texttt{a}:
+\begin{lstlisting}
+:%s/a/b/ge
+:%s/b/c/ge
+\end{lstlisting}
+Applied in this order they produce \texttt{c}. Applied in the reverse order, the first command finds nothing to replace and the second then produces \texttt{b}. Writing $T_1$ and $T_2$ for the two transformations,
+\[
+T_2\circ T_1\neq T_1\circ T_2,
+\]
+and the order of a sequence of transformations is part of its meaning. The flag \texttt{e} in these examples suppresses the error that a failed substitution would otherwise raise, and the suppression matters, since an error in a sequence joined by the bar character abandons the remainder of the sequence.
+
+Several other algebraic properties are visible in ordinary editing. The identity transformation changes nothing. Removing trailing whitespace is idempotent, since a second application finds nothing further to remove. Reversing the order of lines is an involution, since two applications restore the original. Deleting text without retaining history is irreversible in the sense that no function of the resulting buffer alone recovers the original. Sequential composition of transformations is associative, so that a long sequence may be grouped arbitrarily when it is converted into a single mapping or macro. The distinction between an operation that is mathematically invertible and an editor that has retained enough information to invert it leads directly to the undo tree, which exists because many useful operations are not invertible from their results.
+
+\chapter{Editing as Constrained Problem Solving}
+
+A command reference describes what each command does, and it says nothing about which command is best for a given task. That question has a definite answer only when the task is stated exactly and the available commands are fixed, and puzzle games that restrict the player to a set of commands and a budget of keystrokes supply those conditions. The browser game \emph{VIM Adventures}, designed by Doron Linder in 2012, introduces commands progressively, so that the player begins with movement by single characters and acquires words, searches, operators, registers and text objects in turn, and each acquisition is followed immediately by problems that reward its use \cite{linder2012}. Public walkthroughs of the game record keystroke budgets for its puzzles and acknowledge that the recorded solutions are not necessarily optimal, which converts each puzzle from a task with one answer into a problem with a measurable cost that a reader may try to beat. The exercises in this book follow the same method, and the puzzles that appear in it are original and were executed in Vim to establish the stated costs.
+
+\section{Editing as a Shortest-Path Problem}
+
+An editing puzzle can be stated as a search problem. Let $S$ be the set of editor states, each consisting of a buffer, a cursor position, register contents and a mode, and let $E\subseteq S\times S$ be the set of transitions that single commands produce, so that $G=(S,E)$ is a directed graph. Given an initial state $s_0$, a predicate $P$ describing the target condition, and a vocabulary $A$ of available commands, the task is to find a sequence $\pi=(a_1,\ldots,a_n)$ with $a_i\in A$ such that
+\[
+P\bigl(a_n\circ\cdots\circ a_1(s_0)\bigr)
+\]
+holds, while minimizing
+\[
+C(\pi)=\sum_{i=1}^{n}c(a_i).
+\]
+When $c$ counts keystrokes this is a shortest-path problem. When $c$ is the gesture cost of the first part, the cost of a command depends on the command that preceded it through the transition term $d$, and an ordinary edge-weighted graph suffices only after the state is augmented to remember the previous gesture,
+\[
+\widetilde{S}=S\times(G\cup\{\bot\}),\qquad w=c(g)+d(g_{\mathrm{prev}},g),
+\]
+where $\bot$ marks the absence of a previous gesture. The augmented graph is larger, and it connects the cost function of the first chapter with the search problem of this one. The graph is far too large to search exhaustively, and the practical editor performs a heuristic search guided by the structure of the commands.
+
+A convention for counting is needed before any cost is stated. In this book a keystroke is one input symbol, so that a shifted character such as \texttt{\$} counts once, a named key such as Escape or Enter counts once, and a chord such as Control with \texttt{v} counts once. Other conventions, such as counting physical key depressions or chords, give different totals, and a stated cost is meaningful only relative to its convention. A first puzzle uses counts and motions. Given the line \texttt{one two three four five six} with the cursor on the first character, produce \texttt{one four five six}. The sequence \texttt{wd2w}, four keystrokes, moves to the second word and deletes two words, and it was verified to produce the target. A second puzzle exercises a register. Given two lines in the wrong order with the cursor on the first, interchange them. The sequence \texttt{ddp}, three keystrokes, deletes the first line into the unnamed register and puts it after the second, and it was verified to interchange them. A third puzzle is a family. Given five lines of unequal length, append a semicolon to every line. Successive solutions use the dot command, a recorded macro, a substitution and a block selection. The sequence \texttt{A;<Esc>j.j.j.j.} costs eleven keystrokes, and the substitution \texttt{:\%s/\$/;/<CR>} costs nine, while the sequence \texttt{<C-v>G\$A;<Esc>}, which selects a block down to the last line, extends it to the end of every line and appends, costs six and was verified to produce the target. The ranking among these depends on the vocabulary that the solver has acquired, and a solver who has not met the block selection has no access to the cheapest path. Executing a solution establishes an upper bound on the minimum cost and not the minimum itself, since a verified six-keystroke solution does not exclude a five-keystroke one. A reported cost is therefore labelled an upper bound unless optimality has been established.
+
+\emph{Exercise.} Produce a solution to the third puzzle that is shorter than six keystrokes, or establish that none exists under the assumption that each key counts once. A reader who finds a shorter path has discovered a gap in the argument above.
+
+\section{Monotone Acquisition of Vocabulary}
+
+Let $A_1\subseteq A_2\subseteq\cdots\subseteq A_n$ denote successive stages of command acquisition and let $C^{*}(A)$ be the minimum attainable cost of a fixed puzzle when the vocabulary is $A$. Since every solution available under $A_i$ remains available under $A_{i+1}$,
+\[
+C^{*}(A_{i+1})\le C^{*}(A_i).
+\]
+The inequality is weak, and what it conceals is the interesting part. A new command does not merely add an alternative. It may shorten a path that was already known, make a previously unreachable state reachable, or combine with earlier commands to yield an entirely new family of operations, as the block selection above combines with an end-of-line motion. The inequality also reverses if earlier commands are removed. A game that withdraws previously acquired motions at a late stage forces the player to rebuild a navigational capability from a reduced vocabulary, which is a controlled demonstration of functional degeneracy, the existence of several distinct procedures for one result, and of the cost of recovering from loss.
+
+\section{Registers as Addressable Storage}
+
+A register is more than a clipboard. Let $\mathcal{N}$ be the set of register names. The state of the registers is a function
+\[
+R\colon\mathcal{N}\longrightarrow\Sigma^{*}
+\]
+from names to strings, and writing to the lower-case register \texttt{a} replaces its contents while writing to the upper-case register \texttt{A} appends, so that in a simplified model $R(a)\leftarrow R(a)\cdot x$. The model supports puzzles that require retaining fragments of text, assembling a new string by repeated appends, and recalling earlier deletions from the numbered registers. It omits the fact that Vim records for each register whether its contents are characterwise, linewise or blockwise, which determines how the text is placed when it is put, and a complete model would store a pair consisting of a string and a type. Registers are an introduction to assignment, concatenation and persistent intermediate state, and they are the first place at which the editor acquires a memory that the person can address by name.

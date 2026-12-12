@@ -1,0 +1,42 @@
+VIM - Vi IMproved 9.1 (2024 Jan 02, compiled Aug 24 2026 22:13:04)
+PASS F01  Count multiplication
+PASS F02  Counted form equals single count
+PASS F03  Equivalent single count
+PASS F04  Text object from inside parentheses
+PASS F05  dw is exclusive
+PASS F06  de is inclusive
+PASS F07  dj is linewise
+PASS F08  3dd equals :.,+2d
+PASS F09  Ex form of the same deletion
+PASS F10  yyp equals :t.
+PASS F11  Ex copy
+PASS F12  ddggP equals :m0
+PASS F13  Ex move
+PASS F14  dG equals :.,$d
+PASS F15  Ex delete to end
+PASS F16  Register swap of two lines
+PASS F17  Block append, six keys
+PASS F18  Dot repetition, eleven keys
+PASS F19  Substitution, nine keys
+PASS F20  Substitutions in order give c
+PASS F21  Substitutions in reverse order give b
+PASS F22  Reversal
+PASS F23  Reversal twice as separate commands
+PASS F24  Complement deletion
+PASS F25  Remove empty lines
+PASS F26  Trailing whitespace removal
+PASS F27  Trailing whitespace removal is idempotent
+PASS F28  Sort unique
+PASS F29  Prefix lines satisfying a predicate
+PASS F30  Sort then remove adjacent duplicates in the shell
+PASS F31  Undo restores buffer after a filter
+PASS F32  Recursive macro stops at the last line
+PASS F33  Global with normal and a register
+PASS F34  Copy language via backreference
+PASS F35  cgetexpr parses file:line:col
+PASS F36  Menus run in a terminal through emenu
+PASS F37  Swap adjacent letters, cursor on e, two keys
+PASS F38  Conditional substitution with global, twenty keys
+PASS F39  Quote a word with change and put, seven keys
+PASS F40  Collapse repeated lines with uniq, eight keys
+40/40 passed
