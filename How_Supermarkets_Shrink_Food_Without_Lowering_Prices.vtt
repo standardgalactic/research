@@ -1,0 +1,6992 @@
+WEBVTT
+
+00:00.000 --> 00:01.640
+So picture your last grocery run.
+
+00:01.920 --> 00:02.440
+Okay, yeah.
+
+00:02.740 --> 00:03.900
+You know, you walked down the aisle,
+
+00:04.400 --> 00:06.440
+you grabbed your usual staples like the bread,
+
+00:06.580 --> 00:07.660
+the soda, the cheese,
+
+00:07.860 --> 00:10.240
+and you paid the exact same shelf price
+
+00:10.240 --> 00:12.020
+that you paid a year ago.
+
+00:12.340 --> 00:14.180
+Right, the price tag didn't change at all.
+
+00:14.340 --> 00:14.700
+Exactly.
+
+00:15.280 --> 00:16.480
+But you walked out to your car,
+
+00:16.600 --> 00:17.320
+you looked at your bags,
+
+00:17.360 --> 00:18.640
+and you just felt this nagging,
+
+00:19.140 --> 00:21.920
+almost invisible sense that you were somehow poorer.
+
+00:22.460 --> 00:24.780
+I mean, I think everyone has been feeling that lately.
+
+00:25.080 --> 00:25.300
+Yeah.
+
+00:26.120 --> 00:27.780
+Today we are doing a deep dive
+
+00:27.780 --> 00:31.300
+into a December 2026 paper by independent researcher Flyxion
+
+00:31.300 --> 00:33.400
+that basically proves you aren't crazy.
+
+00:33.840 --> 00:35.580
+Your money really is vanishing.
+
+00:35.840 --> 00:36.800
+It absolutely is.
+
+00:36.980 --> 00:38.200
+And the mission of this deep dive
+
+00:38.200 --> 00:40.280
+is to give you a brand new vocabulary
+
+00:40.280 --> 00:43.120
+and like a really sharp mathematical lens
+
+00:43.120 --> 00:45.580
+to decode exactly how the modern supermarket
+
+00:45.580 --> 00:47.800
+is quietly engineered to just erase
+
+00:47.800 --> 00:49.120
+the physical value of your food.
+
+00:49.340 --> 00:50.920
+It's a fascinating framework.
+
+00:51.160 --> 00:51.640
+It really is.
+
+00:51.860 --> 00:52.700
+Because whether you're someone
+
+00:52.700 --> 00:54.280
+who tracks every penny on a spreadsheet
+
+00:54.280 --> 00:57.140
+or, you know, you just throw things in your cart out of habit,
+
+00:57.140 --> 00:59.860
+you are paying a massive hidden tax.
+
+01:00.640 --> 01:00.860
+Okay.
+
+01:01.260 --> 01:02.280
+Let's unpack this.
+
+01:02.400 --> 01:02.900
+Let's do it.
+
+01:03.160 --> 01:05.120
+To understand how we are losing value
+
+01:05.120 --> 01:06.400
+without the price tag ever changing,
+
+01:06.620 --> 01:08.460
+we have to fundamentally redefine
+
+01:08.460 --> 01:10.600
+what the word value even means.
+
+01:10.740 --> 01:11.780
+Yes, we really do.
+
+01:12.040 --> 01:13.840
+We have to stop looking at the price of a product
+
+01:13.840 --> 01:16.220
+and start looking at the price of a utility.
+
+01:16.640 --> 01:17.560
+And that shift,
+
+01:17.940 --> 01:19.900
+going from product to utility,
+
+01:20.280 --> 01:23.300
+is the absolute bedrock of Flyxion's paper,
+
+01:23.300 --> 01:24.120
+which is titled
+
+01:24.120 --> 01:28.740
+Commercial Attenuation of Material Utility in Retail Markets.
+
+01:28.860 --> 01:29.740
+It's a bit of a mouthful.
+
+01:29.820 --> 01:30.260
+It is, yeah.
+
+01:30.760 --> 01:33.220
+But it demands that we mentally separate
+
+01:33.220 --> 01:35.200
+the physical reality of a food item
+
+01:35.200 --> 01:36.300
+from, you know,
+
+01:36.380 --> 01:38.700
+the aura of marketing and convenience
+
+01:38.700 --> 01:41.040
+and brand identity that surrounds it.
+
+01:41.180 --> 01:41.440
+Right.
+
+01:42.020 --> 01:44.600
+So the paper introduces this foundational concept
+
+01:44.600 --> 01:46.240
+called material utility.
+
+01:47.020 --> 01:48.500
+If you buy a staple commodity,
+
+01:48.960 --> 01:52.020
+you are buying it to perform a physical job for your body.
+
+01:52.500 --> 01:53.840
+Like actual fuel.
+
+01:53.940 --> 01:54.260
+Exactly.
+
+01:54.960 --> 01:56.280
+Bread supplies food energy.
+
+01:56.620 --> 01:57.700
+It supplies protein.
+
+01:57.860 --> 01:59.520
+It provides physical bulk in the stomach.
+
+01:59.920 --> 02:01.980
+And it serves as a structural surface
+
+02:01.980 --> 02:03.240
+to spread other foods on.
+
+02:03.500 --> 02:04.560
+Yeah, you put butter on it.
+
+02:04.680 --> 02:04.860
+Right.
+
+02:05.300 --> 02:07.440
+And a sweetened beverage supplies hydration
+
+02:07.440 --> 02:09.780
+and it supplies energy in the form of calories.
+
+02:10.320 --> 02:12.000
+These are strictly physical uses.
+
+02:12.300 --> 02:12.520
+Okay.
+
+02:12.880 --> 02:14.360
+And when we measure these uses
+
+02:14.360 --> 02:16.620
+in actual tangible units
+
+02:16.620 --> 02:17.920
+that a human body consumes,
+
+02:18.080 --> 02:19.580
+so kilocalories,
+
+02:19.920 --> 02:20.600
+liters of liquid,
+
+02:20.740 --> 02:21.480
+grams of protein,
+
+02:21.480 --> 02:23.300
+that is what Flyxion means
+
+02:23.300 --> 02:24.680
+by material utility.
+
+02:25.580 --> 02:26.320
+So it's sort of like
+
+02:26.320 --> 02:30.000
+separating the cost of the raw gasoline
+
+02:30.000 --> 02:32.900
+from the cost of the leather seats
+
+02:32.900 --> 02:34.780
+and the fancy cupholders in a car.
+
+02:35.560 --> 02:37.420
+We are zeroing in on just the fuel.
+
+02:37.800 --> 02:39.120
+That's a great way to think about it.
+
+02:39.680 --> 02:41.560
+But I can imagine someone listening
+
+02:41.560 --> 02:43.000
+and thinking, you know,
+
+02:43.060 --> 02:45.580
+isn't it a bit bleak or robotic
+
+02:45.580 --> 02:46.860
+to just view our meals
+
+02:46.860 --> 02:48.780
+as kilocalories in bulk?
+
+02:48.780 --> 02:50.960
+Sure, it sounds very clinical.
+
+02:51.180 --> 02:51.360
+Yeah.
+
+02:51.740 --> 02:52.600
+I mean, food is culture.
+
+02:52.720 --> 02:53.140
+It's comfort.
+
+02:53.320 --> 02:54.900
+It's an emotional experience.
+
+02:55.020 --> 02:56.340
+It's not just pulling up to a gas pump
+
+02:56.340 --> 02:57.540
+to refuel a machine.
+
+02:57.880 --> 02:58.740
+It is deeply cultural
+
+02:58.740 --> 03:00.500
+and Flyxion explicitly states
+
+03:00.500 --> 03:02.680
+that this framework is not designed
+
+03:02.680 --> 03:03.940
+to deny the joy of eating.
+
+03:04.200 --> 03:04.580
+Oh, okay.
+
+03:04.760 --> 03:05.020
+Yeah.
+
+03:05.240 --> 03:06.360
+The paper doesn't argue
+
+03:06.360 --> 03:07.320
+that you shouldn't care
+
+03:07.320 --> 03:08.680
+about a product's taste
+
+03:08.680 --> 03:09.560
+or its status
+
+03:09.560 --> 03:10.400
+or its convenience.
+
+03:10.820 --> 03:12.320
+Those are intangible qualities
+
+03:12.320 --> 03:14.440
+and they absolutely have market value.
+
+03:14.780 --> 03:16.540
+Because people do gladly pay
+
+03:16.540 --> 03:17.180
+for convenience.
+
+03:17.180 --> 03:17.840
+They do.
+
+03:18.840 --> 03:19.800
+The argument is simply
+
+03:19.800 --> 03:21.320
+that these intangible qualities
+
+03:21.320 --> 03:22.720
+are separable
+
+03:22.720 --> 03:24.500
+from the physical quantity.
+
+03:25.160 --> 03:26.780
+They can and they should be
+
+03:26.780 --> 03:28.100
+priced separately in our minds.
+
+03:28.440 --> 03:28.980
+That makes sense.
+
+03:29.100 --> 03:29.900
+Because a consumer
+
+03:29.900 --> 03:31.460
+who is constrained by their income,
+
+03:31.580 --> 03:33.120
+someone who really has to stretch
+
+03:33.120 --> 03:34.020
+a tight budget
+
+03:34.020 --> 03:35.800
+just to physically feed their family,
+
+03:36.300 --> 03:37.200
+they have a fundamental,
+
+03:37.840 --> 03:39.100
+defensible right to ask,
+
+03:39.620 --> 03:40.540
+first and foremost,
+
+03:41.060 --> 03:42.820
+how much of the actual physical substance
+
+03:42.820 --> 03:43.820
+am I getting for my dollar?
+
+03:44.160 --> 03:45.680
+Right, because physical utility
+
+03:45.680 --> 03:46.980
+is the baseline requirement
+
+03:46.980 --> 03:48.160
+for sustaining human life.
+
+03:48.800 --> 03:50.440
+You can't survive on the status
+
+03:50.440 --> 03:51.540
+of a premium brand label.
+
+03:51.940 --> 03:52.340
+Precisely.
+
+03:52.820 --> 03:53.580
+You need the calories.
+
+03:54.240 --> 03:55.460
+So if you don't have a mechanism
+
+03:55.460 --> 03:56.920
+to mathematically separate
+
+03:56.920 --> 03:57.940
+the cost of the fuel
+
+03:57.940 --> 03:59.160
+from the cost of the packaging,
+
+03:59.820 --> 04:00.700
+you are flying blind.
+
+04:01.440 --> 04:02.940
+You have literally no way of knowing
+
+04:02.940 --> 04:04.060
+when you're being overcharged
+
+04:04.060 --> 04:04.800
+for one or the other.
+
+04:05.120 --> 04:06.580
+And Flyxion gives us the math
+
+04:06.580 --> 04:07.160
+to do this.
+
+04:07.280 --> 04:08.380
+There are two core metrics
+
+04:08.380 --> 04:09.100
+introduced here.
+
+04:09.580 --> 04:10.600
+Let's start with the first one,
+
+04:10.600 --> 04:12.100
+which is the retention coefficient
+
+04:12.100 --> 04:13.480
+denoted in the paper
+
+04:13.480 --> 04:14.720
+as rho sub u.
+
+04:15.360 --> 04:16.700
+Yeah, as I was reading through this,
+
+04:16.780 --> 04:17.580
+I realized it's actually
+
+04:17.580 --> 04:18.640
+a very elegant way
+
+04:18.640 --> 04:19.900
+of measuring your dollar's
+
+04:19.900 --> 04:20.960
+survival power.
+
+04:21.120 --> 04:22.340
+I like that, survival power.
+
+04:22.540 --> 04:23.140
+Right, because you look
+
+04:23.140 --> 04:23.880
+at the grocery shelf,
+
+04:24.120 --> 04:25.580
+you find the absolute cheapest version
+
+04:25.580 --> 04:27.040
+of the physical stuff you need,
+
+04:27.160 --> 04:27.620
+let's say,
+
+04:27.940 --> 04:28.800
+the cheapest calories
+
+04:28.800 --> 04:30.960
+or the cheapest volume of liquid.
+
+04:31.240 --> 04:32.100
+Which is your baseline.
+
+04:32.320 --> 04:32.760
+Exactly.
+
+04:32.920 --> 04:33.880
+That cheapest option
+
+04:33.880 --> 04:34.840
+is your baseline.
+
+04:34.960 --> 04:35.800
+Your dollar is operating
+
+04:35.800 --> 04:37.460
+at 100% efficiency there.
+
+04:38.240 --> 04:39.340
+The retention coefficient
+
+04:39.340 --> 04:40.580
+just measures what percentage
+
+04:40.580 --> 04:42.140
+of that baseline purchasing power
+
+04:42.140 --> 04:43.260
+actually survives
+
+04:43.260 --> 04:44.360
+when you choose a different,
+
+04:44.820 --> 04:46.420
+usually more processed product
+
+04:46.420 --> 04:47.260
+on the same shelf.
+
+04:47.500 --> 04:49.240
+That is an excellent distillation.
+
+04:49.720 --> 04:50.680
+The retention coefficient
+
+04:50.680 --> 04:51.500
+is always a number
+
+04:51.500 --> 04:52.740
+between zero and one.
+
+04:53.060 --> 04:54.020
+So if you buy
+
+04:54.020 --> 04:54.860
+the baseline product,
+
+04:54.960 --> 04:56.140
+the coefficient is one.
+
+04:56.460 --> 04:58.200
+You retained all your purchasing power
+
+04:58.200 --> 04:59.520
+for that specific utility.
+
+04:59.880 --> 05:00.320
+Makes sense.
+
+05:00.500 --> 05:01.180
+But if you buy
+
+05:01.180 --> 05:02.020
+a fancier version
+
+05:02.020 --> 05:02.620
+that gives you
+
+05:02.620 --> 05:04.000
+half as much physical stuff
+
+05:04.000 --> 05:05.560
+for the exact same amount of money,
+
+05:05.760 --> 05:06.980
+your coefficient drops
+
+05:06.980 --> 05:08.140
+to 0.5.
+
+05:08.480 --> 05:10.040
+You only retained 50%
+
+05:10.040 --> 05:11.420
+of your dollar's physical power.
+
+05:12.160 --> 05:13.180
+And if a product gives you
+
+05:13.180 --> 05:14.460
+absolutely none
+
+05:14.460 --> 05:15.680
+of that specific utility,
+
+05:15.860 --> 05:17.340
+say you were looking for protein
+
+05:17.340 --> 05:18.420
+and you bought a product
+
+05:18.420 --> 05:19.240
+with zero protein,
+
+05:19.800 --> 05:21.320
+the coefficient is zero.
+
+05:21.700 --> 05:22.500
+Total attenuation.
+
+05:22.700 --> 05:23.200
+Total loss.
+
+05:23.560 --> 05:24.200
+And then the other side
+
+05:24.200 --> 05:24.620
+of that coin
+
+05:24.620 --> 05:25.740
+is what Flyxion calls
+
+05:25.740 --> 05:27.760
+the attenuation index
+
+05:27.760 --> 05:29.000
+or alpha sub u.
+
+05:29.100 --> 05:29.340
+Right.
+
+05:29.880 --> 05:30.940
+Which is just the flip side
+
+05:30.940 --> 05:31.940
+of the retention coefficient.
+
+05:32.100 --> 05:32.720
+It's the multiplier.
+
+05:33.240 --> 05:34.700
+If my retention coefficient
+
+05:34.700 --> 05:35.940
+drops to 50%,
+
+05:35.940 --> 05:37.420
+it means I'm only keeping
+
+05:37.420 --> 05:38.660
+half the value per dollar,
+
+05:39.000 --> 05:40.320
+which mathematically means
+
+05:40.320 --> 05:42.160
+my attenuation index is 2.
+
+05:42.600 --> 05:43.400
+Yes, exactly.
+
+05:43.640 --> 05:45.360
+I am paying exactly twice as much
+
+05:45.360 --> 05:47.140
+for the raw physical material
+
+05:47.140 --> 05:48.120
+compared to the baseline.
+
+05:48.560 --> 05:50.580
+The beauty of the attenuation index
+
+05:50.580 --> 05:52.300
+is how bluntly it exposes
+
+05:52.300 --> 05:53.680
+the premium you are paying.
+
+05:54.060 --> 05:55.360
+If the index is 3,
+
+05:55.700 --> 05:56.800
+you are paying 3 times
+
+05:56.800 --> 05:57.540
+the baseline price
+
+05:57.540 --> 05:59.340
+for the exact same kilocalories
+
+05:59.340 --> 06:01.100
+or the exact same milliliters
+
+06:01.100 --> 06:01.560
+of hydration.
+
+06:02.060 --> 06:03.460
+That is wild
+
+06:03.460 --> 06:05.000
+when you actually calculate it.
+
+06:05.000 --> 06:05.820
+It is.
+
+06:06.280 --> 06:07.560
+But we have to inject
+
+06:07.560 --> 06:08.620
+a crucial caveat here,
+
+06:08.880 --> 06:09.500
+one that Flyxion
+
+06:09.500 --> 06:11.360
+is very careful to emphasize.
+
+06:11.580 --> 06:11.760
+Right.
+
+06:11.880 --> 06:12.380
+The measurement
+
+06:12.380 --> 06:13.760
+versus explanation thing.
+
+06:13.760 --> 06:13.980
+Right.
+
+06:14.520 --> 06:14.780
+Yes.
+
+06:15.500 --> 06:16.760
+Measurement is not
+
+06:16.760 --> 06:17.320
+the same thing
+
+06:17.320 --> 06:18.040
+as explanation.
+
+06:18.840 --> 06:19.580
+Observing a high
+
+06:19.580 --> 06:20.620
+attenuation index,
+
+06:21.200 --> 06:21.820
+basically seeing
+
+06:21.820 --> 06:22.420
+that you are getting
+
+06:22.420 --> 06:23.260
+drastically less
+
+06:23.260 --> 06:24.900
+physical stuff per dollar,
+
+06:25.060 --> 06:25.720
+that does not
+
+06:25.720 --> 06:26.660
+automatically prove
+
+06:26.660 --> 06:28.020
+what economists term
+
+06:28.020 --> 06:29.420
+surplus appropriation.
+
+06:29.540 --> 06:30.400
+Meaning it doesn't
+
+06:30.400 --> 06:31.500
+inherently prove
+
+06:31.500 --> 06:32.340
+corporate malice
+
+06:32.340 --> 06:34.060
+or excess profit margins.
+
+06:34.060 --> 06:34.500
+Exactly.
+
+06:34.760 --> 06:35.820
+Because the physical reality
+
+06:35.820 --> 06:36.540
+of manufacturing
+
+06:36.540 --> 06:37.560
+is complicated.
+
+06:37.880 --> 06:38.500
+It might just
+
+06:38.500 --> 06:39.480
+genuinely cost
+
+06:39.480 --> 06:40.400
+a factory more money
+
+06:40.400 --> 06:41.440
+to produce and package
+
+06:41.440 --> 06:42.240
+a different format.
+
+06:42.580 --> 06:43.440
+The math just flags
+
+06:43.440 --> 06:43.960
+the anomaly.
+
+06:44.300 --> 06:45.600
+It's like it's the smoke detector
+
+06:45.600 --> 06:46.500
+telling you where the heat
+
+06:46.500 --> 06:47.100
+is coming from,
+
+06:47.200 --> 06:48.180
+but it doesn't tell you
+
+06:48.180 --> 06:49.180
+if it's a grease fire
+
+06:49.180 --> 06:50.680
+or just someone burning toast.
+
+06:50.880 --> 06:52.280
+I love that analogy.
+
+06:53.000 --> 06:54.120
+It doesn't assume
+
+06:54.120 --> 06:54.880
+corporate greed
+
+06:54.880 --> 06:55.500
+out of the gate.
+
+06:55.760 --> 06:55.960
+Right.
+
+06:56.380 --> 06:57.760
+A low retention coefficient
+
+06:57.760 --> 06:59.100
+just locates
+
+06:59.100 --> 06:59.920
+the loss of value.
+
+07:00.200 --> 07:01.300
+It gives us a precise
+
+07:01.300 --> 07:02.460
+coordinate on the shelf
+
+07:02.460 --> 07:03.060
+to investigate.
+
+07:03.660 --> 07:04.480
+It could be
+
+07:04.480 --> 07:05.980
+real logistical costs,
+
+07:06.300 --> 07:07.680
+expensive packaging materials,
+
+07:07.680 --> 07:09.080
+or the higher costs
+
+07:09.080 --> 07:10.000
+of serving a niche
+
+07:10.000 --> 07:11.000
+consumer preference.
+
+07:11.440 --> 07:11.840
+So the math
+
+07:11.840 --> 07:12.720
+remains neutral.
+
+07:13.020 --> 07:13.280
+Yes.
+
+07:13.620 --> 07:14.400
+It simply gives
+
+07:14.400 --> 07:14.960
+the consumer
+
+07:14.960 --> 07:16.520
+the power of visibility.
+
+07:17.320 --> 07:17.540
+Okay.
+
+07:17.700 --> 07:18.840
+So now that we have
+
+07:18.840 --> 07:19.660
+this smoke detector,
+
+07:20.020 --> 07:21.080
+the retention coefficient,
+
+07:21.280 --> 07:22.440
+and the attenuation index,
+
+07:22.980 --> 07:23.800
+let's actually walk
+
+07:23.800 --> 07:24.580
+down the grocery aisle
+
+07:24.580 --> 07:25.960
+and see where the alarms
+
+07:25.960 --> 07:26.700
+start going off.
+
+07:26.720 --> 07:27.220
+Let's do it.
+
+07:27.220 --> 07:28.760
+Because the most glaring
+
+07:28.760 --> 07:29.880
+way value disappears
+
+07:29.880 --> 07:31.340
+is right in the physical
+
+07:31.340 --> 07:32.740
+footprint of the item.
+
+07:33.820 --> 07:35.100
+Flyxion categorizes this
+
+07:35.100 --> 07:36.620
+as the subdivision
+
+07:36.620 --> 07:37.360
+of quantity.
+
+07:38.060 --> 07:38.960
+We are talking about
+
+07:38.960 --> 07:40.040
+shrinking package sizes,
+
+07:40.380 --> 07:41.580
+but in a very specific,
+
+07:41.820 --> 07:42.500
+aggressive way.
+
+07:42.500 --> 07:43.400
+This is perhaps
+
+07:43.400 --> 07:44.460
+the most universally
+
+07:44.460 --> 07:45.460
+recognized form
+
+07:45.460 --> 07:46.660
+of commercial attenuation.
+
+07:47.260 --> 07:47.700
+It occurs when
+
+07:47.700 --> 07:48.600
+a staple commodity
+
+07:48.600 --> 07:49.900
+is subdivided
+
+07:49.900 --> 07:50.780
+into much smaller
+
+07:50.780 --> 07:51.740
+packaged units,
+
+07:51.940 --> 07:53.000
+which are then sold
+
+07:53.000 --> 07:53.920
+at a drastically
+
+07:53.920 --> 07:55.280
+higher unit price.
+
+07:55.640 --> 07:55.740
+Right.
+
+07:55.860 --> 07:56.960
+The tiny packages.
+
+07:57.220 --> 07:57.620
+Yes.
+
+07:58.000 --> 07:58.480
+And the paper
+
+07:58.480 --> 07:59.280
+illustrates this
+
+07:59.280 --> 08:00.160
+with a phenomenal
+
+08:00.160 --> 08:01.420
+breakdown of sweetened
+
+08:01.420 --> 08:02.320
+carbonated beverages.
+
+08:02.640 --> 08:03.520
+To do the math,
+
+08:03.640 --> 08:04.300
+we first have to
+
+08:04.300 --> 08:05.120
+establish our baseline.
+
+08:05.420 --> 08:05.640
+Okay.
+
+08:05.800 --> 08:06.420
+Lay it out for us.
+
+08:06.980 --> 08:07.960
+Imagine you are standing
+
+08:07.960 --> 08:08.880
+in the beverage aisle.
+
+08:09.400 --> 08:10.480
+The most economical
+
+08:10.480 --> 08:11.700
+format for delivering
+
+08:11.700 --> 08:12.900
+this specific utility,
+
+08:13.380 --> 08:14.100
+sweetened hydration,
+
+08:14.400 --> 08:16.160
+is typically a standard
+
+08:16.160 --> 08:17.460
+two-liter plastic bottle.
+
+08:17.720 --> 08:18.340
+Let's assign it
+
+08:18.340 --> 08:19.280
+a price of $3.
+
+08:20.020 --> 08:20.260
+Okay.
+
+08:20.440 --> 08:22.240
+$3 for two whole liters.
+
+08:22.860 --> 08:23.900
+If I break that down,
+
+08:24.160 --> 08:25.260
+the baseline unit price
+
+08:25.260 --> 08:27.200
+is $1.50 per liter.
+
+08:27.220 --> 08:29.200
+That is the most efficient
+
+08:29.200 --> 08:29.900
+use of my money
+
+08:29.900 --> 08:30.440
+on this shelf.
+
+08:30.780 --> 08:31.140
+Perfect.
+
+08:31.500 --> 08:31.700
+Okay.
+
+08:31.700 --> 08:33.240
+Keep that $1.50
+
+08:33.240 --> 08:34.620
+per liter in your mind.
+
+08:34.880 --> 08:35.200
+Got it.
+
+08:35.580 --> 08:36.580
+Now, shift your gaze
+
+08:36.580 --> 08:37.340
+a few feet over.
+
+08:37.860 --> 08:39.400
+You see a cardboard
+
+08:39.400 --> 08:40.500
+multi-pack containing
+
+08:40.500 --> 08:41.900
+miniature aluminum cans
+
+08:41.900 --> 08:43.460
+of that exact same beverage.
+
+08:43.680 --> 08:44.180
+Oh, those little
+
+08:44.180 --> 08:44.800
+party cans.
+
+08:45.200 --> 08:45.680
+Exactly.
+
+08:46.320 --> 08:47.420
+Let's say it's a four-pack
+
+08:47.420 --> 08:49.220
+and each can is a tiny
+
+08:49.220 --> 08:51.000
+125 milliliters.
+
+08:51.240 --> 08:51.440
+Okay.
+
+08:51.780 --> 08:52.600
+If you add up the total
+
+08:52.600 --> 08:53.600
+liquid volume of that
+
+08:53.600 --> 08:54.380
+entire four-pack,
+
+08:54.520 --> 08:55.320
+you are only getting
+
+08:55.320 --> 08:56.800
+500 milliliters.
+
+08:56.940 --> 08:58.100
+That is half of one liter.
+
+08:58.360 --> 08:58.580
+Right.
+
+08:58.780 --> 08:59.860
+And the retail price
+
+08:59.860 --> 09:00.600
+for this four-pack
+
+09:00.600 --> 09:01.400
+is $4.
+
+09:02.080 --> 09:02.520
+Wow.
+
+09:02.900 --> 09:03.880
+It's almost insulting
+
+09:03.880 --> 09:04.660
+when you hear the
+
+09:04.660 --> 09:05.500
+per liter breakdown
+
+09:05.500 --> 09:06.060
+out loud.
+
+09:06.180 --> 09:06.920
+It really is.
+
+09:07.120 --> 09:07.680
+I mean, I'm paying
+
+09:07.680 --> 09:09.080
+$4 for half a liter,
+
+09:09.540 --> 09:10.260
+which means to get
+
+09:10.260 --> 09:11.280
+a full liter of liquid
+
+09:11.280 --> 09:12.380
+using those tiny cans,
+
+09:12.380 --> 09:13.260
+I would have to spend
+
+09:13.260 --> 09:13.880
+$8.
+
+09:14.600 --> 09:15.640
+$8 a liter
+
+09:15.640 --> 09:17.040
+compared to the baseline
+
+09:17.040 --> 09:17.960
+of $1.50.
+
+09:18.620 --> 09:20.000
+When we run Flyxion's
+
+09:20.000 --> 09:20.720
+math on this,
+
+09:21.000 --> 09:22.680
+the results are staggering.
+
+09:22.920 --> 09:23.680
+I can imagine.
+
+09:24.020 --> 09:25.420
+The retention coefficient
+
+09:25.420 --> 09:26.740
+of those miniature cans
+
+09:26.740 --> 09:27.940
+relative to the
+
+09:27.940 --> 09:28.640
+two-liter bottle
+
+09:28.640 --> 09:31.480
+plummets to 18.75%.
+
+09:31.480 --> 09:33.500
+Which means over 81%
+
+09:33.500 --> 09:34.220
+of my dollar's
+
+09:34.220 --> 09:35.180
+physical purchasing power
+
+09:35.180 --> 09:36.060
+just vanished
+
+09:36.060 --> 09:36.580
+into thin air.
+
+09:36.740 --> 09:37.980
+It completely evaporated.
+
+09:38.680 --> 09:39.720
+That is insane.
+
+09:39.720 --> 09:40.520
+And if we look at
+
+09:40.520 --> 09:41.740
+the attenuation index,
+
+09:42.000 --> 09:43.820
+it is 5.33.
+
+09:44.640 --> 09:45.400
+You are paying more
+
+09:45.400 --> 09:47.020
+than five times as much
+
+09:47.020 --> 09:48.160
+for the exact same
+
+09:48.160 --> 09:49.300
+formulated liquid.
+
+09:50.040 --> 09:50.480
+Just because
+
+09:50.480 --> 09:51.640
+it's in a tiny can.
+
+09:52.020 --> 09:52.240
+Yes.
+
+09:52.720 --> 09:53.600
+And because the recipe
+
+09:53.600 --> 09:54.220
+is identical,
+
+09:54.600 --> 09:56.300
+this 5.33 multiplier
+
+09:56.300 --> 09:57.420
+applies whether you are
+
+09:57.420 --> 09:58.800
+measuring by fluid volume
+
+09:58.800 --> 10:00.880
+or by the kilocalories
+
+10:00.880 --> 10:01.640
+of food energy
+
+10:01.640 --> 10:02.780
+suspended in that liquid.
+
+10:03.420 --> 10:03.880
+You are paying
+
+10:03.880 --> 10:05.320
+a 500% premium
+
+10:05.320 --> 10:06.840
+for the physical utility.
+
+10:07.320 --> 10:08.380
+Okay, but let's investigate
+
+10:08.380 --> 10:09.500
+that smoke detector, though.
+
+10:10.080 --> 10:11.240
+Going back to Flyxion's rule
+
+10:11.240 --> 10:11.880
+that measurement
+
+10:11.880 --> 10:13.040
+isn't explanation.
+
+10:13.860 --> 10:15.240
+We know this isn't
+
+10:15.240 --> 10:17.220
+necessarily pure price gouging.
+
+10:17.240 --> 10:17.640
+That's right.
+
+10:18.200 --> 10:19.460
+Because a tiny aluminum can
+
+10:19.460 --> 10:21.280
+is a totally different
+
+10:21.280 --> 10:22.400
+physical object
+
+10:22.400 --> 10:24.340
+than a big plastic bottle.
+
+10:24.640 --> 10:25.740
+The physical reality
+
+10:25.740 --> 10:26.280
+of production
+
+10:26.280 --> 10:27.520
+is vastly different.
+
+10:27.840 --> 10:28.520
+Every single one
+
+10:28.520 --> 10:29.260
+of those miniature
+
+10:29.260 --> 10:30.240
+aluminum cans
+
+10:30.240 --> 10:31.520
+requires its own
+
+10:31.520 --> 10:32.960
+manufacturing life cycle.
+
+10:33.180 --> 10:33.420
+Right.
+
+10:33.620 --> 10:34.500
+It has to be formed
+
+10:34.500 --> 10:35.900
+from aluminum sheeting,
+
+10:36.240 --> 10:37.180
+coated internally,
+
+10:37.800 --> 10:38.680
+filled with liquid,
+
+10:39.240 --> 10:40.280
+seamed with a lid,
+
+10:40.560 --> 10:41.560
+and printed with branding.
+
+10:41.740 --> 10:42.540
+That's a lot of steps.
+
+10:42.540 --> 10:43.840
+And then you have
+
+10:43.840 --> 10:44.960
+the secondary packaging,
+
+10:45.240 --> 10:46.160
+the cardboard sleeve
+
+10:46.160 --> 10:46.640
+that groups
+
+10:46.640 --> 10:47.600
+the four cans together.
+
+10:47.980 --> 10:49.900
+The ratio of packaging material
+
+10:49.900 --> 10:51.020
+to actual liquid
+
+10:51.020 --> 10:52.480
+is incredibly high
+
+10:52.480 --> 10:53.580
+compared to a single,
+
+10:53.840 --> 10:54.440
+thin-walled,
+
+10:54.720 --> 10:55.980
+two-liter plastic bottle.
+
+10:56.260 --> 10:57.160
+So they are spending
+
+10:57.160 --> 10:57.780
+a lot more money
+
+10:57.780 --> 10:58.300
+on packaging.
+
+10:58.620 --> 10:59.000
+Absolutely.
+
+10:59.340 --> 10:59.620
+Furthermore,
+
+11:00.160 --> 11:00.820
+the handling,
+
+11:01.200 --> 11:01.420
+shipping,
+
+11:01.600 --> 11:02.500
+and stocking costs
+
+11:02.500 --> 11:04.140
+per milliliter of beverage
+
+11:04.140 --> 11:05.820
+are significantly higher
+
+11:05.820 --> 11:06.540
+for the multi-pack.
+
+11:06.820 --> 11:07.800
+And we also have to factor
+
+11:07.800 --> 11:09.140
+in retail strategy, right?
+
+11:09.540 --> 11:10.740
+Supermarkets frequently use
+
+11:10.740 --> 11:11.800
+the large two-liter bottles
+
+11:11.800 --> 11:12.700
+as loss leaders.
+
+11:12.900 --> 11:13.460
+Yes, they do.
+
+11:13.660 --> 11:14.880
+They will slash the price
+
+11:14.880 --> 11:15.640
+of the big bottle
+
+11:15.640 --> 11:16.600
+just to get foot traffic
+
+11:16.600 --> 11:17.260
+into the store,
+
+11:17.520 --> 11:18.980
+which artificially depresses
+
+11:18.980 --> 11:20.040
+our baseline price
+
+11:20.040 --> 11:21.100
+and makes the gap
+
+11:21.100 --> 11:21.800
+between the bottle
+
+11:21.800 --> 11:22.460
+and the cans
+
+11:22.460 --> 11:23.720
+look even more extreme.
+
+11:24.060 --> 11:25.100
+That's a very valid point.
+
+11:25.420 --> 11:26.480
+So the costs are very real,
+
+11:26.660 --> 11:28.640
+but it forces us,
+
+11:28.840 --> 11:29.160
+you know,
+
+11:29.180 --> 11:29.640
+the consumers,
+
+11:29.800 --> 11:30.760
+to ask a really
+
+11:30.760 --> 11:31.720
+uncomfortable question.
+
+11:32.160 --> 11:33.720
+What exactly are we buying?
+
+11:34.020 --> 11:35.340
+That is the core question.
+
+11:35.540 --> 11:36.360
+Because the liquid
+
+11:36.360 --> 11:37.040
+inside the can
+
+11:37.040 --> 11:37.860
+is mostly water,
+
+11:38.660 --> 11:40.100
+dissolved carbon dioxide gas,
+
+11:40.100 --> 11:42.100
+and cheap industrial sweetener.
+
+11:42.740 --> 11:43.720
+The physical liquid
+
+11:43.720 --> 11:45.280
+costs fractions of a penny.
+
+11:45.540 --> 11:45.640
+Right.
+
+11:46.020 --> 11:47.100
+So that massive premium,
+
+11:47.280 --> 11:48.840
+that 5.33 multiplier,
+
+11:49.160 --> 11:50.160
+is almost entirely
+
+11:50.160 --> 11:50.780
+going toward
+
+11:50.780 --> 11:51.660
+the portion size,
+
+11:52.240 --> 11:53.380
+the tactile novelty
+
+11:53.380 --> 11:54.760
+of holding a tiny can,
+
+11:55.240 --> 11:56.680
+and the sheer convenience.
+
+11:56.900 --> 11:57.680
+It is the convenience
+
+11:57.680 --> 11:58.620
+of not having to
+
+11:58.620 --> 11:59.740
+unscrew a plastic cap,
+
+12:00.000 --> 12:00.660
+pour the liquid
+
+12:00.660 --> 12:02.000
+into a reusable glass,
+
+12:02.060 --> 12:03.340
+and wash that glass later.
+
+12:03.740 --> 12:04.300
+You are paying
+
+12:04.300 --> 12:05.140
+for the immediate
+
+12:05.140 --> 12:06.480
+single-use format.
+
+12:06.980 --> 12:07.920
+Which feels a little absurd
+
+12:07.920 --> 12:08.840
+when you frame it like that.
+
+12:08.840 --> 12:09.680
+You are basically
+
+12:09.680 --> 12:10.380
+buying water
+
+12:10.380 --> 12:11.260
+by the eyedropper
+
+12:11.260 --> 12:12.060
+instead of the gallon,
+
+12:12.340 --> 12:13.080
+just to avoid
+
+12:13.080 --> 12:13.900
+washing a cup.
+
+12:14.120 --> 12:15.260
+It does sound absurd,
+
+12:15.400 --> 12:15.680
+yes.
+
+12:16.080 --> 12:17.260
+But I want to push back
+
+12:17.260 --> 12:17.720
+on this a little,
+
+12:17.840 --> 12:18.760
+because I can think
+
+12:18.760 --> 12:19.300
+of scenarios
+
+12:19.300 --> 12:20.240
+where that convenience
+
+12:20.240 --> 12:21.480
+isn't just laziness.
+
+12:22.140 --> 12:22.400
+You know,
+
+12:22.400 --> 12:23.400
+it is an actual necessity.
+
+12:24.040 --> 12:24.600
+Oh, absolutely.
+
+12:24.900 --> 12:26.000
+Like, what if I live alone?
+
+12:26.660 --> 12:27.800
+A two-liter bottle of soda
+
+12:27.800 --> 12:28.260
+is going to lose
+
+12:28.260 --> 12:29.160
+all its carbonation
+
+12:29.160 --> 12:29.980
+and go totally flat
+
+12:29.980 --> 12:31.360
+long before I can finish it.
+
+12:31.520 --> 12:31.820
+True.
+
+12:32.220 --> 12:32.940
+Or what if I have
+
+12:32.940 --> 12:33.700
+severe arthritis,
+
+12:33.700 --> 12:35.020
+and gripping a heavy,
+
+12:35.160 --> 12:36.140
+wide, two-liter bottle
+
+12:36.140 --> 12:36.820
+to pour a drink
+
+12:36.820 --> 12:38.100
+is physically painful?
+
+12:38.720 --> 12:40.060
+For those specific consumers,
+
+12:40.560 --> 12:41.480
+those tiny cans
+
+12:41.480 --> 12:41.920
+are providing
+
+12:41.920 --> 12:42.720
+a very real,
+
+12:43.320 --> 12:44.280
+necessary utility.
+
+12:44.480 --> 12:45.200
+It's not a luxury,
+
+12:45.340 --> 12:45.880
+it's accessibility.
+
+12:46.540 --> 12:48.660
+That is a crucial distinction,
+
+12:49.040 --> 12:49.860
+and Flyxion
+
+12:49.860 --> 12:51.120
+explicitly acknowledges
+
+12:51.120 --> 12:51.600
+the validity
+
+12:51.600 --> 12:52.960
+of individual portioning.
+
+12:53.660 --> 12:54.140
+Individual,
+
+12:54.600 --> 12:55.640
+subdivided formats
+
+12:55.640 --> 12:56.580
+serve highly
+
+12:56.580 --> 12:57.480
+defensible purposes.
+
+12:57.700 --> 12:58.060
+Okay, good.
+
+12:58.060 --> 12:59.360
+Yeah, they are essential
+
+12:59.360 --> 13:00.120
+for the elderly,
+
+13:00.640 --> 13:01.220
+for people with
+
+13:01.220 --> 13:02.000
+limited mobility,
+
+13:02.520 --> 13:03.580
+for those requiring
+
+13:03.580 --> 13:05.620
+strict medical portion control,
+
+13:05.760 --> 13:07.800
+or simply for small households
+
+13:07.800 --> 13:09.020
+where bulk food
+
+13:09.020 --> 13:10.760
+would spoil and create waste.
+
+13:10.880 --> 13:11.040
+Right.
+
+13:11.500 --> 13:12.240
+A retail market
+
+13:12.240 --> 13:13.280
+that only offered
+
+13:13.280 --> 13:15.100
+massive bulk containers
+
+13:15.100 --> 13:15.960
+would fail
+
+13:15.960 --> 13:17.340
+those populations miserably.
+
+13:18.100 --> 13:19.540
+The extremely low
+
+13:19.540 --> 13:20.680
+retention coefficient here
+
+13:20.680 --> 13:21.860
+is not an accusation
+
+13:21.860 --> 13:22.460
+that the product
+
+13:22.460 --> 13:23.300
+shouldn't exist.
+
+13:23.840 --> 13:24.400
+So it's fine
+
+13:24.400 --> 13:25.300
+for the premium option
+
+13:25.300 --> 13:25.840
+to exist
+
+13:25.840 --> 13:26.740
+as long as it's
+
+13:26.740 --> 13:27.780
+truly an option.
+
+13:28.060 --> 13:29.020
+Precisely the point.
+
+13:29.660 --> 13:30.600
+The systemic danger
+
+13:30.600 --> 13:31.460
+arises when the
+
+13:31.460 --> 13:32.340
+economical option
+
+13:32.340 --> 13:33.740
+is manipulated or removed.
+
+13:34.200 --> 13:34.520
+Oh, I see.
+
+13:34.600 --> 13:35.480
+The convenience premium
+
+13:35.480 --> 13:36.860
+only remains a choice
+
+13:36.860 --> 13:37.900
+as long as the
+
+13:37.900 --> 13:38.760
+two-liter baseline
+
+13:38.760 --> 13:39.800
+is readily available.
+
+13:40.140 --> 13:41.080
+When a retailer
+
+13:41.080 --> 13:42.020
+decides to shrink
+
+13:42.020 --> 13:42.760
+the shelf space
+
+13:42.760 --> 13:43.920
+for the two-liter bottles
+
+13:43.920 --> 13:44.740
+or moves them
+
+13:44.740 --> 13:45.580
+to the bottom shelf
+
+13:45.580 --> 13:46.560
+where mobility-impaired
+
+13:46.560 --> 13:47.240
+shoppers actually
+
+13:47.240 --> 13:47.940
+can't reach them
+
+13:47.940 --> 13:49.500
+or stops stocking them
+
+13:49.500 --> 13:50.840
+entirely to force buyers
+
+13:50.840 --> 13:52.240
+toward the higher margin cans,
+
+13:52.820 --> 13:53.400
+that is when
+
+13:53.400 --> 13:54.220
+the dynamic shifts.
+
+13:54.620 --> 13:54.720
+Wow.
+
+13:54.880 --> 13:55.780
+The optional premium
+
+13:55.780 --> 13:56.660
+transforms into
+
+13:56.660 --> 13:57.760
+a mandatory tax,
+
+13:58.060 --> 13:59.060
+it forces everyone
+
+13:59.060 --> 13:59.920
+including the people
+
+13:59.920 --> 14:00.940
+who do not need
+
+14:00.940 --> 14:02.060
+the subdivided format
+
+14:02.060 --> 14:03.400
+to absorb that
+
+14:03.400 --> 14:04.460
+81% loss
+
+14:04.460 --> 14:05.300
+in purchasing power
+
+14:05.300 --> 14:06.080
+just to acquire
+
+14:06.080 --> 14:06.560
+the liquid.
+
+14:07.060 --> 14:08.140
+So we've established
+
+14:08.140 --> 14:09.280
+they can shrink the box
+
+14:09.280 --> 14:10.520
+to hide the price hike.
+
+14:11.020 --> 14:12.140
+But what really
+
+14:12.140 --> 14:12.800
+blew my mind
+
+14:12.800 --> 14:13.680
+in Flyxion's research
+
+14:13.680 --> 14:14.960
+is that they don't even
+
+14:14.960 --> 14:15.560
+have to change
+
+14:15.560 --> 14:16.140
+the packaging.
+
+14:16.340 --> 14:17.200
+No, they don't.
+
+14:17.280 --> 14:17.660
+They can leave
+
+14:17.660 --> 14:18.400
+the two-liter bottle
+
+14:18.400 --> 14:19.660
+exactly the same size,
+
+14:20.120 --> 14:21.000
+charge you the exact
+
+14:21.000 --> 14:21.960
+same three dollars,
+
+14:22.400 --> 14:23.720
+but quietly erase
+
+14:23.720 --> 14:24.540
+the actual
+
+14:24.540 --> 14:26.000
+physical fuel
+
+14:26.000 --> 14:26.760
+inside of it.
+
+14:27.140 --> 14:28.200
+This is one of the most
+
+14:28.200 --> 14:29.740
+subtly profound
+
+14:29.740 --> 14:31.100
+mechanisms in the paper,
+
+14:31.640 --> 14:32.500
+the removal of a
+
+14:32.500 --> 14:33.720
+utility-bearing ingredient.
+
+14:33.880 --> 14:34.500
+So sneaky.
+
+14:34.780 --> 14:35.580
+It really is.
+
+14:35.640 --> 14:36.720
+It allows the manufacturer
+
+14:36.720 --> 14:37.820
+to drastically alter
+
+14:37.820 --> 14:39.180
+the material utility
+
+14:39.180 --> 14:39.840
+of a product
+
+14:39.840 --> 14:40.680
+while keeping
+
+14:40.680 --> 14:41.620
+its visual footprint,
+
+14:41.880 --> 14:42.660
+its shelf placement,
+
+14:42.660 --> 14:43.320
+and its price
+
+14:43.320 --> 14:44.240
+completely identical.
+
+14:44.820 --> 14:46.080
+The quintessential example
+
+14:46.080 --> 14:47.040
+Flyxion uses here
+
+14:47.040 --> 14:47.840
+is the transition
+
+14:47.840 --> 14:48.700
+from conventional
+
+14:48.700 --> 14:49.480
+sweetened beverages
+
+14:49.480 --> 14:51.360
+to diet or sugar-free variants.
+
+14:51.360 --> 14:52.720
+Yeah, I was working
+
+14:52.720 --> 14:53.540
+through this example
+
+14:53.540 --> 14:54.320
+and it requires
+
+14:54.320 --> 14:55.300
+a total shift
+
+14:55.300 --> 14:56.680
+in how we think
+
+14:56.680 --> 14:57.420
+about diet food.
+
+14:58.240 --> 14:59.260
+Let's look at that
+
+14:59.260 --> 15:00.340
+same three dollar
+
+15:00.340 --> 15:01.080
+two-liter bottle
+
+15:01.080 --> 15:01.580
+of regular
+
+15:01.580 --> 15:02.580
+sugar-sweetened soda.
+
+15:02.820 --> 15:04.100
+Okay, so a standard
+
+15:04.100 --> 15:04.940
+two-liter bottle
+
+15:04.940 --> 15:05.860
+of conventional soda
+
+15:05.860 --> 15:06.700
+contains roughly
+
+15:06.700 --> 15:08.020
+800 to 900
+
+15:08.020 --> 15:08.820
+kilocalories
+
+15:08.820 --> 15:09.620
+of food energy
+
+15:09.620 --> 15:11.180
+derived almost entirely
+
+15:11.180 --> 15:12.280
+from dissolved sugars.
+
+15:12.540 --> 15:12.640
+Right.
+
+15:13.160 --> 15:14.660
+Now look at the diet version
+
+15:14.660 --> 15:15.600
+sitting right next to it.
+
+15:16.100 --> 15:17.500
+It is the same size bottle,
+
+15:17.800 --> 15:18.780
+it carries the same
+
+15:18.780 --> 15:19.780
+brand architecture,
+
+15:19.780 --> 15:21.440
+and it has the exact
+
+15:21.440 --> 15:22.680
+same three dollar
+
+15:22.680 --> 15:23.240
+price tag.
+
+15:23.560 --> 15:24.520
+But the diet version
+
+15:24.520 --> 15:25.920
+relies on high-intensity
+
+15:25.920 --> 15:27.400
+non-nutritive sweeteners.
+
+15:27.840 --> 15:28.300
+It contains
+
+15:28.300 --> 15:29.880
+zero kilocalories.
+
+15:30.640 --> 15:31.340
+So from the strict
+
+15:31.340 --> 15:32.060
+perspective of
+
+15:32.060 --> 15:33.180
+material utility
+
+15:33.180 --> 15:33.820
+for energy,
+
+15:34.420 --> 15:35.420
+the retention
+
+15:35.420 --> 15:36.820
+coefficient is zero.
+
+15:37.280 --> 15:37.640
+Correct.
+
+15:38.200 --> 15:38.980
+I hand the cashier
+
+15:38.980 --> 15:39.520
+three dollars
+
+15:39.520 --> 15:40.680
+and I get zero percent
+
+15:40.680 --> 15:41.560
+of the food energy
+
+15:41.560 --> 15:42.700
+compared to the baseline.
+
+15:43.180 --> 15:44.000
+The energy has been
+
+15:44.000 --> 15:44.840
+entirely erased.
+
+15:45.080 --> 15:45.420
+It's gone.
+
+15:46.500 --> 15:46.900
+But wait,
+
+15:47.400 --> 15:48.360
+if I buy an apple,
+
+15:48.360 --> 15:49.980
+I'm buying hydration,
+
+15:50.460 --> 15:51.300
+I'm buying fiber,
+
+15:51.520 --> 15:52.240
+I'm buying energy,
+
+15:53.300 --> 15:53.920
+products aren't
+
+15:53.920 --> 15:54.680
+just one thing,
+
+15:55.320 --> 15:55.920
+how do we account
+
+15:55.920 --> 15:56.580
+for the fact that
+
+15:56.580 --> 15:57.320
+a diet soda
+
+15:57.320 --> 15:58.240
+still hydrates you?
+
+15:58.600 --> 15:59.200
+You are tapping
+
+15:59.200 --> 16:00.720
+into a vital concept
+
+16:00.720 --> 16:01.680
+Flyxion calls
+
+16:01.680 --> 16:03.080
+the vector of utilities.
+
+16:03.320 --> 16:04.220
+Vector of utilities.
+
+16:04.380 --> 16:04.680
+Yes.
+
+16:04.860 --> 16:05.780
+A product is rarely
+
+16:05.780 --> 16:07.220
+just a single utility.
+
+16:07.600 --> 16:08.500
+It is a vector,
+
+16:08.700 --> 16:09.660
+a mathematical array
+
+16:09.660 --> 16:10.380
+of multiple
+
+16:10.380 --> 16:11.720
+measurable attributes.
+
+16:12.120 --> 16:12.800
+Like a bundle
+
+16:12.800 --> 16:13.560
+of different uses.
+
+16:13.740 --> 16:14.160
+Exactly.
+
+16:14.740 --> 16:15.180
+A beverage
+
+16:15.180 --> 16:16.020
+is a vector
+
+16:16.020 --> 16:16.800
+comprised of
+
+16:16.800 --> 16:17.300
+energy,
+
+16:17.300 --> 16:18.100
+hydration,
+
+16:18.460 --> 16:19.620
+perhaps trace minerals
+
+16:19.620 --> 16:20.320
+and volume.
+
+16:20.880 --> 16:21.800
+When the manufacturer
+
+16:21.800 --> 16:23.560
+formulates a sugar-free cola,
+
+16:23.740 --> 16:24.460
+they are deliberately
+
+16:24.460 --> 16:25.820
+adjusting this vector.
+
+16:26.080 --> 16:26.260
+Right.
+
+16:26.500 --> 16:27.140
+They maintain
+
+16:27.140 --> 16:28.200
+a retention coefficient
+
+16:28.200 --> 16:28.820
+of one
+
+16:28.820 --> 16:29.480
+for hydration
+
+16:29.480 --> 16:29.980
+and volume.
+
+16:30.160 --> 16:30.800
+You are still
+
+16:30.800 --> 16:31.620
+receiving two liters
+
+16:31.620 --> 16:32.040
+of fluid,
+
+16:32.240 --> 16:33.180
+but they drop
+
+16:33.180 --> 16:33.780
+the coefficient
+
+16:33.780 --> 16:34.320
+for energy
+
+16:34.320 --> 16:35.100
+straight to zero.
+
+16:35.460 --> 16:35.760
+They haven't
+
+16:35.760 --> 16:36.540
+destroyed the product,
+
+16:36.800 --> 16:37.320
+they have simply
+
+16:37.320 --> 16:38.740
+changed its physical vector.
+
+16:39.240 --> 16:40.000
+And this is where
+
+16:40.000 --> 16:41.340
+the socioeconomic reality
+
+16:41.340 --> 16:42.160
+of the grocery store
+
+16:42.160 --> 16:43.720
+gets really uncomfortable.
+
+16:44.240 --> 16:44.840
+Because whether
+
+16:44.840 --> 16:45.680
+changing that vector
+
+16:45.680 --> 16:46.760
+is considered an upgrade
+
+16:46.760 --> 16:48.500
+or a defective product
+
+16:48.500 --> 16:49.620
+depends entirely
+
+16:49.620 --> 16:50.500
+on who is pushing
+
+16:50.500 --> 16:51.300
+the shopping cart.
+
+16:52.580 --> 16:52.780
+Yes.
+
+16:53.120 --> 16:54.100
+It exposes
+
+16:54.100 --> 16:54.960
+a massive
+
+16:54.960 --> 16:56.040
+cultural bias
+
+16:56.040 --> 16:57.160
+in how we value food.
+
+16:57.760 --> 16:58.140
+The dominant
+
+16:58.140 --> 16:59.040
+cultural presumption
+
+16:59.040 --> 16:59.760
+in wealthy
+
+16:59.760 --> 17:00.740
+developed markets
+
+17:00.740 --> 17:01.640
+is that removing
+
+17:01.640 --> 17:02.160
+calories
+
+17:02.160 --> 17:03.140
+is an inherent
+
+17:03.140 --> 17:03.800
+improvement.
+
+17:04.260 --> 17:04.440
+Right.
+
+17:04.620 --> 17:05.200
+Diet products
+
+17:05.200 --> 17:05.600
+are marketed
+
+17:05.600 --> 17:06.400
+as premium,
+
+17:06.680 --> 17:07.380
+healthier choices.
+
+17:07.640 --> 17:08.080
+Exactly.
+
+17:09.040 --> 17:09.460
+You get the
+
+17:09.460 --> 17:10.180
+sensory pleasure
+
+17:10.180 --> 17:10.800
+of sweetness
+
+17:10.800 --> 17:11.680
+without the metabolic
+
+17:11.680 --> 17:12.900
+consequence of energy.
+
+17:12.900 --> 17:14.400
+But Flyxion points out
+
+17:14.400 --> 17:15.260
+that for a very
+
+17:15.260 --> 17:16.140
+specific type
+
+17:16.140 --> 17:16.760
+of consumer,
+
+17:17.480 --> 17:18.100
+calories aren't
+
+17:18.100 --> 17:18.560
+a consequence
+
+17:18.560 --> 17:19.300
+to be avoided.
+
+17:19.640 --> 17:20.500
+They're the entire
+
+17:20.500 --> 17:21.420
+point of the purchase.
+
+17:21.820 --> 17:22.100
+Yes,
+
+17:22.300 --> 17:23.480
+they are a necessity.
+
+17:23.980 --> 17:24.940
+If you were a laborer
+
+17:24.940 --> 17:26.000
+doing 12 hours
+
+17:26.000 --> 17:27.020
+of physical construction
+
+17:27.020 --> 17:27.340
+work,
+
+17:27.420 --> 17:27.980
+or if you were
+
+17:27.980 --> 17:28.840
+managing a household
+
+17:28.840 --> 17:29.980
+on a poverty-line
+
+17:29.980 --> 17:30.300
+budget,
+
+17:30.920 --> 17:31.560
+you're relying
+
+17:31.560 --> 17:32.360
+on the sheer density
+
+17:32.360 --> 17:33.620
+of cheap food energy
+
+17:33.620 --> 17:35.120
+in that regular soda
+
+17:35.120 --> 17:36.040
+just to physically
+
+17:36.040 --> 17:36.860
+fuel your body
+
+17:36.860 --> 17:37.380
+through the day.
+
+17:37.800 --> 17:38.520
+To ground this,
+
+17:38.720 --> 17:39.500
+Flyxion cites
+
+17:39.500 --> 17:40.720
+the epidemiological
+
+17:40.720 --> 17:41.540
+research of
+
+17:41.540 --> 17:42.700
+Drewnowski and Specter
+
+17:42.700 --> 17:43.440
+from 2004.
+
+17:43.920 --> 17:44.160
+Okay,
+
+17:44.220 --> 17:44.820
+what did they find?
+
+17:45.140 --> 17:46.060
+Their research
+
+17:46.060 --> 17:47.220
+demonstrates conclusively
+
+17:47.220 --> 17:48.460
+that low-cost diets
+
+17:48.460 --> 17:49.740
+are heavily dependent
+
+17:49.740 --> 17:50.480
+on cheap,
+
+17:50.800 --> 17:51.760
+energy-dense foods,
+
+17:52.080 --> 17:52.940
+particularly sugars
+
+17:52.940 --> 17:53.420
+and fats.
+
+17:54.160 --> 17:54.920
+For the demographic
+
+17:54.920 --> 17:55.800
+relying on this
+
+17:55.800 --> 17:56.380
+cheap energy,
+
+17:56.780 --> 17:58.400
+a zero-calorie diet soda
+
+17:58.400 --> 17:59.460
+is not a premium
+
+17:59.460 --> 18:00.500
+lifestyle upgrade.
+
+18:00.600 --> 18:00.840
+Right,
+
+18:00.940 --> 18:01.920
+it's useless to them.
+
+18:02.180 --> 18:03.120
+It is essentially
+
+18:03.120 --> 18:04.280
+a defective product.
+
+18:04.520 --> 18:05.120
+It is missing
+
+18:05.120 --> 18:06.760
+the core physical utility
+
+18:06.760 --> 18:07.420
+they require.
+
+18:07.800 --> 18:08.780
+That is a bleak way
+
+18:08.780 --> 18:09.880
+to look at a Diet Coke,
+
+18:10.000 --> 18:10.800
+but mathematically
+
+18:10.800 --> 18:11.900
+you can't argue with it.
+
+18:11.960 --> 18:12.820
+You really can't.
+
+18:13.360 --> 18:14.340
+If a low-income worker
+
+18:14.340 --> 18:15.120
+accidentally buys
+
+18:15.120 --> 18:15.840
+the diet soda
+
+18:15.840 --> 18:16.600
+because the labels
+
+18:16.600 --> 18:17.180
+look similar,
+
+18:17.560 --> 18:18.620
+or if the store
+
+18:18.620 --> 18:19.160
+is sold out
+
+18:19.160 --> 18:19.980
+of the regular version,
+
+18:20.440 --> 18:21.640
+their body still requires
+
+18:21.640 --> 18:23.220
+those 840 kilocalories
+
+18:23.220 --> 18:23.720
+to function.
+
+18:24.060 --> 18:25.440
+The requirement for energy
+
+18:25.440 --> 18:26.220
+didn't disappear
+
+18:26.220 --> 18:27.400
+just because the sugar did.
+
+18:27.480 --> 18:27.960
+Exactly.
+
+18:28.360 --> 18:29.020
+Which means they now
+
+18:29.020 --> 18:30.040
+have to spend more money
+
+18:30.040 --> 18:31.240
+on a secondary product
+
+18:31.240 --> 18:32.260
+just to backfill
+
+18:32.260 --> 18:33.100
+the missing calories.
+
+18:33.480 --> 18:34.920
+And Flyxion calculates
+
+18:34.920 --> 18:36.900
+the exact economic damage
+
+18:36.900 --> 18:37.600
+of that backfilling.
+
+18:37.600 --> 18:38.520
+Let's assume
+
+18:38.520 --> 18:38.980
+the consumer
+
+18:38.980 --> 18:39.760
+tries to replace
+
+18:39.760 --> 18:41.200
+those lost kilocalories
+
+18:41.200 --> 18:42.160
+by purchasing
+
+18:42.160 --> 18:43.120
+basic bread,
+
+18:43.240 --> 18:44.060
+which is a relatively
+
+18:44.060 --> 18:45.360
+cheap source of energy.
+
+18:45.640 --> 18:46.300
+Okay, let's do the math.
+
+18:47.160 --> 18:48.040
+If bread costs
+
+18:48.040 --> 18:49.280
+approximately $2
+
+18:49.280 --> 18:51.360
+per 1,000 kilocalories,
+
+18:51.880 --> 18:53.120
+replacing the energy
+
+18:53.120 --> 18:54.320
+missing from that diet soda
+
+18:54.320 --> 18:55.220
+adds a hidden
+
+18:55.220 --> 18:56.380
+secondary cost
+
+18:56.380 --> 18:57.820
+of $1.68.
+
+18:58.420 --> 18:59.740
+So the true cost
+
+18:59.740 --> 19:00.760
+of that diet soda
+
+19:00.760 --> 19:01.540
+for someone
+
+19:01.540 --> 19:02.340
+who actually needed
+
+19:02.340 --> 19:02.840
+the energy
+
+19:02.840 --> 19:03.640
+isn't $3.
+
+19:04.000 --> 19:05.520
+It is $4.68.
+
+19:05.520 --> 19:07.680
+It is a massive
+
+19:07.680 --> 19:08.900
+invisible tax.
+
+19:09.900 --> 19:10.820
+And it happens
+
+19:10.820 --> 19:11.800
+because the market
+
+19:11.800 --> 19:13.020
+enforces this single
+
+19:13.020 --> 19:14.700
+wealthy cultural ordering
+
+19:14.700 --> 19:15.400
+that's the idea
+
+19:15.400 --> 19:16.400
+that calories are bad
+
+19:16.400 --> 19:18.120
+onto a diverse population
+
+19:18.120 --> 19:18.620
+whose members
+
+19:18.620 --> 19:19.640
+have vastly different
+
+19:19.640 --> 19:20.460
+metabolic needs
+
+19:20.460 --> 19:21.880
+and financial realities.
+
+19:22.660 --> 19:23.540
+The market structure
+
+19:23.540 --> 19:25.180
+prioritizes the preferences
+
+19:25.180 --> 19:26.460
+of the demographic
+
+19:26.460 --> 19:27.480
+that views energy
+
+19:27.480 --> 19:28.660
+as a defect
+
+19:28.660 --> 19:29.440
+to be eliminated,
+
+19:30.000 --> 19:30.600
+systematically
+
+19:30.600 --> 19:32.260
+abandoning the demographic
+
+19:32.260 --> 19:33.100
+that views energy
+
+19:33.100 --> 19:34.340
+as a vital resource.
+
+19:34.340 --> 19:35.920
+That is profound.
+
+19:36.720 --> 19:37.620
+So we've seen
+
+19:37.620 --> 19:38.460
+how a manufacturer
+
+19:38.460 --> 19:39.420
+can shrink the volume
+
+19:39.420 --> 19:40.540
+and we've seen
+
+19:40.540 --> 19:41.160
+how they can erase
+
+19:41.160 --> 19:41.580
+the energy.
+
+19:41.980 --> 19:42.040
+Right.
+
+19:42.680 --> 19:43.820
+Now we need to look at
+
+19:43.820 --> 19:44.580
+what happens
+
+19:44.580 --> 19:45.300
+when the supermarket
+
+19:45.300 --> 19:45.900
+steps in
+
+19:45.900 --> 19:46.680
+to do your chores
+
+19:46.680 --> 19:47.160
+for you.
+
+19:47.560 --> 19:48.740
+They transform the food
+
+19:48.740 --> 19:49.800
+before you even buy it
+
+19:49.800 --> 19:52.020
+and they charge you
+
+19:52.020 --> 19:53.180
+an exorbitant premium
+
+19:53.180 --> 19:54.040
+for the privilege.
+
+19:54.460 --> 19:55.100
+We are moving
+
+19:55.100 --> 19:55.860
+into the concept
+
+19:55.860 --> 19:57.340
+of household transformation.
+
+19:57.780 --> 19:57.880
+Yes.
+
+19:58.200 --> 19:58.960
+This mechanism
+
+19:58.960 --> 19:59.780
+exposes how
+
+19:59.780 --> 20:00.800
+the physical properties
+
+20:00.800 --> 20:01.360
+of our food
+
+20:01.360 --> 20:03.140
+are systematically altered
+
+20:03.140 --> 20:04.140
+not to improve
+
+20:04.140 --> 20:05.080
+the consumer's experience
+
+20:05.080 --> 20:06.040
+but to optimize
+
+20:06.040 --> 20:06.980
+the retailer's
+
+20:06.980 --> 20:07.560
+supply chain.
+
+20:08.140 --> 20:08.160
+Okay.
+
+20:08.260 --> 20:08.980
+Give us an example.
+
+20:09.400 --> 20:10.180
+The paper provides
+
+20:10.180 --> 20:11.420
+a deeply illuminating
+
+20:11.420 --> 20:12.320
+comparison between
+
+20:12.320 --> 20:13.980
+a standard loaf of bread
+
+20:13.980 --> 20:15.020
+and a box of
+
+20:15.020 --> 20:15.980
+commercial wheat crackers.
+
+20:16.440 --> 20:16.620
+Yeah.
+
+20:16.660 --> 20:17.280
+I was looking at the
+
+20:17.280 --> 20:18.180
+bread versus crackers
+
+20:18.180 --> 20:18.940
+example and
+
+20:18.940 --> 20:20.960
+my first instinct
+
+20:20.960 --> 20:21.920
+was that the crackers
+
+20:21.920 --> 20:22.860
+are a total rip-off
+
+20:22.860 --> 20:23.780
+just by weight alone.
+
+20:24.220 --> 20:25.480
+They certainly appear to be.
+
+20:25.680 --> 20:26.260
+Because you have
+
+20:26.260 --> 20:27.720
+a 600 gram loaf of bread
+
+20:27.720 --> 20:28.820
+sitting next to
+
+20:28.820 --> 20:29.740
+a 200 gram box
+
+20:29.740 --> 20:30.360
+of crackers
+
+20:30.360 --> 20:31.500
+that both cost $3
+
+20:31.500 --> 20:32.700
+so immediately
+
+20:32.700 --> 20:34.160
+I'm paying the same price
+
+20:34.160 --> 20:35.080
+for a third of the weight.
+
+20:35.960 --> 20:37.320
+But Flyxion points out
+
+20:37.320 --> 20:38.100
+that comparing them
+
+20:38.100 --> 20:39.080
+strictly by mass
+
+20:39.080 --> 20:40.160
+is the wrong way
+
+20:40.160 --> 20:40.780
+to measure it, right?
+
+20:40.840 --> 20:41.720
+Because of the water content.
+
+20:42.120 --> 20:42.560
+Exactly.
+
+20:43.020 --> 20:43.660
+A loaf of bread
+
+20:43.660 --> 20:44.720
+contains a significant
+
+20:44.720 --> 20:45.920
+percentage of water weight
+
+20:45.920 --> 20:47.100
+whereas crackers
+
+20:47.100 --> 20:48.040
+are baked to a very
+
+20:48.040 --> 20:49.160
+low moisture content.
+
+20:49.340 --> 20:49.460
+Right.
+
+20:50.020 --> 20:50.460
+Consequently,
+
+20:50.820 --> 20:52.220
+crackers are much denser
+
+20:52.220 --> 20:53.220
+in calories and fats
+
+20:53.220 --> 20:53.780
+per gram.
+
+20:54.300 --> 20:55.180
+So to perform
+
+20:55.180 --> 20:56.300
+a mathematically fair
+
+20:56.300 --> 20:57.200
+comparison of their
+
+20:57.200 --> 20:58.480
+material utility
+
+20:58.480 --> 20:59.740
+we must adjust
+
+20:59.740 --> 21:00.720
+for food energy
+
+21:00.720 --> 21:02.020
+not just physical weight.
+
+21:02.020 --> 21:03.460
+So when we map out
+
+21:03.460 --> 21:04.300
+the kilocalories
+
+21:04.300 --> 21:06.220
+the $3 loaf of bread
+
+21:06.220 --> 21:06.940
+provides roughly
+
+21:06.940 --> 21:08.400
+1500 kilocalories.
+
+21:08.860 --> 21:10.560
+The $3 box of crackers
+
+21:10.560 --> 21:11.220
+provides about
+
+21:11.220 --> 21:12.020
+900 kilocalories.
+
+21:12.900 --> 21:13.160
+Yes.
+
+21:13.500 --> 21:14.360
+If I calculate
+
+21:14.360 --> 21:16.120
+the retention coefficient
+
+21:16.120 --> 21:16.780
+for the crackers
+
+21:16.780 --> 21:17.660
+based on energy
+
+21:17.660 --> 21:19.620
+I'm keeping 60%
+
+21:19.620 --> 21:20.820
+of my purchasing power.
+
+21:21.020 --> 21:21.680
+I am losing
+
+21:21.680 --> 21:23.840
+40% of my dollar's value
+
+21:23.840 --> 21:24.820
+compared to the bread.
+
+21:25.320 --> 21:27.100
+A 40% attenuation
+
+21:27.100 --> 21:27.640
+of value.
+
+21:27.640 --> 21:29.660
+Now it is crucial
+
+21:29.660 --> 21:30.500
+to recognize
+
+21:30.500 --> 21:31.380
+that a cracker
+
+21:31.380 --> 21:32.420
+is genuinely
+
+21:32.420 --> 21:33.900
+a different physical product
+
+21:33.900 --> 21:34.820
+than a slice of bread.
+
+21:35.040 --> 21:35.120
+Sure.
+
+21:35.520 --> 21:37.100
+It has a crisp texture
+
+21:37.100 --> 21:38.320
+a savory profile
+
+21:38.320 --> 21:39.840
+and specific culinary uses.
+
+21:40.200 --> 21:41.560
+But if we are losing
+
+21:41.560 --> 21:43.300
+40% of our purchasing power
+
+21:43.300 --> 21:45.060
+we have to interrogate
+
+21:45.060 --> 21:46.800
+what that 40% premium
+
+21:46.800 --> 21:47.980
+is actually funding.
+
+21:48.620 --> 21:49.660
+Well bread
+
+21:49.660 --> 21:50.940
+is like playing Tetris
+
+21:50.940 --> 21:52.260
+with round squishy blocks
+
+21:52.260 --> 21:53.500
+that melt after five days.
+
+21:53.620 --> 21:55.180
+It is a logistical nightmare
+
+21:55.180 --> 21:56.200
+for a grocery store.
+
+21:56.580 --> 21:57.300
+It really is.
+
+21:57.300 --> 21:58.220
+And it takes up
+
+21:58.220 --> 21:58.960
+a massive amount
+
+21:58.960 --> 21:59.860
+of volumetric space
+
+21:59.860 --> 22:00.340
+on the truck.
+
+22:00.680 --> 22:01.860
+It gets crushed easily.
+
+22:02.480 --> 22:03.960
+And it is highly perishable.
+
+22:04.120 --> 22:05.160
+Like if it doesn't sell
+
+22:05.160 --> 22:05.660
+in a week
+
+22:05.660 --> 22:06.700
+it grows mold
+
+22:06.700 --> 22:07.560
+and the store
+
+22:07.560 --> 22:09.200
+takes a 100% loss
+
+22:09.200 --> 22:09.760
+on that unit.
+
+22:10.100 --> 22:11.980
+Now apply that logistical lens
+
+22:11.980 --> 22:13.260
+to the box of crackers.
+
+22:13.960 --> 22:15.340
+Crackers are baked dry
+
+22:15.340 --> 22:16.080
+which inhibits
+
+22:16.080 --> 22:17.000
+microbial growth
+
+22:17.000 --> 22:17.660
+and extends
+
+22:17.660 --> 22:18.440
+their shelf life
+
+22:18.440 --> 22:19.400
+from a few days
+
+22:19.400 --> 22:20.400
+to several months.
+
+22:20.640 --> 22:20.980
+Oh right.
+
+22:20.980 --> 22:22.620
+And they are packaged
+
+22:22.620 --> 22:23.480
+in rigid
+
+22:23.480 --> 22:25.480
+rectilinear cardboard boxes
+
+22:25.480 --> 22:26.240
+which means
+
+22:26.240 --> 22:27.440
+they are the perfect
+
+22:27.440 --> 22:28.340
+Tetris blocks.
+
+22:28.800 --> 22:29.700
+They stack flawlessly
+
+22:29.700 --> 22:30.360
+on pallets
+
+22:30.360 --> 22:32.220
+maximizing the cubic volume
+
+22:32.220 --> 22:33.320
+of a delivery truck.
+
+22:33.440 --> 22:34.740
+They don't crush easily.
+
+22:35.140 --> 22:36.020
+So the supermarket
+
+22:36.020 --> 22:37.140
+drastically reduces
+
+22:37.140 --> 22:38.160
+its spoilage risk
+
+22:38.160 --> 22:39.640
+lowers its transportation
+
+22:39.640 --> 22:40.580
+cost per calorie
+
+22:40.580 --> 22:41.720
+and maximizes
+
+22:41.720 --> 22:42.280
+its profit
+
+22:42.280 --> 22:43.100
+per square inch
+
+22:43.100 --> 22:43.760
+of shelf space.
+
+22:44.020 --> 22:44.640
+Exactly.
+
+22:45.260 --> 22:46.080
+The store is charging
+
+22:46.080 --> 22:47.300
+you a 40% premium
+
+22:47.300 --> 22:48.400
+for making their own
+
+22:48.400 --> 22:49.560
+logistical game easier.
+
+22:49.560 --> 22:50.000
+Yes.
+
+22:50.260 --> 22:51.260
+You are paying
+
+22:51.260 --> 22:52.220
+for their efficiency.
+
+22:53.100 --> 22:53.900
+But as a consumer
+
+22:53.900 --> 22:54.600
+you know
+
+22:54.600 --> 22:55.640
+if I'm hosting a party
+
+22:55.640 --> 22:56.480
+and I need a rigid
+
+22:56.480 --> 22:57.300
+dry surface
+
+22:57.300 --> 22:58.300
+to spread cheese on
+
+22:58.300 --> 22:59.820
+a floppy piece
+
+22:59.820 --> 23:00.340
+of soft bread
+
+23:00.340 --> 23:01.020
+isn't going to work.
+
+23:01.500 --> 23:02.200
+I need the physical
+
+23:02.200 --> 23:03.320
+properties of the cracker.
+
+23:03.580 --> 23:04.360
+And that objection
+
+23:04.360 --> 23:05.420
+leads us to one
+
+23:05.420 --> 23:06.560
+of the most profound
+
+23:06.560 --> 23:07.740
+theoretical concepts
+
+23:07.740 --> 23:08.580
+in Flyxion's paper
+
+23:08.580 --> 23:10.260
+household transformation
+
+23:10.260 --> 23:11.700
+denoted mathematically
+
+23:11.700 --> 23:12.820
+as delta T.
+
+23:13.000 --> 23:13.400
+Okay.
+
+23:13.640 --> 23:14.140
+Delta T.
+
+23:14.400 --> 23:14.680
+Okay.
+
+23:15.300 --> 23:16.160
+Economic models
+
+23:16.160 --> 23:16.940
+often treat
+
+23:16.940 --> 23:17.440
+the household
+
+23:17.440 --> 23:18.720
+purely as a site
+
+23:18.720 --> 23:19.420
+of consumption.
+
+23:19.560 --> 23:20.200
+a place where
+
+23:20.200 --> 23:21.500
+products just vanish.
+
+23:22.220 --> 23:22.920
+Flyxion argues
+
+23:22.920 --> 23:23.680
+that the household
+
+23:23.680 --> 23:24.340
+is actually
+
+23:24.340 --> 23:25.820
+a productive system.
+
+23:26.440 --> 23:27.200
+Consumers possess
+
+23:27.200 --> 23:27.820
+the tools
+
+23:27.820 --> 23:28.920
+and the labor capacity
+
+23:28.920 --> 23:29.620
+to perform
+
+23:29.620 --> 23:30.820
+physical transformations
+
+23:30.820 --> 23:31.560
+themselves.
+
+23:32.320 --> 23:32.880
+So if I need
+
+23:32.880 --> 23:33.920
+a rigid low moisture
+
+23:33.920 --> 23:35.140
+surface for my cheese
+
+23:35.140 --> 23:36.160
+I don't necessarily
+
+23:36.160 --> 23:36.620
+have to pay
+
+23:36.620 --> 23:37.700
+the 40% premium
+
+23:37.700 --> 23:38.400
+for the crackers.
+
+23:38.640 --> 23:39.320
+I could just
+
+23:39.320 --> 23:39.880
+take a slice
+
+23:39.880 --> 23:40.820
+of that $3 bread
+
+23:40.820 --> 23:41.840
+and put it in a toaster.
+
+23:42.320 --> 23:42.760
+Precisely.
+
+23:43.160 --> 23:44.100
+The marginal cost
+
+23:44.100 --> 23:44.680
+of toasting
+
+23:44.680 --> 23:45.520
+a slice of bread
+
+23:45.520 --> 23:46.540
+is negligible.
+
+23:46.540 --> 23:47.660
+It requires
+
+23:47.660 --> 23:48.600
+a few minutes
+
+23:48.600 --> 23:49.780
+of ambient time
+
+23:49.780 --> 23:50.540
+and a fraction
+
+23:50.540 --> 23:51.080
+of a cent
+
+23:51.080 --> 23:51.800
+in electricity
+
+23:51.800 --> 23:53.520
+utilizing an appliance
+
+23:53.520 --> 23:54.800
+you likely already own.
+
+23:55.300 --> 23:56.920
+You can transform
+
+23:56.920 --> 23:58.100
+the baseline commodity
+
+23:58.100 --> 23:59.580
+into a highly functional
+
+23:59.580 --> 24:00.180
+approximation
+
+24:00.180 --> 24:01.780
+of the premium
+
+24:01.780 --> 24:02.680
+commercial product.
+
+24:02.880 --> 24:03.880
+But let's be real here.
+
+24:04.400 --> 24:05.160
+A piece of toast
+
+24:05.160 --> 24:06.560
+is not a Ritz cracker.
+
+24:06.920 --> 24:07.520
+They have completely
+
+24:07.520 --> 24:08.600
+different fat contents,
+
+24:08.880 --> 24:09.760
+different leavening agents,
+
+24:09.920 --> 24:10.700
+different mouth feels.
+
+24:10.700 --> 24:11.500
+It is not
+
+24:11.500 --> 24:12.420
+a perfect substitution
+
+24:12.420 --> 24:13.220
+and the text
+
+24:13.220 --> 24:13.880
+is very clear
+
+24:13.880 --> 24:14.580
+on that point.
+
+24:15.100 --> 24:15.940
+A toasted piece
+
+24:15.940 --> 24:16.660
+of bread will not
+
+24:16.660 --> 24:17.820
+last for six months
+
+24:17.820 --> 24:18.320
+in a pantry
+
+24:18.320 --> 24:19.060
+like a commercial
+
+24:19.060 --> 24:19.700
+cracker will.
+
+24:20.080 --> 24:20.220
+Yeah.
+
+24:20.600 --> 24:21.420
+But the comparison
+
+24:21.420 --> 24:22.500
+serves to illustrate
+
+24:22.500 --> 24:23.340
+a much deeper
+
+24:23.340 --> 24:24.860
+sociological erosion.
+
+24:25.420 --> 24:25.940
+The loss
+
+24:25.940 --> 24:27.620
+of compositional literacy.
+
+24:28.200 --> 24:29.140
+Compositional literacy.
+
+24:29.520 --> 24:30.060
+That phrase
+
+24:30.060 --> 24:31.100
+really stuck with me.
+
+24:31.440 --> 24:32.040
+It's the ability
+
+24:32.040 --> 24:32.760
+to look at a
+
+24:32.760 --> 24:34.340
+finished packaged food
+
+24:34.340 --> 24:34.960
+and mentally
+
+24:34.960 --> 24:35.760
+deconstruct it
+
+24:35.760 --> 24:36.420
+into its raw
+
+24:36.420 --> 24:37.700
+baseline ingredients.
+
+24:38.280 --> 24:39.380
+It is the practical
+
+24:39.380 --> 24:40.600
+physical knowledge
+
+24:40.600 --> 24:41.780
+required to generate
+
+24:41.780 --> 24:42.920
+a complex food
+
+24:42.920 --> 24:44.220
+from base substrates.
+
+24:44.460 --> 24:44.580
+Yeah.
+
+24:45.060 --> 24:45.620
+Walk down any
+
+24:45.620 --> 24:46.500
+modern grocery aisle
+
+24:46.500 --> 24:47.260
+and observe how many
+
+24:47.260 --> 24:48.180
+products are sold
+
+24:48.180 --> 24:49.460
+purely on the basis
+
+24:49.460 --> 24:50.880
+of pre-transformation.
+
+24:51.720 --> 24:52.680
+Pre-grated cheese
+
+24:52.680 --> 24:53.680
+in plastic bags.
+
+24:54.060 --> 24:54.940
+Vegetables that are
+
+24:54.940 --> 24:56.380
+pre-washed and pre-chopped
+
+24:56.380 --> 24:57.720
+into plastic clamshells.
+
+24:58.320 --> 24:59.120
+Packets labeled
+
+24:59.120 --> 25:00.400
+taco seasoning.
+
+25:00.840 --> 25:01.700
+Oh, the taco seasoning
+
+25:01.700 --> 25:02.520
+gets me every time.
+
+25:02.680 --> 25:02.980
+Right.
+
+25:03.380 --> 25:04.320
+A consumer sees
+
+25:04.320 --> 25:05.320
+taco seasoning
+
+25:05.320 --> 25:06.160
+and accepts it
+
+25:06.160 --> 25:06.860
+as a distinct
+
+25:06.860 --> 25:08.040
+necessary product.
+
+25:08.460 --> 25:08.980
+Forgetting that
+
+25:08.980 --> 25:09.800
+the home alternative
+
+25:09.800 --> 25:10.760
+is simply mixing
+
+25:10.760 --> 25:12.020
+cumin, chili powder,
+
+25:12.260 --> 25:12.620
+and salt.
+
+25:12.780 --> 25:13.840
+Spices they likely
+
+25:13.840 --> 25:14.740
+already have sitting
+
+25:14.740 --> 25:15.760
+unused in their cabinet.
+
+25:16.200 --> 25:17.040
+We are being trained
+
+25:17.040 --> 25:17.740
+by the market
+
+25:17.740 --> 25:19.160
+to buy the end result.
+
+25:19.460 --> 25:20.160
+The fully assembled
+
+25:20.160 --> 25:21.280
+object instead
+
+25:21.280 --> 25:22.100
+of the ingredients.
+
+25:22.360 --> 25:22.800
+Exactly.
+
+25:23.280 --> 25:23.800
+And when you
+
+25:23.800 --> 25:24.580
+outsource that labor
+
+25:24.580 --> 25:25.260
+to the supermarket
+
+25:25.260 --> 25:25.980
+you aren't just
+
+25:25.980 --> 25:26.960
+paying a convenience fee.
+
+25:27.340 --> 25:27.940
+You are slowly
+
+25:27.940 --> 25:29.180
+dismantling your own
+
+25:29.180 --> 25:30.600
+infrastructure.
+
+25:31.300 --> 25:32.120
+That's a great
+
+25:32.120 --> 25:32.720
+way to put it.
+
+25:33.100 --> 25:33.640
+Because if you
+
+25:33.640 --> 25:34.160
+stop buying
+
+25:34.160 --> 25:34.780
+block cheese
+
+25:34.780 --> 25:35.800
+eventually you throw
+
+25:35.800 --> 25:36.620
+away your cheese grater.
+
+25:37.260 --> 25:38.100
+You stop cooking
+
+25:38.100 --> 25:38.800
+from scratch
+
+25:38.800 --> 25:39.840
+you lose the pantry
+
+25:39.840 --> 25:40.880
+space for raw spices
+
+25:40.880 --> 25:41.760
+and more importantly
+
+25:41.760 --> 25:43.040
+you lose the intuitive
+
+25:43.040 --> 25:44.440
+skill and the physical
+
+25:44.440 --> 25:45.280
+speed to do it.
+
+25:46.060 --> 25:47.000
+That is the insidious
+
+25:47.000 --> 25:47.820
+nature of losing
+
+25:47.820 --> 25:48.940
+compositional literacy.
+
+25:49.500 --> 25:49.920
+What begins
+
+25:49.920 --> 25:50.700
+as an optional
+
+25:50.700 --> 25:51.560
+minor convenience
+
+25:51.560 --> 25:52.160
+like saving
+
+25:52.160 --> 25:52.620
+two minutes
+
+25:52.620 --> 25:53.160
+grating cheese
+
+25:53.160 --> 25:54.920
+slowly calcifies
+
+25:54.920 --> 25:55.940
+into a material
+
+25:55.940 --> 25:56.640
+dependency.
+
+25:56.960 --> 25:57.080
+Wow.
+
+25:57.320 --> 25:58.000
+Once a household
+
+25:58.000 --> 25:58.840
+loses the practical
+
+25:58.840 --> 25:59.420
+knowledge,
+
+25:59.580 --> 26:00.520
+the physical tools,
+
+26:00.640 --> 26:01.560
+or the temporal
+
+26:01.560 --> 26:02.700
+bandwidth to perform
+
+26:02.700 --> 26:03.420
+these transformations
+
+26:03.420 --> 26:04.560
+they occupy
+
+26:04.560 --> 26:05.500
+a structurally
+
+26:05.500 --> 26:06.160
+compromised
+
+26:06.160 --> 26:07.000
+economic position.
+
+26:07.160 --> 26:07.500
+They're trapped.
+
+26:07.880 --> 26:08.780
+They are permanently
+
+26:08.780 --> 26:09.420
+locked into
+
+26:09.420 --> 26:10.140
+purchasing the
+
+26:10.140 --> 26:10.580
+finished
+
+26:10.580 --> 26:11.700
+pre-transformed
+
+26:11.700 --> 26:12.360
+configuration
+
+26:12.360 --> 26:13.720
+regardless of how
+
+26:13.720 --> 26:14.400
+steep the
+
+26:14.400 --> 26:15.360
+attenuation index
+
+26:15.360 --> 26:15.820
+becomes.
+
+26:16.180 --> 26:16.780
+They lose the
+
+26:16.780 --> 26:17.760
+ability to opt out.
+
+26:18.260 --> 26:18.720
+That is a
+
+26:18.720 --> 26:19.400
+terrifying
+
+26:19.400 --> 26:20.600
+loss of leverage
+
+26:20.600 --> 26:22.100
+because if you
+
+26:22.100 --> 26:23.120
+lose 40% of your
+
+26:23.120 --> 26:23.680
+value on the
+
+26:23.680 --> 26:24.020
+crackers
+
+26:24.020 --> 26:24.980
+and you lose
+
+26:24.980 --> 26:26.180
+81% on the
+
+26:26.180 --> 26:26.840
+tiny cans
+
+26:26.840 --> 26:28.280
+it's bad enough
+
+26:28.280 --> 26:28.900
+in isolation
+
+26:28.900 --> 26:30.560
+but these mechanisms
+
+26:30.560 --> 26:31.540
+don't exist in a
+
+26:31.540 --> 26:31.840
+vacuum.
+
+26:31.840 --> 26:33.000
+No, they don't.
+
+26:33.180 --> 26:33.700
+They combine.
+
+26:34.240 --> 26:35.180
+They stack on top
+
+26:35.180 --> 26:35.680
+of each other.
+
+26:35.900 --> 26:36.580
+They compound.
+
+26:37.080 --> 26:37.860
+And Flyxion
+
+26:37.860 --> 26:38.360
+provides a
+
+26:38.360 --> 26:39.360
+hypothetical model
+
+26:39.360 --> 26:40.160
+in Table 4
+
+26:40.160 --> 26:40.740
+to demonstrate
+
+26:40.740 --> 26:41.760
+exactly how
+
+26:41.760 --> 26:42.440
+devastating this
+
+26:42.440 --> 26:43.080
+compounding effect
+
+26:43.080 --> 26:44.480
+can be as a
+
+26:44.480 --> 26:45.000
+raw commodity
+
+26:45.000 --> 26:45.540
+moves through
+
+26:45.540 --> 26:46.280
+multiple stages
+
+26:46.280 --> 26:46.880
+of commercial
+
+26:46.880 --> 26:47.480
+transformation.
+
+26:48.400 --> 26:48.860
+Okay, let's
+
+26:48.860 --> 26:49.280
+trace the
+
+26:49.280 --> 26:49.760
+life cycle
+
+26:49.760 --> 26:50.380
+of a basic
+
+26:50.380 --> 26:50.660
+grain.
+
+26:51.640 --> 26:52.580
+First, the
+
+26:52.580 --> 26:53.400
+manufacturer takes
+
+26:53.400 --> 26:53.760
+the raw
+
+26:53.760 --> 26:54.800
+agricultural commodity
+
+26:54.800 --> 26:56.360
+and transforms it
+
+26:56.360 --> 26:57.000
+into a highly
+
+26:57.000 --> 26:58.060
+specialized baked
+
+26:58.060 --> 26:58.940
+snack product.
+
+26:59.180 --> 26:59.420
+Right.
+
+27:00.080 --> 27:00.820
+Let's say that
+
+27:00.820 --> 27:01.600
+product transformation
+
+27:01.600 --> 27:02.500
+applies a price
+
+27:02.500 --> 27:03.960
+multiplier of
+
+27:03.960 --> 27:05.380
+1.9 for the
+
+27:05.380 --> 27:05.980
+same baseline
+
+27:05.980 --> 27:06.480
+utility.
+
+27:07.340 --> 27:07.780
+We nearly
+
+27:07.780 --> 27:08.240
+doubled the
+
+27:08.240 --> 27:08.500
+price.
+
+27:09.200 --> 27:09.880
+Next, the
+
+27:09.880 --> 27:10.780
+manufacturer decides
+
+27:10.780 --> 27:11.660
+to package this
+
+27:11.660 --> 27:12.420
+snack not in a
+
+27:12.420 --> 27:13.900
+large bulk box
+
+27:13.900 --> 27:14.620
+but in a
+
+27:14.620 --> 27:15.560
+multi-pack of
+
+27:15.560 --> 27:16.220
+single-serve
+
+27:16.220 --> 27:17.600
+individual plastic
+
+27:17.600 --> 27:18.000
+bags.
+
+27:18.200 --> 27:18.640
+Okay, more
+
+27:18.640 --> 27:19.080
+packaging.
+
+27:19.720 --> 27:20.680
+Yes, this
+
+27:20.680 --> 27:21.660
+packaging subdivision
+
+27:21.660 --> 27:22.520
+applies another
+
+27:22.520 --> 27:23.620
+multiplier of
+
+27:23.620 --> 27:24.380
+1.7.
+
+27:24.960 --> 27:26.080
+Then, they wrap
+
+27:26.080 --> 27:26.900
+the product in the
+
+27:26.900 --> 27:28.080
+marketing architecture
+
+27:28.080 --> 27:29.100
+of a premium
+
+27:29.100 --> 27:30.640
+organic lifestyle
+
+27:30.640 --> 27:31.100
+brand.
+
+27:31.820 --> 27:32.160
+The brand
+
+27:32.160 --> 27:32.720
+differentiation
+
+27:32.720 --> 27:33.500
+applies a
+
+27:33.500 --> 27:34.220
+multiplier of
+
+27:34.220 --> 27:35.060
+1.8.
+
+27:35.680 --> 27:36.360
+And finally,
+
+27:36.900 --> 27:37.420
+instead of
+
+27:37.420 --> 27:38.060
+selling it at a
+
+27:38.060 --> 27:39.080
+massive discount
+
+27:39.080 --> 27:39.920
+supermarket where
+
+27:39.920 --> 27:40.720
+margins are thin,
+
+27:41.320 --> 27:42.020
+they distribute it
+
+27:42.020 --> 27:43.320
+to a boutique
+
+27:43.320 --> 27:44.200
+convenience store
+
+27:44.200 --> 27:45.060
+or an airport
+
+27:45.060 --> 27:46.400
+kiosk, which
+
+27:46.400 --> 27:47.300
+applies a distribution
+
+27:47.300 --> 27:48.140
+multiplier of
+
+27:48.140 --> 27:48.800
+2.4.
+
+27:48.800 --> 27:49.560
+So, we have
+
+27:49.560 --> 27:50.220
+1.9
+
+27:50.220 --> 27:50.860
+multiplied by
+
+27:50.860 --> 27:51.600
+1.7
+
+27:51.600 --> 27:52.220
+multiplied by
+
+27:52.220 --> 27:52.940
+1.8
+
+27:52.940 --> 27:53.620
+multiplied by
+
+27:53.620 --> 27:54.320
+2.4.
+
+27:54.860 --> 27:55.460
+The cumulative
+
+27:55.460 --> 27:56.660
+attenuation index
+
+27:56.660 --> 27:57.420
+reaches an
+
+27:57.420 --> 27:58.440
+astounding
+
+27:58.440 --> 28:00.220
+13.95.
+
+28:00.860 --> 28:01.620
+You are paying
+
+28:01.620 --> 28:02.700
+nearly 14
+
+28:02.700 --> 28:03.660
+times the
+
+28:03.660 --> 28:04.460
+baseline price
+
+28:04.460 --> 28:05.220
+for the
+
+28:05.220 --> 28:05.620
+underlying
+
+28:05.620 --> 28:06.600
+physical utility.
+
+28:07.080 --> 28:07.460
+It is
+
+28:07.460 --> 28:07.860
+massive.
+
+28:08.600 --> 28:09.140
+The retention
+
+28:09.140 --> 28:10.240
+coefficient, the
+
+28:10.240 --> 28:11.120
+actual purchasing
+
+28:11.120 --> 28:11.660
+power that
+
+28:11.660 --> 28:12.200
+survives this
+
+28:12.200 --> 28:12.580
+gauntlet,
+
+28:13.080 --> 28:13.640
+shrinks to a
+
+28:13.640 --> 28:15.720
+microscopic 7.2%.
+
+28:15.720 --> 28:17.380
+Almost 93%
+
+28:17.380 --> 28:17.940
+of your dollar
+
+28:17.940 --> 28:18.580
+just went to
+
+28:18.580 --> 28:19.500
+plastic bags,
+
+28:19.720 --> 28:20.760
+advertising, and
+
+28:20.760 --> 28:21.300
+a convenience
+
+28:21.300 --> 28:22.120
+store markup.
+
+28:22.520 --> 28:23.440
+And while 14
+
+28:23.440 --> 28:24.360
+times the price
+
+28:24.360 --> 28:25.120
+sounds extreme,
+
+28:25.820 --> 28:26.460
+none of those
+
+28:26.460 --> 28:27.280
+individual steps
+
+28:27.280 --> 28:28.020
+are unrealistic.
+
+28:28.700 --> 28:29.320
+We see a
+
+28:29.320 --> 28:30.760
+1.7 times
+
+28:30.760 --> 28:31.460
+premium for
+
+28:31.460 --> 28:31.940
+single-serve
+
+28:31.940 --> 28:32.840
+bags all the
+
+28:32.840 --> 28:33.200
+time.
+
+28:33.720 --> 28:34.020
+They are
+
+28:34.020 --> 28:35.140
+entirely plausible
+
+28:35.140 --> 28:35.740
+everyday
+
+28:35.740 --> 28:36.460
+multipliers.
+
+28:36.980 --> 28:37.260
+And this
+
+28:37.260 --> 28:37.800
+compounding
+
+28:37.800 --> 28:38.220
+effect is
+
+28:38.220 --> 28:38.640
+driven by
+
+28:38.640 --> 28:39.220
+incredibly
+
+28:39.220 --> 28:39.700
+robust
+
+28:39.700 --> 28:40.200
+economic
+
+28:40.200 --> 28:40.700
+forces.
+
+28:41.340 --> 28:42.040
+Okay, let's
+
+28:42.040 --> 28:42.380
+talk about
+
+28:42.380 --> 28:42.920
+those forces.
+
+28:43.620 --> 28:44.040
+Flyxion
+
+28:44.040 --> 28:44.660
+anchors this
+
+28:44.660 --> 28:45.320
+in several
+
+28:45.320 --> 28:45.880
+foundational
+
+28:45.880 --> 28:46.380
+economic
+
+28:46.380 --> 28:46.740
+theories.
+
+28:47.280 --> 28:47.700
+The first
+
+28:47.700 --> 28:48.280
+is price
+
+28:48.280 --> 28:48.860
+discrimination,
+
+28:49.220 --> 28:49.400
+drawing
+
+28:49.400 --> 28:49.940
+specifically
+
+28:49.940 --> 28:50.460
+on the
+
+28:50.460 --> 28:51.440
+1996 work
+
+28:51.440 --> 28:51.740
+of
+
+28:51.740 --> 28:52.140
+Deneckere
+
+28:52.140 --> 28:52.340
+and
+
+28:52.340 --> 28:52.820
+McAfee.
+
+28:53.340 --> 28:53.580
+What's
+
+28:53.580 --> 28:53.880
+the core
+
+28:53.880 --> 28:54.440
+premise there?
+
+28:55.080 --> 28:55.360
+The core
+
+28:55.360 --> 28:55.920
+premise of
+
+28:55.920 --> 28:56.220
+price
+
+28:56.220 --> 28:56.600
+discrimination
+
+28:56.600 --> 28:57.320
+is that
+
+28:57.320 --> 28:57.880
+a seller
+
+28:57.880 --> 28:58.360
+wants to
+
+28:58.360 --> 28:58.940
+extract the
+
+28:58.940 --> 28:59.500
+maximum
+
+28:59.500 --> 29:00.460
+possible price
+
+29:00.460 --> 29:01.000
+from every
+
+29:01.000 --> 29:01.580
+single buyer
+
+29:01.580 --> 29:02.420
+based on
+
+29:02.420 --> 29:02.820
+what that
+
+29:02.820 --> 29:03.580
+specific buyer
+
+29:03.580 --> 29:03.980
+is willing
+
+29:03.980 --> 29:04.320
+to pay.
+
+29:04.700 --> 29:04.800
+Right.
+
+29:05.180 --> 29:05.740
+So if I'm
+
+29:05.740 --> 29:06.160
+a billionaire,
+
+29:06.720 --> 29:07.280
+I don't care
+
+29:07.280 --> 29:07.660
+if a snack
+
+29:07.660 --> 29:08.540
+costs 14
+
+29:08.540 --> 29:09.180
+times more.
+
+29:09.740 --> 29:10.060
+I'll just
+
+29:10.060 --> 29:10.460
+buy it.
+
+29:10.880 --> 29:11.540
+But if I'm
+
+29:11.540 --> 29:11.880
+on a strict
+
+29:11.880 --> 29:12.820
+budget, I
+
+29:12.820 --> 29:13.340
+will absolutely
+
+29:13.340 --> 29:14.140
+refuse to
+
+29:14.140 --> 29:14.480
+buy it.
+
+29:14.940 --> 29:15.360
+Exactly.
+
+29:15.360 --> 29:16.340
+So the
+
+29:16.340 --> 29:17.100
+manufacturer has
+
+29:17.100 --> 29:17.540
+to figure out
+
+29:17.540 --> 29:17.960
+a way to
+
+29:17.960 --> 29:18.400
+sell the
+
+29:18.400 --> 29:19.460
+14 times
+
+29:19.460 --> 29:20.420
+premium version
+
+29:20.420 --> 29:20.940
+to the
+
+29:20.940 --> 29:22.140
+billionaire while
+
+29:22.140 --> 29:22.660
+still offering
+
+29:22.660 --> 29:23.060
+a cheap
+
+29:23.060 --> 29:23.540
+version to
+
+29:23.540 --> 29:24.680
+me so they
+
+29:24.680 --> 29:25.000
+don't lose
+
+29:25.000 --> 29:25.560
+my business.
+
+29:25.820 --> 29:26.140
+Exactly.
+
+29:26.980 --> 29:27.320
+They must
+
+29:27.320 --> 29:28.020
+create versions
+
+29:28.020 --> 29:28.620
+of the product
+
+29:28.620 --> 29:29.620
+that automatically
+
+29:29.620 --> 29:30.480
+sort consumers.
+
+29:30.700 --> 29:31.060
+However,
+
+29:31.760 --> 29:32.240
+Deneckere and
+
+29:32.240 --> 29:33.080
+McAfee point out
+
+29:33.080 --> 29:33.840
+a fascinating
+
+29:33.840 --> 29:34.340
+dynamic.
+
+29:34.780 --> 29:35.160
+What is it?
+
+29:35.500 --> 29:36.080
+If the cheap
+
+29:36.080 --> 29:36.780
+version is too
+
+29:36.780 --> 29:37.740
+good, the
+
+29:37.740 --> 29:38.440
+wealthy consumer
+
+29:38.440 --> 29:39.040
+will just buy
+
+29:39.040 --> 29:39.400
+the cheap
+
+29:39.400 --> 29:40.360
+version and the
+
+29:40.360 --> 29:41.260
+manufacturer loses
+
+29:41.260 --> 29:41.780
+the premium
+
+29:41.780 --> 29:42.200
+margin.
+
+29:42.320 --> 29:42.660
+Of course.
+
+29:42.660 --> 29:44.120
+Therefore, the
+
+29:44.120 --> 29:45.060
+most profitable
+
+29:45.060 --> 29:46.220
+strategy is often
+
+29:46.220 --> 29:47.320
+to deliberately
+
+29:47.320 --> 29:48.740
+damage or degrade
+
+29:48.740 --> 29:49.120
+the cheap
+
+29:49.120 --> 29:50.200
+version, making
+
+29:50.200 --> 29:51.160
+it sufficiently
+
+29:51.160 --> 29:52.300
+unattractive that
+
+29:52.300 --> 29:52.780
+the wealthy
+
+29:52.780 --> 29:53.600
+buyer refuses
+
+29:53.600 --> 29:54.100
+to purchase
+
+29:54.100 --> 29:54.380
+it.
+
+29:54.860 --> 29:55.660
+It's like the
+
+29:55.660 --> 29:56.320
+old story of
+
+29:56.320 --> 29:57.160
+the 19th century
+
+29:57.160 --> 29:57.880
+railroads in
+
+29:57.880 --> 29:58.260
+France.
+
+29:58.380 --> 29:58.660
+Yes.
+
+29:58.840 --> 29:59.220
+They literally
+
+29:59.220 --> 29:59.840
+took the roofs
+
+29:59.840 --> 30:00.320
+off the third
+
+30:00.320 --> 30:01.060
+class carriages,
+
+30:01.460 --> 30:02.000
+not because a
+
+30:02.000 --> 30:03.220
+wooden roof was
+
+30:03.220 --> 30:04.060
+that expensive to
+
+30:04.060 --> 30:05.360
+build, but because
+
+30:05.360 --> 30:05.920
+they needed to
+
+30:05.920 --> 30:06.620
+make third class
+
+30:06.620 --> 30:07.900
+miserable enough
+
+30:07.900 --> 30:09.000
+that anyone with
+
+30:09.000 --> 30:10.080
+money would be
+
+30:10.080 --> 30:10.880
+forced to pay for
+
+30:10.880 --> 30:11.780
+a second class
+
+30:11.780 --> 30:12.380
+ticket just to
+
+30:12.380 --> 30:12.940
+avoid the rain.
+
+30:13.220 --> 30:13.600
+That is the
+
+30:13.600 --> 30:14.760
+perfect historical
+
+30:14.760 --> 30:15.240
+parallel.
+
+30:15.700 --> 30:16.120
+In the modern
+
+30:16.120 --> 30:16.780
+grocery store, they
+
+30:16.780 --> 30:17.260
+don't tear the
+
+30:17.260 --> 30:18.280
+roof off, they
+
+30:18.280 --> 30:19.060
+just use friction.
+
+30:19.580 --> 30:19.900
+Friction.
+
+30:20.340 --> 30:20.600
+Right.
+
+30:20.780 --> 30:21.220
+They put the
+
+30:21.220 --> 30:22.040
+economical two
+
+30:22.040 --> 30:22.680
+liter bottle on
+
+30:22.680 --> 30:23.340
+the bottom shelf
+
+30:23.340 --> 30:23.860
+where you have to
+
+30:23.860 --> 30:24.580
+stoop to get it.
+
+30:24.880 --> 30:25.760
+They stock it
+
+30:25.760 --> 30:26.720
+sparsely so it's
+
+30:26.720 --> 30:27.800
+frequently sold out.
+
+30:28.100 --> 30:28.940
+Or they refuse to
+
+30:28.940 --> 30:29.500
+sell it cold.
+
+30:29.800 --> 30:30.200
+Yes.
+
+30:30.640 --> 30:31.200
+Forcing you to
+
+30:31.200 --> 30:32.040
+buy the refrigerated
+
+30:32.040 --> 30:33.000
+premium single
+
+30:33.000 --> 30:34.200
+serve bottle if you
+
+30:34.200 --> 30:34.680
+want to drink it
+
+30:34.680 --> 30:35.080
+immediately.
+
+30:35.640 --> 30:36.440
+They engineer the
+
+30:36.440 --> 30:37.340
+environment to nudge
+
+30:37.340 --> 30:38.160
+anyone who can
+
+30:38.160 --> 30:39.460
+afford it away from
+
+30:39.460 --> 30:39.900
+the baseline.
+
+30:40.720 --> 30:41.460
+And this brings us
+
+30:41.460 --> 30:42.000
+to the second
+
+30:42.000 --> 30:42.740
+economic theory
+
+30:42.740 --> 30:43.440
+Flyxion leans
+
+30:43.440 --> 30:44.600
+on, which explains
+
+30:44.600 --> 30:45.160
+why we don't
+
+30:45.160 --> 30:45.960
+usually notice this
+
+30:45.960 --> 30:46.340
+happening.
+
+30:46.900 --> 30:47.840
+It's a theory of
+
+30:47.840 --> 30:48.780
+shrouded attributes
+
+30:48.780 --> 30:49.760
+from Gabaix's and
+
+30:49.760 --> 30:50.840
+Laibson's 2006
+
+30:50.840 --> 30:51.260
+work.
+
+30:51.980 --> 30:52.560
+In any retail
+
+30:52.560 --> 30:53.480
+transaction, a
+
+30:53.480 --> 30:54.600
+product has salient
+
+30:54.600 --> 30:55.500
+attributes, the
+
+30:55.500 --> 30:56.400
+incredibly obvious
+
+30:56.400 --> 30:57.240
+features that demand
+
+30:57.240 --> 30:58.600
+your attention, and
+
+30:58.600 --> 30:59.680
+shrouded attributes,
+
+30:59.980 --> 31:00.940
+which are obfuscated
+
+31:00.940 --> 31:01.360
+or hidden.
+
+31:01.780 --> 31:01.860
+Right.
+
+31:02.120 --> 31:03.260
+In a supermarket, the
+
+31:03.260 --> 31:04.160
+shelf price is the
+
+31:04.160 --> 31:05.180
+ultimate salient
+
+31:05.180 --> 31:05.600
+attribute.
+
+31:06.200 --> 31:07.380
+The $3 price tag is
+
+31:07.380 --> 31:08.700
+printed in large, bold
+
+31:08.700 --> 31:09.300
+typography.
+
+31:09.560 --> 31:10.580
+It is highly visible
+
+31:10.580 --> 31:11.620
+and consumers are
+
+31:11.620 --> 31:12.460
+highly sensitive to
+
+31:12.460 --> 31:12.600
+it.
+
+31:12.980 --> 31:13.880
+If the price goes up
+
+31:13.880 --> 31:15.100
+to $4, you notice
+
+31:15.100 --> 31:15.960
+immediately and you
+
+31:15.960 --> 31:16.740
+might switch brands.
+
+31:17.440 --> 31:18.100
+But the actual
+
+31:18.100 --> 31:19.360
+physical utility, the
+
+31:19.360 --> 31:20.660
+kilocalories, the
+
+31:20.660 --> 31:21.800
+exact gram weight, the
+
+31:21.800 --> 31:23.400
+retention coefficient, is
+
+31:23.400 --> 31:23.900
+shrouded.
+
+31:24.520 --> 31:25.360
+It's buried in the
+
+31:25.360 --> 31:26.560
+microscopic nutritional
+
+31:26.560 --> 31:27.400
+text on the back of
+
+31:27.400 --> 31:27.820
+the package.
+
+31:28.220 --> 31:29.360
+Or it requires you to
+
+31:29.360 --> 31:30.480
+do mental division in
+
+31:30.480 --> 31:30.940
+the middle of a
+
+31:30.940 --> 31:31.480
+crowded aisle.
+
+31:32.000 --> 31:32.480
+Precisely.
+
+31:32.860 --> 31:33.680
+Because the price is
+
+31:33.680 --> 31:34.980
+salient and the utility
+
+31:34.980 --> 31:36.800
+is shrouded, market
+
+31:36.800 --> 31:37.640
+competition forces
+
+31:37.640 --> 31:38.680
+sellers to keep the
+
+31:38.680 --> 31:40.180
+$3 price tag perfectly
+
+31:40.180 --> 31:41.400
+stable, while they
+
+31:41.400 --> 31:43.020
+quietly cannibalize the
+
+31:43.020 --> 31:44.060
+shrouded utility to
+
+31:44.060 --> 31:45.200
+expand their margins.
+
+31:45.560 --> 31:45.980
+They shrink the
+
+31:45.980 --> 31:47.200
+volume, they remove
+
+31:47.200 --> 31:48.280
+the energy, they
+
+31:48.280 --> 31:49.180
+increase the packaging
+
+31:49.180 --> 31:49.700
+ratio.
+
+31:50.280 --> 31:51.000
+And they rely on the
+
+31:51.000 --> 31:51.800
+fact that discovering
+
+31:51.800 --> 31:52.960
+this utility loss
+
+31:52.960 --> 31:54.560
+requires mental labor.
+
+31:55.260 --> 31:56.100
+Which perfectly sets
+
+31:56.100 --> 31:57.020
+up the third theory,
+
+31:57.240 --> 31:59.080
+search costs, citing
+
+31:59.080 --> 32:00.360
+Salop and Stiglitz from
+
+32:00.360 --> 32:02.440
+1977 and referencing
+
+32:02.440 --> 32:03.620
+David Caplovitz's
+
+32:03.620 --> 32:05.440
+seminal 1963 book,
+
+32:05.620 --> 32:06.660
+The Poor Pay More.
+
+32:06.660 --> 32:07.480
+Yes, the poor pay
+
+32:07.480 --> 32:07.800
+more.
+
+32:08.360 --> 32:09.200
+Because the market
+
+32:09.200 --> 32:10.420
+structurally punishes
+
+32:10.420 --> 32:11.300
+anyone who cannot
+
+32:11.300 --> 32:12.820
+dedicate time and
+
+32:12.820 --> 32:13.920
+cognitive energy to
+
+32:13.920 --> 32:14.740
+comparing prices.
+
+32:15.540 --> 32:16.080
+If a shopper is
+
+32:16.080 --> 32:17.120
+exhausted after a
+
+32:17.120 --> 32:18.740
+10-hour shift, if they
+
+32:18.740 --> 32:19.720
+are rushing to pick up
+
+32:19.720 --> 32:21.020
+children, or if they
+
+32:21.020 --> 32:21.740
+simply lack the
+
+32:21.740 --> 32:23.120
+mathematical fluency to
+
+32:23.120 --> 32:24.100
+instantly calculate
+
+32:24.100 --> 32:24.720
+unit price
+
+32:24.720 --> 32:25.960
+differentials, they are
+
+32:25.960 --> 32:27.060
+going to default to the
+
+32:27.060 --> 32:28.100
+salient packaged
+
+32:28.100 --> 32:28.660
+convenience.
+
+32:29.380 --> 32:30.120
+To just grab what's
+
+32:30.120 --> 32:30.280
+there.
+
+32:31.160 --> 32:32.500
+The supermarket acts
+
+32:32.500 --> 32:33.120
+as a regressive
+
+32:33.120 --> 32:34.000
+sorting algorithm.
+
+32:34.600 --> 32:35.340
+It extracts the
+
+32:35.340 --> 32:36.420
+highest margins, the
+
+32:36.420 --> 32:37.140
+most brutal
+
+32:37.140 --> 32:38.560
+attenuation, from
+
+32:38.560 --> 32:39.820
+the exact populations
+
+32:39.820 --> 32:40.640
+who have the least
+
+32:40.640 --> 32:41.740
+time and energy to
+
+32:41.740 --> 32:42.320
+defend their
+
+32:42.320 --> 32:43.040
+purchasing power.
+
+32:43.540 --> 32:44.480
+Because if we just
+
+32:44.480 --> 32:46.040
+look synchronically at
+
+32:46.040 --> 32:46.820
+a snapshot of the
+
+32:46.820 --> 32:48.720
+shelf today, the math
+
+32:48.720 --> 32:49.760
+says we're fine as
+
+32:49.760 --> 32:50.680
+long as there is still
+
+32:50.680 --> 32:51.900
+a cheap option hiding
+
+32:51.900 --> 32:52.820
+on the bottom shelf for
+
+32:52.820 --> 32:53.420
+the people who are
+
+32:53.420 --> 32:54.680
+desperate enough to
+
+32:54.680 --> 32:55.320
+search for it.
+
+32:55.400 --> 32:56.260
+Right, synchronic
+
+32:56.260 --> 32:56.700
+measurement.
+
+32:57.080 --> 32:58.220
+But this leads us to
+
+32:58.220 --> 32:59.340
+the most terrifying part
+
+32:59.340 --> 33:00.360
+of Flyxion's analysis,
+
+33:01.200 --> 33:02.020
+diachronic change.
+
+33:02.600 --> 33:03.580
+What happens when the
+
+33:03.580 --> 33:04.600
+bottom shelf gets wiped
+
+33:04.600 --> 33:05.220
+out entirely?
+
+33:05.880 --> 33:06.840
+This is the crux of
+
+33:06.840 --> 33:07.320
+the problem.
+
+33:08.140 --> 33:09.360
+We must understand the
+
+33:09.360 --> 33:10.160
+critical difference
+
+33:10.160 --> 33:11.300
+between the synchronic
+
+33:11.300 --> 33:12.700
+presence of a premium
+
+33:12.700 --> 33:14.100
+option and the
+
+33:14.100 --> 33:15.660
+diachronic elimination of
+
+33:15.660 --> 33:16.380
+the baseline.
+
+33:16.640 --> 33:17.760
+Okay, break those down
+
+33:17.760 --> 33:18.120
+for us.
+
+33:18.700 --> 33:19.520
+Synchronic means
+
+33:19.520 --> 33:20.640
+measuring things at one
+
+33:20.640 --> 33:21.820
+specific moment in time,
+
+33:22.080 --> 33:23.060
+looking at the shelf
+
+33:23.060 --> 33:23.460
+today.
+
+33:24.240 --> 33:25.080
+Diachronic means
+
+33:25.080 --> 33:25.800
+measuring how that
+
+33:25.800 --> 33:27.160
+shelf changes across a
+
+33:27.160 --> 33:28.800
+span of time, looking at
+
+33:28.800 --> 33:29.780
+it over five or ten
+
+33:29.780 --> 33:30.160
+years.
+
+33:30.500 --> 33:31.540
+Okay, so if a brand
+
+33:31.540 --> 33:32.740
+introduces a fancy,
+
+33:32.740 --> 33:34.000
+expensive four-pack of
+
+33:34.000 --> 33:35.100
+miniature cans today,
+
+33:35.720 --> 33:37.700
+synchronically, it doesn't
+
+33:37.700 --> 33:38.280
+hurt me at all.
+
+33:38.340 --> 33:39.520
+I can just ignore it and
+
+33:39.520 --> 33:40.800
+keep buying my cheap two-liter
+
+33:40.800 --> 33:41.100
+bottle.
+
+33:41.460 --> 33:41.820
+Correct.
+
+33:41.820 --> 33:43.140
+The introduction of a
+
+33:43.140 --> 33:44.200
+premium tier is not
+
+33:44.200 --> 33:45.640
+inherently damaging if the
+
+33:45.640 --> 33:47.060
+baseline remains intact.
+
+33:47.400 --> 33:47.500
+Right.
+
+33:47.700 --> 33:49.360
+But diachronically, across
+
+33:49.360 --> 33:50.840
+time, what if the
+
+33:50.840 --> 33:52.260
+manufacturer realizes the
+
+33:52.260 --> 33:53.260
+two-liter bottle is
+
+33:53.260 --> 33:54.320
+dragging down their overall
+
+33:54.320 --> 33:55.120
+profit margins?
+
+33:55.480 --> 33:57.280
+What if they slowly phase
+
+33:57.280 --> 33:57.680
+it out?
+
+33:57.900 --> 33:58.320
+Oh no.
+
+33:58.320 --> 33:59.620
+What if the three-dollar
+
+33:59.620 --> 34:00.980
+two-liter bottle completely
+
+34:00.980 --> 34:02.020
+disappears from the market
+
+34:02.020 --> 34:03.460
+and the four-dollar
+
+34:03.460 --> 34:04.500
+four-pack of miniature
+
+34:04.500 --> 34:05.620
+cans becomes the
+
+34:05.620 --> 34:06.520
+absolute cheapest
+
+34:06.520 --> 34:07.580
+available option for
+
+34:07.580 --> 34:08.180
+that beverage?
+
+34:08.420 --> 34:09.640
+Okay, if the two-liter's
+
+34:09.640 --> 34:11.980
+gone and the tiny cans
+
+34:11.980 --> 34:12.860
+are the cheapest thing
+
+34:12.860 --> 34:14.100
+left, wait,
+
+34:14.520 --> 34:15.700
+mathematically that means
+
+34:15.700 --> 34:16.640
+the tiny cans become
+
+34:16.640 --> 34:17.240
+the new baseline.
+
+34:17.560 --> 34:17.920
+Exactly.
+
+34:18.580 --> 34:20.220
+The synchronic math
+
+34:20.220 --> 34:20.760
+resets.
+
+34:21.360 --> 34:21.820
+The retention
+
+34:21.820 --> 34:22.800
+coefficient for those
+
+34:22.800 --> 34:23.840
+tiny cans instantly
+
+34:23.840 --> 34:25.820
+becomes 100% because
+
+34:25.820 --> 34:27.020
+there is no longer a
+
+34:27.020 --> 34:28.080
+cheaper alternative on the
+
+34:28.080 --> 34:28.820
+shelf to compare them
+
+34:28.820 --> 34:29.200
+against.
+
+34:29.340 --> 34:29.680
+Wow.
+
+34:30.280 --> 34:31.120
+If you only look at the
+
+34:31.120 --> 34:32.280
+shelf today, the math
+
+34:32.280 --> 34:33.420
+tells you your dollar is
+
+34:33.420 --> 34:34.480
+perfectly efficient.
+
+34:34.980 --> 34:36.120
+But my dollar is not
+
+34:36.120 --> 34:36.480
+efficient.
+
+34:37.000 --> 34:38.220
+My purchasing power just
+
+34:38.220 --> 34:39.320
+got annihilated.
+
+34:39.500 --> 34:40.520
+I'm now forced to pay
+
+34:40.520 --> 34:42.180
+$8 a liter for something
+
+34:42.180 --> 34:42.880
+that used to cost me
+
+34:42.880 --> 34:43.720
+$1.50.
+
+34:44.220 --> 34:46.020
+This systemic erasure is
+
+34:46.020 --> 34:47.240
+why Flyxion introduces
+
+34:47.240 --> 34:48.480
+a new metric, the
+
+34:48.480 --> 34:49.580
+Displacement Index, or
+
+34:49.580 --> 34:50.280
+D sub U.
+
+34:50.580 --> 34:51.280
+What does that track?
+
+34:51.480 --> 34:52.880
+The Displacement Index is a
+
+34:52.880 --> 34:54.020
+diachronic measurement.
+
+34:54.360 --> 34:55.520
+It tracks the minimum
+
+34:55.520 --> 34:57.000
+obtainable unit price for
+
+34:57.000 --> 34:58.360
+a specific physical
+
+34:58.360 --> 35:00.300
+utility today and
+
+35:00.300 --> 35:01.240
+divides it by the
+
+35:01.240 --> 35:02.320
+minimum obtainable unit
+
+35:02.320 --> 35:03.200
+price from a point in
+
+35:03.200 --> 35:03.800
+the past.
+
+35:04.240 --> 35:04.720
+I see.
+
+35:05.020 --> 35:05.900
+When a baseline product
+
+35:05.900 --> 35:06.900
+is discontinued, the
+
+35:06.900 --> 35:08.140
+Displacement Index spikes
+
+35:08.140 --> 35:09.560
+dramatically above one,
+
+35:10.140 --> 35:11.340
+permanently recording the
+
+35:11.340 --> 35:12.300
+deterioration of your
+
+35:12.300 --> 35:13.260
+purchasing power across
+
+35:13.260 --> 35:13.600
+time.
+
+35:13.740 --> 35:15.040
+This completely exposes the
+
+35:15.040 --> 35:15.900
+flaw in how we measure
+
+35:15.900 --> 35:16.340
+inflation.
+
+35:16.540 --> 35:17.620
+It absolutely does.
+
+35:17.740 --> 35:18.400
+If the government's
+
+35:18.400 --> 35:19.520
+consumer price index, the
+
+35:19.520 --> 35:21.280
+CPI, is just tracking the
+
+35:21.280 --> 35:22.340
+quote-unquote cheapest
+
+35:22.340 --> 35:23.780
+available soda in a
+
+35:23.780 --> 35:25.500
+basket of goods, and the
+
+35:25.500 --> 35:26.480
+cheapest available soda is
+
+35:26.480 --> 35:27.920
+now a tiny premium-priced
+
+35:27.920 --> 35:30.020
+can, the CPI might
+
+35:30.020 --> 35:31.440
+register a modest price
+
+35:31.440 --> 35:32.640
+increase, but it
+
+35:32.640 --> 35:33.780
+completely fails to
+
+35:33.780 --> 35:34.860
+capture the catastrophic
+
+35:34.860 --> 35:37.400
+81% loss of physical
+
+35:37.400 --> 35:37.900
+utility.
+
+35:38.780 --> 35:39.680
+You have hit on a
+
+35:39.680 --> 35:41.100
+profound macroeconomic
+
+35:41.100 --> 35:41.700
+blind spot.
+
+35:42.460 --> 35:43.820
+Aggregate price indices are
+
+35:43.820 --> 35:45.340
+incredibly vulnerable when
+
+35:45.340 --> 35:46.880
+the physical composition of
+
+35:46.880 --> 35:47.800
+the retail assortment
+
+35:47.800 --> 35:48.380
+degrades.
+
+35:48.520 --> 35:49.660
+It's basically invisible to
+
+35:49.660 --> 35:49.760
+them.
+
+35:50.320 --> 35:51.820
+This is the true structural
+
+35:51.820 --> 35:53.020
+definition of shrinkflation.
+
+35:53.020 --> 35:54.700
+It is not merely a chocolate
+
+35:54.700 --> 35:56.100
+bar getting 10 grams lighter.
+
+35:56.560 --> 35:58.140
+It is the diachronic,
+
+35:58.560 --> 36:00.320
+progressive discontinuation
+
+36:00.320 --> 36:01.400
+of budget lines.
+
+36:01.560 --> 36:01.720
+Yeah.
+
+36:01.720 --> 36:03.280
+It is the silent, systematic
+
+36:03.280 --> 36:04.640
+removal of economical
+
+36:04.640 --> 36:06.500
+staples, forcing the entire
+
+36:06.500 --> 36:08.320
+consumer base up the price
+
+36:08.320 --> 36:08.660
+ladder.
+
+36:09.040 --> 36:10.520
+The premium option stops being
+
+36:10.520 --> 36:12.220
+a luxury choice, and it
+
+36:12.220 --> 36:12.900
+becomes the mandatory
+
+36:12.900 --> 36:14.420
+material condition under which
+
+36:14.420 --> 36:15.960
+everyone has to survive.
+
+36:16.380 --> 36:16.780
+Exactly.
+
+36:17.440 --> 36:18.560
+And dealing with this, the
+
+36:18.560 --> 36:19.840
+constantly shifting baselines,
+
+36:19.840 --> 36:21.560
+the reformulations, trying
+
+36:21.560 --> 36:22.540
+to figure out if your bread
+
+36:22.540 --> 36:23.960
+got smaller or if your soda
+
+36:23.960 --> 36:25.700
+lost its calories, it
+
+36:25.700 --> 36:26.640
+requires an exhausting
+
+36:26.640 --> 36:27.700
+amount of mental
+
+36:27.700 --> 36:28.300
+calculation.
+
+36:28.960 --> 36:29.820
+Which brings us to the
+
+36:29.820 --> 36:31.460
+final hidden tax of the
+
+36:31.460 --> 36:32.220
+modern supermarket.
+
+36:32.560 --> 36:34.000
+Section 8 explores
+
+36:34.000 --> 36:35.280
+verification and the
+
+36:35.280 --> 36:36.540
+cognitive burden of
+
+36:36.540 --> 36:37.240
+subsistence.
+
+36:37.320 --> 36:38.760
+The cognitive burden.
+
+36:39.480 --> 36:40.300
+This is where Flyxion
+
+36:40.300 --> 36:41.500
+measures the human
+
+36:41.500 --> 36:43.280
+psychological cost of
+
+36:43.280 --> 36:44.340
+navigating this engineered
+
+36:44.340 --> 36:44.900
+confusion.
+
+36:45.560 --> 36:46.620
+As we've established, the
+
+36:46.620 --> 36:47.640
+cost of making a mistake
+
+36:47.640 --> 36:48.740
+in a grocery store is
+
+36:48.740 --> 36:49.820
+highly asymmetrical.
+
+36:49.840 --> 36:50.820
+What do you mean by that?
+
+36:51.340 --> 36:52.560
+Well, if a wealthy shopper
+
+36:52.560 --> 36:53.620
+accidentally grabs the
+
+36:53.620 --> 36:54.980
+expensive box of crackers
+
+36:54.980 --> 36:56.180
+instead of the bread, or
+
+36:56.180 --> 36:57.960
+the diet soda instead of
+
+36:57.960 --> 36:59.640
+the regular, they absorb
+
+36:59.640 --> 37:02.180
+that $1.68 inefficiency
+
+37:02.180 --> 37:03.160
+without a second thought.
+
+37:04.160 --> 37:05.320
+Their livelihood, their
+
+37:05.320 --> 37:06.800
+ability to pay rent, is not
+
+37:06.800 --> 37:07.780
+threatened by a minor
+
+37:07.780 --> 37:08.760
+utility loss.
+
+37:09.140 --> 37:10.580
+But if you are a poor
+
+37:10.580 --> 37:12.000
+shopper living paycheck to
+
+37:12.000 --> 37:13.680
+paycheck, you cannot afford
+
+37:13.680 --> 37:15.080
+to leak 40% of your
+
+37:15.080 --> 37:15.980
+dollar's value into
+
+37:15.980 --> 37:16.940
+cardboard packaging.
+
+37:17.680 --> 37:18.700
+A measurable loss of
+
+37:18.700 --> 37:19.820
+physical utility is a
+
+37:19.820 --> 37:20.760
+direct threat to your
+
+37:20.760 --> 37:21.720
+household's survival.
+
+37:22.320 --> 37:24.000
+Therefore, the budget-
+
+37:24.000 --> 37:25.040
+constrained shopper is
+
+37:25.040 --> 37:26.080
+forced to constantly
+
+37:26.080 --> 37:27.140
+perform defensive
+
+37:27.140 --> 37:27.980
+computations.
+
+37:28.080 --> 37:28.840
+They have to do the
+
+37:28.840 --> 37:29.060
+math.
+
+37:29.480 --> 37:30.360
+They must actively
+
+37:30.360 --> 37:31.620
+calculate unit prices
+
+37:31.620 --> 37:32.680
+across different package
+
+37:32.680 --> 37:33.100
+sizes.
+
+37:33.320 --> 37:34.220
+They must evaluate
+
+37:34.220 --> 37:35.880
+energy density per
+
+37:35.880 --> 37:36.240
+dollar.
+
+37:36.720 --> 37:37.580
+They must assess the
+
+37:37.580 --> 37:38.780
+spoilage risk of bulk
+
+37:38.780 --> 37:39.840
+items versus the
+
+37:39.840 --> 37:41.040
+stability of processed
+
+37:41.040 --> 37:41.420
+items.
+
+37:41.740 --> 37:42.880
+It's like a second job.
+
+37:43.020 --> 37:43.480
+It is.
+
+37:44.020 --> 37:44.760
+They have to do this
+
+37:44.760 --> 37:45.700
+mental arithmetic for
+
+37:45.700 --> 37:47.040
+dozens of distinct
+
+37:47.040 --> 37:47.980
+items in their cart,
+
+37:47.980 --> 37:49.520
+while surrounded by the
+
+37:49.520 --> 37:50.660
+sensory overload of a
+
+37:50.660 --> 37:51.600
+supermarket environment.
+
+37:52.100 --> 37:53.000
+Flyxion brings in the
+
+37:53.000 --> 37:54.600
+concept of the scarcity
+
+37:54.600 --> 37:56.480
+mindset here, referencing
+
+37:56.480 --> 37:57.740
+the psychological research
+
+37:57.740 --> 37:59.080
+of Mullainathan and
+
+37:59.080 --> 37:59.500
+Shafir.
+
+38:00.020 --> 38:01.200
+It is the idea that
+
+38:01.200 --> 38:03.120
+poverty literally eats
+
+38:03.120 --> 38:03.900
+up your cognitive
+
+38:03.900 --> 38:04.380
+bandwidth.
+
+38:04.920 --> 38:05.900
+The scarcity mindset
+
+38:05.900 --> 38:07.220
+demonstrates that chronic
+
+38:07.220 --> 38:08.200
+financial strain
+
+38:08.200 --> 38:09.620
+monopolizes a person's
+
+38:09.620 --> 38:09.980
+attention.
+
+38:10.560 --> 38:11.440
+The stress of managing
+
+38:11.440 --> 38:12.940
+scarce resources reduces
+
+38:12.940 --> 38:14.140
+the raw cognitive
+
+38:14.140 --> 38:15.800
+processing power, the
+
+38:15.800 --> 38:17.220
+mental RAM that a person
+
+38:17.220 --> 38:18.300
+has available for other
+
+38:18.300 --> 38:18.800
+tasks.
+
+38:19.680 --> 38:20.880
+And the cruel irony of the
+
+38:20.880 --> 38:21.640
+modern supermarket
+
+38:21.640 --> 38:22.780
+assortment is that it
+
+38:22.780 --> 38:24.080
+places the absolute
+
+38:24.080 --> 38:25.340
+heaviest computational
+
+38:25.340 --> 38:26.600
+load on the exact
+
+38:26.600 --> 38:27.940
+demographic that has the
+
+38:27.940 --> 38:29.300
+least mental slack to
+
+38:29.300 --> 38:29.740
+carry it.
+
+38:30.300 --> 38:31.240
+The wealthy shopper can
+
+38:31.240 --> 38:32.360
+afford to skip the math,
+
+38:32.500 --> 38:33.440
+while the impoverished
+
+38:33.440 --> 38:34.520
+shopper is forced to do
+
+38:34.520 --> 38:35.640
+calculus in the aisle just
+
+38:35.640 --> 38:36.220
+to survive.
+
+38:36.860 --> 38:37.940
+It is an asymmetric
+
+38:37.940 --> 38:39.020
+information war.
+
+38:39.760 --> 38:40.420
+Think about the
+
+38:40.420 --> 38:41.160
+logistics of it.
+
+38:41.580 --> 38:42.760
+A corporation changes a
+
+38:42.760 --> 38:43.660
+package size in a
+
+38:43.660 --> 38:44.060
+boardroom.
+
+38:44.060 --> 38:45.700
+They decide to shave 50
+
+38:45.700 --> 38:46.620
+grams off a box.
+
+38:47.300 --> 38:48.180
+Takes them one meeting,
+
+38:48.580 --> 38:49.580
+one localized decision.
+
+38:49.840 --> 38:49.980
+Right.
+
+38:50.200 --> 38:51.120
+But out in the real
+
+38:51.120 --> 38:52.520
+world, millions of
+
+38:52.520 --> 38:53.580
+individual buyers must
+
+38:53.580 --> 38:54.680
+now independently spend
+
+38:54.680 --> 38:56.000
+their own mental energy
+
+38:56.000 --> 38:57.160
+to discover that secret
+
+38:57.160 --> 38:57.620
+change.
+
+38:58.140 --> 38:59.640
+Flyxion quantifies this as
+
+38:59.640 --> 39:00.980
+the verification cost,
+
+39:01.160 --> 39:02.160
+or C sub V.
+
+39:02.380 --> 39:03.060
+How does that work?
+
+39:03.560 --> 39:04.920
+If a manufacturer alters
+
+39:04.920 --> 39:06.240
+a product, and one
+
+39:06.240 --> 39:07.240
+million individual
+
+39:07.240 --> 39:08.440
+shoppers each have to
+
+39:08.440 --> 39:09.760
+spend just 60 seconds
+
+39:09.760 --> 39:10.760
+peering at the label,
+
+39:11.000 --> 39:12.000
+comparing it to the item
+
+39:12.000 --> 39:12.840
+next to it, and
+
+39:12.840 --> 39:14.160
+recalculating the unit
+
+39:14.160 --> 39:15.120
+price to figure out if
+
+39:15.120 --> 39:15.860
+it's a worse deal,
+
+39:16.300 --> 39:17.320
+that is an aggregate
+
+39:17.320 --> 39:19.300
+burden of one million
+
+39:19.300 --> 39:20.200
+minutes of human
+
+39:20.200 --> 39:20.660
+attention.
+
+39:21.040 --> 39:21.700
+And the manufacturer
+
+39:21.700 --> 39:22.620
+doesn't pay for those
+
+39:22.620 --> 39:23.340
+million minutes.
+
+39:23.620 --> 39:24.280
+They don't compensate
+
+39:24.280 --> 39:25.120
+you for your time.
+
+39:25.360 --> 39:25.740
+Exactly.
+
+39:26.400 --> 39:27.680
+The supermarket is a
+
+39:27.680 --> 39:28.740
+uniquely hostile
+
+39:28.740 --> 39:29.580
+environment where the
+
+39:29.580 --> 39:30.480
+cost of maintaining
+
+39:30.480 --> 39:31.800
+accurate, actionable
+
+39:31.800 --> 39:33.520
+knowledge is entirely
+
+39:33.520 --> 39:34.680
+externalized onto the
+
+39:34.680 --> 39:34.980
+consumer.
+
+39:34.980 --> 39:36.040
+It's a hidden cost.
+
+39:36.040 --> 39:37.880
+This verification cost
+
+39:37.880 --> 39:39.440
+appears on no corporate
+
+39:39.440 --> 39:40.780
+balance sheet, it is
+
+39:40.780 --> 39:42.020
+tracked by no government
+
+39:42.020 --> 39:43.000
+inflation index.
+
+39:43.200 --> 39:44.980
+It manifests only in the
+
+39:44.980 --> 39:45.780
+physical and mental
+
+39:45.780 --> 39:47.160
+exhaustion of the shopper
+
+39:47.160 --> 39:47.780
+pushing the cart.
+
+39:47.960 --> 39:48.700
+It's like a software
+
+39:48.700 --> 39:49.600
+company pushing an
+
+39:49.600 --> 39:50.600
+interface update where
+
+39:50.600 --> 39:51.200
+they move all the
+
+39:51.200 --> 39:51.780
+buttons around.
+
+39:52.280 --> 39:53.040
+But instead of just
+
+39:53.040 --> 39:54.120
+being a mild annoyance
+
+39:54.120 --> 39:54.940
+because you can't find
+
+39:54.940 --> 39:56.500
+the settings menu, this
+
+39:56.500 --> 39:57.620
+update literally drains
+
+39:57.620 --> 39:58.720
+your bank account if you
+
+39:58.720 --> 39:59.520
+click the wrong button.
+
+39:59.560 --> 40:00.020
+That's a perfect
+
+40:00.020 --> 40:00.460
+comparison.
+
+40:00.720 --> 40:01.660
+They constantly update
+
+40:01.660 --> 40:03.720
+the grocery store's UI and
+
+40:03.720 --> 40:04.660
+we are forced to pay the
+
+40:04.660 --> 40:05.980
+verification cost with our
+
+40:05.980 --> 40:07.760
+time, our energy, and
+
+40:07.760 --> 40:08.120
+our money.
+
+40:08.480 --> 40:09.600
+It is exhausting by
+
+40:09.600 --> 40:10.020
+design.
+
+40:10.940 --> 40:11.200
+Okay.
+
+40:11.420 --> 40:12.700
+Let's briefly recap what
+
+40:12.700 --> 40:13.680
+this means for your next
+
+40:13.680 --> 40:14.300
+grocery run.
+
+40:14.760 --> 40:16.500
+We started by redefining
+
+40:16.500 --> 40:17.500
+value through material
+
+40:17.500 --> 40:18.680
+utility and the retention
+
+40:18.680 --> 40:20.660
+coefficient, giving you a
+
+40:20.660 --> 40:21.840
+mathematical formula to
+
+40:21.840 --> 40:22.560
+isolate how much
+
+40:22.560 --> 40:24.240
+physical fuel your dollar
+
+40:24.240 --> 40:25.120
+actually secures.
+
+40:25.400 --> 40:25.660
+Right.
+
+40:25.920 --> 40:26.740
+We explored how the
+
+40:26.740 --> 40:27.740
+physical subdivision of
+
+40:27.740 --> 40:28.740
+packaging, like tiny
+
+40:28.740 --> 40:30.140
+aluminum cans, can
+
+40:30.140 --> 40:31.640
+obliterate 81% of your
+
+40:31.640 --> 40:32.660
+purchasing power under
+
+40:32.660 --> 40:33.220
+the guise of
+
+40:33.220 --> 40:33.600
+convenience.
+
+40:34.420 --> 40:35.360
+The convenience tax.
+
+40:35.580 --> 40:35.960
+Exactly.
+
+40:36.700 --> 40:37.760
+Then we looked at how
+
+40:37.760 --> 40:39.040
+quietly erasing calories
+
+40:39.040 --> 40:40.560
+from a product acts as a
+
+40:40.560 --> 40:42.060
+regressive hidden tax on
+
+40:42.060 --> 40:43.580
+laborers who actually rely
+
+40:43.580 --> 40:44.280
+on cheap energy.
+
+40:44.640 --> 40:45.700
+The diet illusion.
+
+40:46.300 --> 40:46.520
+Yep.
+
+40:47.000 --> 40:48.120
+We analyzed how
+
+40:48.120 --> 40:49.180
+supermarkets prioritize
+
+40:49.180 --> 40:50.480
+their own logistics by
+
+40:50.480 --> 40:51.860
+pushing drier, highly
+
+40:51.860 --> 40:53.620
+processed foods, and how
+
+40:53.620 --> 40:54.240
+relying on those
+
+40:54.240 --> 40:55.360
+products slowly degrades
+
+40:55.360 --> 40:56.380
+your own household
+
+40:56.380 --> 40:57.740
+compositional literacy,
+
+40:58.200 --> 40:59.540
+your ability to cook and
+
+40:59.540 --> 41:00.760
+transform food yourself.
+
+41:00.760 --> 41:02.120
+And we saw the compound
+
+41:02.120 --> 41:03.040
+effect of all that.
+
+41:03.480 --> 41:05.140
+And finally, we saw how
+
+41:05.140 --> 41:06.080
+all these shrouded
+
+41:06.080 --> 41:07.300
+attributes compound into
+
+41:07.300 --> 41:09.040
+a massive cognitive tax,
+
+41:09.640 --> 41:10.840
+weaponizing the scarcity
+
+41:10.840 --> 41:12.280
+mindset against the
+
+41:12.280 --> 41:13.000
+poorest shoppers.
+
+41:13.140 --> 41:13.940
+It is a profoundly
+
+41:13.940 --> 41:15.100
+clarifying framework.
+
+41:15.300 --> 41:15.640
+Agreed.
+
+41:15.880 --> 41:17.580
+And as Flyxion notes in
+
+41:17.580 --> 41:18.500
+the paper's objections
+
+41:18.500 --> 41:19.980
+section, acknowledging
+
+41:19.980 --> 41:21.220
+these mechanisms does not
+
+41:21.220 --> 41:22.280
+require us to abandon
+
+41:22.280 --> 41:22.800
+nuance.
+
+41:22.940 --> 41:23.080
+Right.
+
+41:23.140 --> 41:23.800
+It's not a conspiracy
+
+41:23.800 --> 41:24.160
+theory.
+
+41:24.220 --> 41:24.980
+It does not mean that
+
+41:24.980 --> 41:26.120
+packaging costs aren't
+
+41:26.120 --> 41:27.320
+real or that convenience
+
+41:27.320 --> 41:28.500
+has no legitimate market
+
+41:28.500 --> 41:30.000
+value or that reducing
+
+41:30.000 --> 41:31.460
+sugar intake isn't a
+
+41:31.460 --> 41:32.260
+valid public health
+
+41:32.260 --> 41:32.500
+goal.
+
+41:32.820 --> 41:33.640
+The paper is not a
+
+41:33.640 --> 41:34.780
+conspiracy theory.
+
+41:34.780 --> 41:36.340
+It is a diagnostic tool.
+
+41:36.900 --> 41:37.460
+So what does it prove?
+
+41:37.780 --> 41:39.060
+It mathematically proves
+
+41:39.060 --> 41:40.320
+that a corporation's
+
+41:40.320 --> 41:41.620
+logistical efficiency and
+
+41:41.620 --> 41:43.240
+profit margins can become
+
+41:43.240 --> 41:45.040
+entirely decoupled from
+
+41:45.040 --> 41:46.480
+the actual provision of
+
+41:46.480 --> 41:47.560
+physical material
+
+41:47.560 --> 41:48.660
+necessities to the
+
+41:48.660 --> 41:48.940
+public.
+
+41:48.940 --> 41:50.900
+So the next time you walk
+
+41:50.900 --> 41:51.840
+down those brightly lit
+
+41:51.840 --> 41:53.580
+aisles, I challenge you
+
+41:53.580 --> 41:54.620
+to look past the salient
+
+41:54.620 --> 41:55.240
+shelf price.
+
+41:55.720 --> 41:56.180
+Look closer.
+
+41:56.440 --> 41:57.340
+Look at the unit price.
+
+41:58.140 --> 41:58.840
+Look at the physical
+
+41:58.840 --> 41:59.320
+utility.
+
+42:00.160 --> 42:01.260
+Look at the kilocalories,
+
+42:01.520 --> 42:02.680
+the fluid volume, the
+
+42:02.680 --> 42:03.660
+exact gram weight.
+
+42:04.460 --> 42:05.800
+When you place that item in
+
+42:05.800 --> 42:07.760
+your basket, ask yourself,
+
+42:07.880 --> 42:09.140
+are you actually buying
+
+42:09.140 --> 42:09.620
+food?
+
+42:10.300 --> 42:12.180
+Or are you paying for
+
+42:12.180 --> 42:13.160
+aluminum forming,
+
+42:13.820 --> 42:14.660
+corporate logistics,
+
+42:15.460 --> 42:16.540
+cardboard Tetris blocks,
+
+42:16.540 --> 42:19.240
+and a massive externalized
+
+42:19.240 --> 42:20.200
+verification cost?
+
+42:20.940 --> 42:21.920
+It changes how you see
+
+42:21.920 --> 42:22.700
+the store entirely.
+
+42:22.960 --> 42:23.520
+It really does.
+
+42:23.920 --> 42:24.760
+Now we have spent this
+
+42:24.760 --> 42:26.100
+entire deep dive talking
+
+42:26.100 --> 42:27.280
+about physical staples,
+
+42:27.900 --> 42:29.940
+bread, soda, grams of
+
+42:29.940 --> 42:30.300
+protein.
+
+42:30.800 --> 42:31.860
+But I want to leave you
+
+42:31.860 --> 42:32.860
+with a final thought to
+
+42:32.860 --> 42:33.700
+mull over, one that
+
+42:33.700 --> 42:35.940
+expands Flyxion's theory
+
+42:35.940 --> 42:37.140
+beyond the grocery store.
+
+42:37.300 --> 42:38.120
+Okay, I'm curious.
+
+42:38.840 --> 42:40.060
+Consider your digital life.
+
+42:40.720 --> 42:42.080
+If commercial attenuation
+
+42:42.080 --> 42:44.540
+can reduce a dense 600 gram
+
+42:44.540 --> 42:45.640
+loaf of bread to a few
+
+42:45.640 --> 42:46.520
+expensive crackers,
+
+42:46.620 --> 42:47.920
+while keeping the $3
+
+42:47.920 --> 42:49.160
+price tag identical,
+
+42:49.800 --> 42:50.880
+what is happening to
+
+42:50.880 --> 42:51.940
+your digital utility?
+
+42:52.720 --> 42:53.520
+Oh, wow.
+
+42:54.100 --> 42:54.680
+Think about it.
+
+42:54.940 --> 42:55.960
+When a streaming service
+
+42:55.960 --> 42:56.640
+keeps its monthly
+
+42:56.640 --> 42:57.880
+subscription price exactly
+
+42:57.880 --> 42:59.180
+the same, but suddenly
+
+42:59.180 --> 43:00.460
+introduces unskippable
+
+43:00.460 --> 43:01.060
+advertisements?
+
+43:01.700 --> 43:03.120
+Or when a cloud storage
+
+43:03.120 --> 43:04.240
+provider requires you to
+
+43:04.240 --> 43:05.300
+purchase a premium
+
+43:05.300 --> 43:06.640
+subscription tier just to
+
+43:06.640 --> 43:08.040
+access basic features
+
+43:08.040 --> 43:08.840
+that were previously
+
+43:08.840 --> 43:09.860
+included in the baseline?
+
+43:10.400 --> 43:12.040
+Are you experiencing the
+
+43:12.040 --> 43:13.320
+exact same attenuation
+
+43:13.320 --> 43:15.780
+of utility just without any
+
+43:15.780 --> 43:17.100
+physical packaging costs
+
+43:17.100 --> 43:18.100
+to justify the premium?
+
+43:18.560 --> 43:19.920
+The exact same mechanisms.
+
+43:20.460 --> 43:21.520
+Keep a very close eye on
+
+43:21.520 --> 43:22.900
+your baselines, because
+
+43:22.900 --> 43:24.180
+whether it is measured in
+
+43:24.180 --> 43:25.340
+kilocalories on a plate
+
+43:25.340 --> 43:27.020
+or gigabytes on a server,
+
+43:27.580 --> 43:28.560
+the mechanisms of
+
+43:28.560 --> 43:29.940
+displacement are everywhere.
+
+43:29.940 --> 43:31.180
+So,
+
+43:35.440 --> 43:35.560
+the…
+
+43:36.220 --> 43:40.580
+…
+

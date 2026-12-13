@@ -1,5 +1,33 @@
 # Research
 
+[The Expropriation of Procedural Knowledge](https://standardgalactic.github.io/research/Expropriation-of-Procedural-Knowledge.pdf)
+
+* [Your Keystrokes Are Training Your Replacement](https://standardgalactic.github.io/research/expropriation-oscilloscope.html)
+
+[The Attrition of Human Capability](https://standardgalactic.github.io/research/attrition-of-human-capability.pdf)
+
+* [Nobody Trusts a Signal Anyone Can Fake](https://standardgalactic.github.io/research/attrition-of-human-capability-oscilloscope.html)
+
+[The Counterfeiting of Participation](https://standardgalactic.github.io/research/counterfeiting-of-participation.pdf)
+
+* [How Fake Developers Forged GitHub History](https://standardgalactic.github.io/research/counterfeiting-of-participation-oscilloscope.html)
+
+[Commercial Attenuation of Material Utility](https://standardgalactic.github.io/research/commercial-attenuation-of-material-utility.pdf)
+
+* [How Supermarkets Shrink Food Without Lowering Prices](https://standardgalactic.github.io/research/commercial-attenuation-oscilloscope.html)
+
+[Conversion Pathways in Food Systems](https://standardgalactic.github.io/research/conversion-pathways-in-food-systems.pdf)
+
+* [Why Nutrition Labels Ignore Food Physics](https://standardgalactic.github.io/research/conversion-pathways-oscilloscope.html)
+
+[The Preservation of Heterogeneity](https://standardgalactic.github.io/research/preservation-of-heterogeneity.pdf)
+
+* [Why Redundancy Fails and Degeneracy Survives](https://standardgalactic.github.io/research/preservation-of-heterogeneity-oscilloscope.html)
+
+[Relationally Preservative Compression](https://standardgalactic.github.io/research/relationally-preservative-compression.pdf)
+
+* [When More Variety Means Less Meaning](https://standardgalactic.github.io/research/relationally-preservative-compression-oscilloscope.html)
+
 [The Compositional Keyboard](https://standardgalactic.github.io/research/compositional-keyboard.pdf)
 
 * [Why Your Keyboard Is an Instrument](https://standardgalactic.github.io/research/interfaces.html?track=compositional-keyboard)
