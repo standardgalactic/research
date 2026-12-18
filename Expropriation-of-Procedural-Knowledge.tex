@@ -1,0 +1,511 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage{float}
+\usepackage{setspace}
+\usepackage[hidelinks]{hyperref}
+
+\setstretch{1.12}
+\setlength{\parskip}{0.55em}
+\setlength{\parindent}{0pt}
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{plain}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\newcommand{\Exec}{\operatorname{Execute}}
+\newcommand{\Learn}{\operatorname{Learn}}
+\newcommand{\TV}{\operatorname{TV}}
+
+\title{The Expropriation of Procedural Knowledge}
+\author{Flyxion\\Independent Researcher}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+
+\begin{abstract}
+\noindent
+Many organizations that buy skilled labour record a thin trace of each task, most often its duration, and infer from the trace the difficulty of the task, the effort spent on it and the price at which comparable work should be bought in future. The same trace, extended to keystrokes and screen contents, now supplies training material for systems intended to perform the recorded work. When the trace is the only quantity recorded, the difficulty of a job and the expertise of the worker are not separately identified, and, without additional assumptions about competence or about the coverage of relevant circumstances, competence is not identified by any number of traces. Several consequences follow. Standards of allowed time revised from observed durations return the gain from acquired skill to the worker only transiently and to the purchaser permanently. Standards drawn from the fastest performer under the most favourable conditions are viable only for that performer, and pooling them turns each worker's speed into pressure on the others. Labour outside the recorded interval, including preparation, travel, inspection, diagnosis and documentation, forms an overhead whose share rises as execution becomes faster. Behavioural cloning from traces is least informative in the rare circumstances where corrective competence matters, and the stock of human capability needed to repair automated processes decays when the practice that sustains it is delegated. Scoring the same recordings that train a model adds a further distortion, since the model inherits the proxy. Telephone service work, retail assembly contracting, field installation and the reported recording of employee behaviour for model training supply the cases. The central claim is that pricing, training and the maintenance of corrective capacity each depend on registering competence, and that an accounting system unable to register eliminated work cannot register the competence that eliminates it, so that its errors are systematic in skilled work and not random. The evidentiary status of the reported cases is stated separately from the structural argument, which holds whether or not any particular employer operates as alleged.
+\end{abstract}
+
+\vspace{1.5em}
+\noindent\textbf{Keywords:} worker surveillance, duration accounting, ratchet effect, benchmark pricing, unrecorded labour, behavioural distillation, corrective capital, Goodhart's law
+
+\clearpage
+\setcounter{page}{1}
+
+\section{Records as the Unit of Account}
+
+Organizations that cannot observe the quality of the work they buy tend to measure what they can observe \cite{baker}, and the quantity most easily observed in service and repair work is elapsed time. A call has a handle time, a repair has a time between sign-in and completion, and a ticket has an interval between assignment and closure. These intervals are cheap to record, comparable across workers and easy to aggregate, and for these reasons they migrate from being one input into judgment to being the principal object of management. The migration is a familiar pattern in the sociology of service work, in which the call centre has been described as an assembly line in the head, a setting where the pace of conversation is governed by metrics that leave little room for the discretion on which good service depends \cite{taylor-bain,fernie}. It is also a familiar pattern in the study of incentives, where the rewarding of a measurable quantity while the organization hopes for a different and less measurable one produces predictable divergence \cite{kerr,holmstrom}.
+
+The argument that follows concerns a specific inferential error that duration accounting invites. Let the duration of a job be $T = f(D, E, U)$, where $D$ is the intrinsic difficulty of the job, $E$ the accumulated expertise of the worker who performs it, and $U$ the unforeseen complications that arise during it. Duration increases with difficulty and with complications and decreases with expertise, so that $\partial f/\partial D > 0$, $\partial f/\partial U > 0$ and $\partial f/\partial E < 0$. An organization that records only $T$ and wishes to know $D$, for the purpose of pricing the job or assessing the worker, must estimate $\widehat D = g(T)$ for some increasing function $g$. The estimator is a function of duration alone. It therefore cannot distinguish an increase in $T$ caused by a harder job from an increase caused by a less expert worker, and cannot distinguish a decrease caused by an easier job from a decrease caused by a more expert one. The two variables enter the record only through their combined effect.
+
+Two terms are needed first. Eliminated work is work that a less competent practitioner would have regarded as necessary and that a more competent practitioner recognized as unnecessary and did not perform, for example a sequence of diagnostic steps replaced by a single correct inference. Unrecorded labour is labour that contributes to the completion of a job or to the capacity to complete it but falls outside the interval that the organization measures, such as travel, inspection to establish what the job consists of, preparation outside paid hours, and the documentation that the organization itself requires.
+
+The record serves more than one purpose. It prices labour and evaluates workers, which is the older use, and it increasingly furnishes training material for automated systems that may perform the recorded work, which is the newer. Worker surveillance, in the sense used here, is the systematic recording of work activity by the organization that purchases the work, whether the record is the handle time of a call, the completion interval of a repair, or a continuous log of keystrokes and screen contents. Both uses treat the recorded trace of work as though it were the work. The analysis of pricing and the analysis of training rest on the same three facts. The trace underdetermines the competence that produced it. The labour that lies outside the trace goes uncounted. The surplus created by skill is claimed by whoever holds the record.
+
+Four further terms are needed. Procedural knowledge is knowledge of how to carry out a task, in the sense of the distinction between knowing how and knowing that \cite{ryle}, and it includes the tacit component that practitioners exercise without being able to state \cite{polanyi,autor}. Behavioural distillation is the training of a model to reproduce the conditional distribution of recorded behaviour, so that the model emits actions resembling those a recorded person would have emitted in the same recorded situation. Corrective capital is the stock of human capability, held by individuals and by the practices that sustain them, to detect that a process has departed from its purpose and to restore it. Procedural expropriation is the acquisition by an organization of the reusable form of procedural knowledge embodied in an employee's recorded work, under a contract whose consideration was fixed by the work product alone. An accounting system registers a quantity, in the sense used here, when the quantity is recorded, attributed to its source and entered into the basis on which labour is compensated and evaluated. Each result that follows is conditional on the stated recording and pricing regimes, and whether a particular organization operates them is an empirical question that the cases illustrate and do not settle.
+
+\section{Unrecorded Preparation in Telephone Service Work}
+
+The telephone service case shows the structure of unrecorded labour most directly. Accounts of work in telephone service centres describe a recurrent pattern. The organization measures handle time per call and presses for its reduction, while the knowledge needed to resolve calls quickly, which includes current procedures, product changes and account notes, must be acquired and refreshed by the employee. When the measured shift does not contain time for that preparation, it takes place before the shift begins and after it ends. A worker in a centre of this kind may arrive an hour early and stay late in order to keep current with notes and updates, while the recorded performance shows only the calls and their durations. The organization keeps, in effect, two ledgers. One records the time spent servicing customers. The other, which is largely invisible to the organization and to its performance statistics, records the time employees spend making themselves capable of servicing customers.
+
+The arithmetic of the second ledger is simple. One unpaid hour per working day, over a working year of 250 days, comes to 250 hours per year, and over eleven years to 2{,}750 hours. At a conventional full-time year of 2{,}080 hours this is approximately 1.3 years, or about sixteen months, of full-time labour. The figure is an arithmetic illustration of the scale that a modest daily increment reaches, and is not an estimate of anyone's actual hours. The structural point is that measured efficiency can improve while total labour rises. Let $h$ be recorded handle time per call and $q$ the unrecorded preparation attributable to the same call. The organization observes $h$ and reports improvement when $h$ falls. If reductions in $h$ are achieved partly by increasing $q$, then recorded productivity is not a monotone function of true productivity, and the organization may celebrate improvements in call handling that were subsidized by labour outside the measured interval.
+
+Persistent urgency compounds the effect. An announcement of operational emergency that coexists across successive periods with reports of strong profit is difficult to interpret as an emergency in the ordinary sense, since an exceptional condition that lasts for years is no longer exceptional. It functions instead as an instrument for maintaining labour intensity, because urgency licenses demands that would otherwise require compensation or negotiation. The sociological literature on telephone work records related findings about intensification and surveillance \cite{taylor-bain,frenkel}, and the account given here is offered as an instance of that pattern and not as a measurement of any particular employer. The claim about the coexistence of declared emergency and favourable results is a worker's report and has not been independently verified.
+
+\section{Difficulty Inferred from Duration}
+
+The inferential problem has a precise form. Fix the complication term $U$ and consider the level set of $f$ in the plane of difficulty and expertise, the set of pairs $(D,E)$ yielding a given duration $T_0$.
+
+\begin{lemma}\label{lem:levelset}
+Suppose $f$ is continuously differentiable with $f_D > 0$ and $f_E < 0$. Then the pairs $(D,E)$ consistent with a recorded duration $T_0$ form a curve along which difficulty increases with expertise at the rate
+\begin{equation}
+  \frac{dD}{dE}\bigg|_{T = T_0} = -\frac{f_E}{f_D} > 0.
+\end{equation}
+Any estimator $\widehat D = g(T)$ assigns the same difficulty to every point of this curve. Let the estimator be calibrated at mean expertise $\bar E$, meaning that $g(T)$ solves $f\big(g(T), \bar E, U\big) = T$. Then for a job performed by a worker of expertise $E$ with recorded duration $T_0$, the true difficulty exceeds the estimate, to first order in $E - \bar E$, by
+\begin{equation}
+  D - \widehat D \;\approx\; -\frac{f_E}{f_D}\,(E - \bar E).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Differentiating $f(D,E,U) = T_0$ along the level set at fixed $U$ gives $f_D\, dD + f_E\, dE = 0$, which yields the stated slope, positive by the sign assumptions. The estimator depends on $T$ alone and $T$ is constant on the curve, so $\widehat D$ is constant on it. Calibration places the estimate at the point $\big(g(T_0), \bar E\big)$ of the level set, and the true pair $(D,E)$ lies on the same set, so a first-order expansion along the set, with $f_D$ and $f_E$ evaluated at the calibration point, gives the displacement stated. The expansion requires the level set to be smooth over the interval between $\bar E$ and $E$, and it can fail where the assignment of tasks is correlated with expertise in ways that shift $U$ or the mix of difficulties.
+\end{proof}
+
+The lemma has a direct reading. A difficult job performed by an exceptionally competent worker and an easy job performed by an ordinary worker lie on the same level set and are indistinguishable in the duration record, and an organization that classifies from duration alone will classify the first as easy. The lemma is an application of the implicit function theorem, and its weight lies in the interpretation: it describes the error that follows wherever difficulty is inferred from duration, and it says nothing about how many organizations make the inference. The bias in the difficulty estimate grows with the worker's expertise, so the workers whose jobs are most understated are the most skilled. The error is systematic and not random, and it has the sign that makes skill appear to be a property of the job.
+
+Two kinds of invisibility need to be separated. Unrecorded labour occurs and is omitted from the record, so it is an omission from the historical record. Eliminated work does not occur, because the worker recognized that it was unnecessary, so it is an omission from the counterfactual record. The second can be stated formally. Let $\mathcal P(c)$ be the set of admissible procedures for resolving a problem under circumstances $c$, meaning procedures that yield a correct completion, and let $L(p)$ be the labour that procedure $p$ requires. A worker of expertise $E$ has access to a subset $\mathcal P_E(c) \subseteq \mathcal P(c)$, and the labour required by the best procedure available to that worker is
+\begin{equation}
+  L_E(c) \;=\; \inf_{p \in \mathcal P_E(c)} L(p).
+\end{equation}
+If greater expertise enlarges the accessible repertoire, so that $E_2 \ge E_1$ implies $\mathcal P_{E_1}(c) \subseteq \mathcal P_{E_2}(c)$, then $L_{E_2}(c) \le L_{E_1}(c)$, and the labour eliminated by the more expert worker relative to the less expert one is
+\begin{equation}
+  \Delta L(c; E_1, E_2) \;=\; L_{E_1}(c) - L_{E_2}(c) \;\ge\; 0.
+\end{equation}
+The quantity $L_E(c)$ is the best procedure within the worker's repertoire and not necessarily the procedure the worker selects, so $\Delta L$ measures potential eliminated labour, and it measures realized eliminated labour only to the extent that workers select optimal or nearly optimal procedures. The quantity $\Delta L$ is a counterfactual, the difference between what the less expert worker would have done and what was done, and it appears in no record because its value consists wholly of operations that were not performed. Expertise on this account is a capacity to discover more economical admissible trajectories through a problem space, and not merely a capacity to execute a prescribed sequence of operations at greater speed. A ledger of executed operations can register the second and cannot register the first. The quantity is a theoretical construct and not a directly observed one, but operational proxies exist: protocol analysis of the alternatives a practitioner considers and rejects, and comparison of the procedures used by workers of different expertise on identical tasks under controlled conditions, either of which estimates $L_E(c)$ on a sample of circumstances.
+
+The pricing consequences depend on how duration enters pay. Three regimes cover the main cases, and Table~\ref{tab:regimes} summarizes who benefits from an increase in expertise under each. Under duration pay, the worker is paid $wT$ for a job, so the per-job payment falls as expertise rises while the hourly rate remains $w$. If the purchaser of the work pays the dispatching organization a flat price $P$ per job, the organization's surplus per job is $P - wT$, which increases with expertise at rate $-w f_E > 0$, and, per job, all of the gain accrues to the organization. The per-job result does not generalize automatically to aggregate income: where a technician can immediately undertake further compensated work, faster completion can raise earnings over a working day, and the benefit disappears where dispatch opportunities are intermittent, where travel and administrative costs are substantial, or where prices are subsequently revised. Under a flat piece rate fixed in advance, the worker gains from expertise until the rate is revised. Under a rate revised from observed durations, the familiar ratchet applies \cite{weitzman,gibbons,roy}.
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{p{0.22\textwidth}p{0.20\textwidth}p{0.20\textwidth}p{0.26\textwidth}}
+\toprule
+\textbf{Pay regime} & \textbf{Pay per job} & \textbf{Pay per hour} & \textbf{Gain from expertise accrues to} \\
+\midrule
+Duration pay at rate $w$ & $wT$, falls with $E$ & $w$, constant & Dispatching organization, per job, permanently \\
+Fixed piece rate $p$ & $p$, constant & $p/T$, rises with $E$ & Worker, until the rate is revised \\
+Piece rate revised from observed durations & Converges to $wT$ & Converges to $w$ & Worker transiently, organization permanently \\
+\bottomrule
+\end{tabular}
+\caption{Pay regimes and the incidence of acquired skill.}
+\label{tab:regimes}
+\end{table}
+
+The third regime can be made explicit. Let the standard time at job $k$ be $s_k$ and suppose it is updated toward observed duration by the rule $s_{k+1} = (1-\lambda)s_k + \lambda T_k$ for some $\lambda \in (0,1]$. If expertise improves so that duration falls permanently by $\Delta T$ below the prior standard, the worker is paid for $s_k$ and works for $T_k$, so the rent on job $k$ is $w\,\Delta T\,(1-\lambda)^k$, and the total over all subsequent jobs is
+\begin{equation}
+  \sum_{k=0}^{\infty} w\,\Delta T\,(1-\lambda)^k \;=\; \frac{w\,\Delta T}{\lambda},
+\end{equation}
+which is finite. The organization's saving on each job, $w\,\Delta T$ when the customer's price is fixed, persists indefinitely once the standard has converged. Introducing the cost $I$ of acquiring the expertise and a discount factor $\theta \in (0,1)$ per job gives the present value of the worker's return,
+\begin{equation}
+  R_W \;=\; \frac{w\,\Delta T}{1 - \theta(1-\lambda)} - I,
+\end{equation}
+and, under a fixed customer price, the corresponding return to the purchaser, which is the discounted saving net of the rent paid to the worker,
+\begin{equation}
+  R_P \;=\; w\,\Delta T\left[\frac{1}{1-\theta} - \frac{1}{1 - \theta(1-\lambda)}\right].
+\end{equation}
+Their sum, $w\,\Delta T/(1-\theta) - I$, is the aggregate return to the investment. An investment in expertise can therefore have a positive aggregate return while having a negative private return: the aggregate is positive whenever $w\,\Delta T/(1-\theta) > I$, and the worker's return is negative whenever $w\,\Delta T/\big(1-\theta(1-\lambda)\big) < I$. For arithmetic illustration, a saving of fifty dollars per job, $\theta = 0.99$, $\lambda = 0.67$ and an investment of one thousand dollars give a worker's net return of about $-926$ dollars and a purchaser's return of about $4{,}926$ dollars, which are illustrative values and not estimates. The result is sensitive to the discount factor. At $\theta = 0.9$, with the other values unchanged, the worker's net return is about $-929$ dollars and the purchaser's return about $429$ dollars, so the aggregate return $w\,\Delta T/(1-\theta) - I$ is negative, at about $-500$ dollars. Whether an investment in expertise is aggregately productive therefore depends on the effective horizon over which its saving persists, here $1/(1-\theta)$ jobs, relative to $I/(w\,\Delta T)$ jobs, whereas the privately negative return holds at both values, since the geometric decay of the rent bounds the worker's undiscounted return by $w\,\Delta T/\lambda$. The worker's return in this calculation is the monetized value of time saved and is best read as an imputed rent, not as additional cash: under a revised piece rate the worker may be paid exactly as before the improvement and gains discretionary time, whose value depends on access to further work or to other valuable uses of the hours. An organization can discourage the acquisition of socially productive knowledge in this way without ever instructing workers to become less competent. The investment in expertise that produced $\Delta T$ was made over years, while the rent it earns for the worker is a transient that decays geometrically, and the saving it earns for the organization is permanent. A worker who understands the revision rule has a reason not to reveal the full extent of acquired speed, and this is the setting in which restriction of output was documented in earlier studies of piecework \cite{roy}.
+
+The case of repair and installation work illustrates the structure. A dispatching organization sells completed jobs to customers at a price, buys labour from technicians, and records durations. The customer receives the same completed repair, perhaps with greater reliability, whether the work took four hours or one. The technician who has become fast through decades of practice has, from the standpoint of the record, become a technician who performs short jobs, and the shortness is read as a property of the work. The knowledge that made the repair short is general problem-solving capacity, accumulated across mathematics, programming, logic, construction and thousands of earlier repairs, and its characteristic expression is the rapid elimination of inappropriate approaches. The worker does not perform the same sequence of operations faster. The worker frequently discovers a shorter sequence. The absence of wasted labour is not evidence of the absence of difficult labour.
+
+\section{Benchmarks Drawn from the Extreme}
+
+A purchaser who lacks a model of task difficulty often fixes the expected time of a job by reference to the best performance available: the fastest known worker, a demonstrator in a training video, a manufacturer's figure. The resulting standard time $\tau^{*}$ is a statement about one person under one set of conditions, and it is then applied as a price to everyone. Assembly contracting for retail goods supplies a representative case. A company states that a bicycle should take five minutes to assemble. A crew in which one worker assembles the front end, another the rear, and an assistant unboxes and unwraps takes ten to twenty minutes per unit, and the rate offered is a few dollars per unit. When the crew objects, the company points to an in-house specialist who has assembled tens of thousands of bicycles over a decade and who produces the company's instructional videos. Outdoor structures supply a second case. Sheds, gazebos and pergolas require two workers and an assistant for a day, and the instructions are often contradictory, ambiguous or accompanied by missing parts. The reference to the specialist answers a complaint about the price with an existence claim, namely that someone can do it in five minutes, and an existence claim shows that the standard is attainable for someone and not that it is attainable for workers in general.
+
+The benchmark conflates three conditions that differ between the specialist and the contractor. The first is the learning curve. Unit time falls as a power of the number of repetitions, $\tau(m) = \tau_1\, m^{-\gamma}$ for a positive exponent $\gamma$ \cite{wright,newell}, and a specialist who has performed $M$ repetitions on one product has a unit time $\tau_1 M^{-\gamma}$ that is the product of specialization. A generalist who assembles many different products accumulates repetitions on each at a small fraction of that number, and the specialist's unit time is therefore not evidence of the generalist's attainable unit time. The inference is not that no generalist can approach it, since a lower initial time, a steeper learning curve, better tools or knowledge transferred from other domains can each shorten the path, but that the specialist's performance does not establish what the generalist can do. The second is the treatment of complications. A standard derived from a complete kit, correct instructions and a workshop corresponds to $U = 0$ in the duration model $T = f(D,E,U)$, whereas field work draws $U$ from a distribution with a heavy upper tail, since a missing part may require a second visit and a contradictory instruction may require improvisation. Because $f$ is increasing in $U \ge 0$, the expected duration satisfies $\mathbb E_U\, f(D,E,U) \ge f(D,E,0)$, so a price based on the conditional minimum under-covers the expected cost of every job. The third is the cost structure. The in-house specialist works with tools, vehicle and insurance supplied by the firm, whereas an independent contractor bears tools, truck repairs, fuel, insurance and living costs, so that the rate $\rho$ per worker-hour at which the contractor breaks even exceeds the specialist's wage.
+
+The viability arithmetic is direct. Let a crew have $m$ paid workers, let the unit time be $\tau$ minutes and the price per unit $p$. Revenue per crew-hour is $60p/\tau$ and per paid worker-hour $60p/(m\tau)$, so viability at break-even rate $\rho$ requires
+\begin{equation}
+  p \;\ge\; \frac{\rho\, m\, \tau}{60}, \qquad\text{equivalently}\qquad \tau \;\le\; \frac{60\,p}{\rho\, m}.
+\end{equation}
+Table~\ref{tab:bench} evaluates this for a price of five dollars per unit, two paid workers and a break-even rate of twenty-five dollars per worker-hour. The price is viable only for a unit time of six minutes or less, which is close to the stated benchmark, and the crew at ten to twenty minutes earns between fifteen dollars and seven dollars and fifty cents per worker-hour. A price set from the extreme benchmark is therefore a price that can be met only by performers who equal the benchmark under the benchmark's conditions, and the relevant question for pricing is whether it is viable across the working population under representative conditions, not whether one person has achieved it. A crew that closes the gap by relying on an assistant paid below the crew rate is covering the shortfall with that assistant's labour, which is a further instance of underpriced work and does not alter the break-even logic.
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{p{0.18\textwidth}p{0.22\textwidth}p{0.24\textwidth}p{0.22\textwidth}}
+\toprule
+\textbf{Unit time $\tau$ (minutes)} & \textbf{Revenue per worker-hour} & \textbf{Break-even price per unit} & \textbf{Viable at \$5 per unit} \\
+\midrule
+5 & \$30.00 & \$4.17 & Yes \\
+6 & \$25.00 & \$5.00 & Yes, at the boundary \\
+10 & \$15.00 & \$8.33 & No \\
+15 & \$10.00 & \$12.50 & No \\
+20 & \$7.50 & \$16.67 & No \\
+\bottomrule
+\end{tabular}
+\caption{Viability of a fixed unit price for a crew of two paid workers with a break-even rate of \$25 per worker-hour. The figures are arithmetic illustrations of the formula.}
+\label{tab:bench}
+\end{table}
+
+Skilled work has a further property that the duration record cannot show. A worker who resolves contradictory instructions, substitutes for missing parts, or applies more tools than the instructions recommend absorbs the complication into the job. The recorded duration then reflects the job as completed and is silent about the defect in the instructions, the remedy that repaired it and the reasoning that selected the remedy. The absence of a recorded complication is read as evidence that none occurred, so the competence that neutralized the complication erases the evidence of its own necessity. The same holds for method: the manufacturer's recommended tool list is treated as the procedure, and a worker who departs from it in order to finish correctly is invisible to a standard that assumes the procedure was followed.
+
+This feedback may be called corrective self-effacement. Management observes successful completion, infers that the instructions were adequate, declines to improve them, and continues to rely on technicians to compensate for their inadequacy, so that the ability to correct the process becomes evidence that the process needs no correction. The consequence appears when a technician who corrects habitually is replaced by one who follows the documented procedure, and performance deteriorates in a way that seems inexplicable to management. The documented procedure was never sufficient, and its apparent sufficiency was continuously produced by undocumented correction. The structure can be stated exactly. Let a defect in the procedure produce a failure with probability $p$ when executed without intervention, and let $q$ be the probability that a competent practitioner neutralizes it. The observed failure probability is $p_{\mathrm{obs}} = p(1-q)$, which tends to zero as $q \to 1$ while $p$ is unchanged. A defect affecting twenty percent of jobs is observed as a failure rate of ten percent at a corrective success rate of fifty percent, two percent at ninety percent and two tenths of one percent at ninety-nine percent. An organization that replaces the corrective practitioner on the strength of the last figure faces a hundredfold increase in failures if the replacement lacks the corresponding capacity. Intrinsic reliability and maintained reliability are different quantities, the record measures only the second, and for that reason the removal of experienced personnel can produce discontinuous deterioration and not a decline proportional to the number removed.
+
+The most consequential feature of benchmark pricing is its pooling. Suppose the standard for the next period is set at the minimum time observed across the workforce, so that the price per job becomes $w\,s$ with $s = \min_i T_i$. This is the revised-piece-rate regime. Under duration pay the standard bears on dispatch, in the number and mix of jobs assigned to a day, and on the purchaser's price, and not on the technician's pay per job. If worker $i$ completes a job faster than the standing minimum by an amount $\Delta$, the standard falls by $\Delta$ for every worker. Let $J$ be the total number of jobs in the period and $J_i$ those of worker $i$. The purchaser's saving is $w\,\Delta\,J$, whereas the private gain to worker $i$ is at most $w\,\Delta\,J_i$ and is transient under revision of the kind analysed above, so the cost imposed on the other workers is
+\begin{equation}
+  w\,\Delta\,(J - J_i).
+\end{equation}
+A quick and easy job thus becomes a pressure point against other workers, and each worker's disclosure of speed is a contribution to a pool whose benefit accrues to the purchaser. The rational response is restriction, individual and collective, which is the documented origin of output norms in piecework settings \cite{roy,mathewson}. A further statistical fact reinforces the incentive. For independent completion times with distribution function $F$, the minimum $T_{\min}$ of $W$ observations satisfies $\Pr(T_{\min} > t) = [1 - F(t)]^{W}$, which decreases in $W$ at every $t$ with $F(t) > 0$ \cite{gumbel}. A standard defined as the fastest observed time therefore falls as the pool of observed workers grows, whether or not the typical worker has changed at all. An organization that enlarges its observational population, as a national dispatch platform does relative to a local contractor who is compared with a handful of others, lowers the benchmark without any improvement in the underlying process, and can present the fall as continuing improvement even though the selected observations need not come from comparable circumstances. A purchaser may internalize the resulting turnover and quality costs and stop short of the minimum, so the statistical fact shows only that the benchmark moves mechanically in the purchaser's favour as the pool grows, and not that the purchaser's choice of pool is optimal.
+
+\section{Overhead as a Fixed Cost}
+
+The recorded interval in field service typically runs from sign-in at the job to completion of the installation, whereas the labour that the job requires includes more. A ticket often presents the problem as though it had been adequately specified, when the specification is itself part of the work: the technician must travel to the site, inspect it, determine what the project consists of, procure what is needed, return if the first visit establishes that something is missing, execute the repair, verify it and document it. Each of these has a legitimate purpose, and the photographs, signatures and uploads that organizations require may reduce disputes and support billing. The difficulty is that their cumulative cost is rarely set against the productive work they interrupt, and they are often not within the interval that is paid or counted.
+
+Let $A$ denote this overhead, treated for simplicity as fixed per job and unrecorded. Total labour for a job is $T + A$, while compensation under duration pay is $wT$, so the effective hourly rate over actual labour is
+\begin{equation}
+  w_{\mathrm{eff}} \;=\; \frac{wT}{T+A} \;=\; w\left(1 - \frac{A}{T+A}\right),
+\end{equation}
+which falls toward zero as $T$ falls, with
+\begin{equation}
+  \frac{\partial w_{\mathrm{eff}}}{\partial T} \;=\; \frac{wA}{(T+A)^2} \;>\; 0 .
+\end{equation}
+The overhead share $A/(T+A)$ rises as $T$ falls under any pay regime, and the effective hourly rate falls under duration pay, which is the regime treated here. Under a fixed piece rate the effective rate is $p/(T+A)$ and rises with speed until the rate is revised, after which the ratchet described above applies. A worker paid by duration who becomes faster at execution therefore receives a declining effective rate, because the fixed overhead occupies a growing proportion of the job. Table~\ref{tab:overhead} gives the arithmetic for an overhead of half an hour at several recorded durations. The figures are an arithmetic illustration of the formula and not data from any employer.
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{p{0.2\textwidth}p{0.2\textwidth}p{0.2\textwidth}p{0.2\textwidth}}
+\toprule
+\textbf{Recorded duration $T$ (hours)} & \textbf{Overhead $A$ (hours)} & \textbf{Overhead share $A/(T+A)$} & \textbf{Effective rate $w_{\mathrm{eff}}/w$} \\
+\midrule
+4.0 & 0.5 & 11\% & 89\% \\
+2.0 & 0.5 & 20\% & 80\% \\
+1.0 & 0.5 & 33\% & 67\% \\
+0.5 & 0.5 & 50\% & 50\% \\
+\bottomrule
+\end{tabular}
+\caption{Overhead share and effective hourly rate under a fixed unrecorded overhead.}
+\label{tab:overhead}
+\end{table}
+
+The administrative system consequently becomes proportionately more burdensome as the technician becomes more competent. An additional mechanism enters when the organization adds applications for sign-in, photographs, signatures and confirmation without measuring their cost, since each addition raises $A$ and each is justified individually. The absolute sensitivity $\partial w_{\mathrm{eff}}/\partial A = -wT/(T+A)^2$ is largest in magnitude at $T = A$ and need not be largest for the fastest workers, but the proportional sensitivity $\partial \log w_{\mathrm{eff}}/\partial A = -1/(T+A)$ rises in magnitude as $T$ falls, so, for a common overhead $A$, the proportional loss from each added increment is greater for faster workers. Where faster workers carry a smaller $A$, for instance by streamlining their documentation, the comparison can reverse.
+
+\section{Three Economic Roles of the Recorded Worker}
+
+The Model Capability Initiative reported at Meta in April 2026 shows the second use in its clearest form. According to reporting based on internal memoranda, the program records mouse movements, clicks, keystrokes and periodic screen captures on work applications so as to supply training examples for models that must learn to operate software the way people do, including such small competencies as choosing from dropdown menus \cite{computerworld}. The company has stated that the data is collected to train models and not to evaluate performance \cite{entrepreneur}. Whatever the merit of that statement, the stated purpose already marks a change of kind. The record is no longer evidence about the worker. It is raw material about the work, and the worker is the instrument through which the raw material is produced. A research scientist's memorandum, as relayed in press accounts, framed the matter as one in which staff improve the models merely by doing their ordinary jobs \cite{eweek}. The description is accurate, and its accuracy is what makes the arrangement notable, since it identifies a production process in which a by-product of paid labour is converted into a capital asset without any additional act by the person who generates it.
+
+An employee whose work is recorded for model training occupies three roles simultaneously. In the first, the employee is a producer of immediate commercial value: code is written, messages are answered, documents are reviewed. This role is the one the wage contract describes, and the wage is the price of it. In the second, the employee is a demonstrator of procedure. Each completed task leaves behind not only an output but the sequence of actions by which the output was reached, and that sequence is information about how the task is done. In the third, the employee is a supplier of training material for a system that may later perform the same procedure at lower marginal cost. The second and third roles are products of the same act as the first, so the arrangement is one of joint production in which the second product is owned entirely by the employer.
+
+The pricing asymmetry is the economically significant feature. Wage contracts price time and output. They do not ordinarily price the information content of the process, because until recently that content could not be extracted at scale and had no resale value separable from the person. Procedural knowledge held by a person is rival, in that it can be exercised in one place at a time, and its owner can withdraw it by leaving. Procedural knowledge distilled into a model is non-rival, since it can be copied and run in parallel, and it cannot be withdrawn by any individual. The conversion therefore transfers an asset from a form in which its holder retained bargaining power to a form in which the holder retains none. This is the sense in which the term expropriation is used: the issue is not that something was taken without a lawful instrument, which is a separate question, but that an asset was converted from a form the worker controlled into a form the employer controls, at no separate price.
+
+The classical observation that useful knowledge is dispersed among individuals and cannot be centralized by a planner \cite{hayek} acquires a new reading here. Employment was one of the institutions through which dispersed knowledge was rented, hour by hour, without being transferred. Distillation is a technology for transferring it. The same tacit character that made procedural knowledge hard to codify, and that sustained the bargaining position of skilled workers, is the property that makes recordings of practice valuable to a model developer: if the knowledge could be written down, there would be no need to record the practice. A recording captures some of what cannot be said. How much it captures is the question that decides the value of the asset.
+
+The claim of expropriation divides into three parts that need to be kept apart. The first is that a trace is informationally insufficient for the competence behind it, which is the content of Proposition~\ref{prop:nonid}. The second is that the trace has commercial value $S > 0$ to the purchaser, a magnitude that the argument does not estimate. Proposition~\ref{prop:nonid} limits the recoverability of competence from the trace, particularly in circumstances absent from the recording distribution, and does not by itself bound the monetary value of the trace, which may be large if routine applications are numerous. The third is that this value is captured by the employer without separate consideration, which is true by contract whenever the wage prices the work product alone. Expropriation in the sense defined asserts something stronger than the absence of a price, namely that the worker had no practicable means of obtaining a share, and a minimal bargaining model shows when that holds. If the training value were priced as a separate good and the worker could withhold the recording, Nash bargaining with worker weight $\phi \in (0,1)$ would allot the worker $x_W = d_W + \phi\,(S - d_W - d_P)$, which with disagreement payoffs $d_W = d_P = 0$ is $\phi S$. A zero worker threat point does not by itself imply a zero allocation. What removes the allocation is the change in the purchaser's disagreement payoff. Where the recording is a condition of employment the threat of withholding is unavailable, and where the distilled model is non-rival the purchaser retains the asset whether or not agreement is reached, so that after distillation $d_W = 0$ and $d_P = S$, no negotiable surplus remains, and $x_W = 0$ unless the wage was set in anticipation of $S$. This is a hold-up structure: the value is created after the contract is signed, by an act the worker cannot reverse. Where workers do capture part of $S$ through higher wages, promotion or the option to leave, or where $S$ is small relative to the wage, the claim weakens in proportion and the appropriate description is partial capture.
+
+Joint production of information is a feature of all employment, and the production of a trace differs from, for example, a colleague observing an improved technique in three respects. A colleague who observes a technique can use it in one place at a time, the observation is ordinarily reciprocal within a shared practice, and the observer cannot be copied to run in parallel at negligible marginal cost. The distilled model removes each of these limits, and it is the removal, together with the loss of the power to withdraw, that makes the arrangement different in kind.
+
+\section{Traces and Competence}
+
+Let $K$ denote the competence of an employee, understood as a disposition that, for any circumstance in a space $\mathcal C$, yields a distribution over action sequences. Formally $K$ is a Markov kernel from $\mathcal C$ to the space $\mathcal A$ of action sequences, and this includes behaviour in circumstances that never occur. Let $\mu$ be the distribution over circumstances that the employee actually encounters, let $c \sim \mu$ denote a particular circumstance, and let $Y$ denote the observable interaction trace, namely the pair of the circumstance as displayed on screen and the actions taken in it. Then
+\begin{equation}
+  Y = \Exec(K, C), \qquad \widehat K = \Learn(Y_1, \ldots, Y_n),
+\end{equation}
+where $\Exec$ draws a circumstance from $\mu$ and an action sequence from $K(\cdot \mid c)$, and $\Learn$ is any estimator that sees only $n$ independent traces. The surveillance premise is that $\widehat K$ approximates $K$ for purposes that matter. The following proposition states a precise limit on that premise.
+
+\begin{proposition}\label{prop:nonid}
+Let $K_1$ and $K_2$ be two competences that agree on $\mu$-almost every circumstance. Then they induce the same distribution over traces, and every estimator $\Learn$ has the same output distribution under $K_1$ and under $K_2$. If $c_0 \in \mathcal C$ is a circumstance at which the two differ, and $\ell(\kappa,\kappa') = \TV\big(\kappa(\cdot \mid c_0), \kappa'(\cdot \mid c_0)\big)$, then for every estimator
+\begin{equation}
+  \max_{j \in \{1,2\}} \mathbb E_{K_j}\,\ell\big(\widehat K, K_j\big) \;\ge\; \tfrac12\,\ell(K_1, K_2),
+\end{equation}
+irrespective of $n$.
+\end{proposition}
+
+\begin{proof}
+The trace law is determined by $\mu$ and by $K(\cdot\mid c)$ for $\mu$-almost every $c$, so equality of the kernels $\mu$-almost everywhere gives equality of trace laws, and an estimator applied to samples from equal laws has equal output laws. The loss $\ell$ is a pseudo-metric on kernels, so by the triangle inequality $\ell(\widehat K, K_1) + \ell(\widehat K, K_2) \ge \ell(K_1, K_2)$ for every realization of $\widehat K$. Taking expectations under the common output law, the sum of the two expected losses is at least $\ell(K_1,K_2)$, so the larger of them is at least half of it.
+\end{proof}
+
+\begin{remark}
+Exact agreement almost everywhere is a limiting case, and the bound extends to near agreement. Let $K_1$ and $K_2$ differ only on a set $\mathcal N$ with $\mu(\mathcal N)=\epsilon$, and let $P_1^n$ and $P_2^n$ be the laws of $n$ traces. Coupling the two samples so that they coincide unless some circumstance falls in $\mathcal N$ gives $\TV(P_1^n, P_2^n) \le 1-(1-\epsilon)^n$, and the two-point argument yields, for every estimator,
+\begin{equation}
+  \max_{j} \mathbb E_{K_j}\,\ell\big(\widehat K, K_j\big) \;\ge\; \tfrac12\,\ell(K_1,K_2)\,\big(1-\TV(P_1^n,P_2^n)\big) \;\ge\; \tfrac12\,\ell(K_1,K_2)\,(1-\epsilon)^n .
+\end{equation}
+The residual uncertainty about behaviour on $\mathcal N$ thus remains of the order of $\ell(K_1,K_2)/2$ until $n$ is comparable to $1/\epsilon$. At that sample size the expected number of occurrences of the circumstance is about one, so it remains rare in the corpus although its probability of having appeared has become appreciable, and a circumstance that matters has usually already been encountered, at cost, in operation.
+\end{remark}
+
+The proposition formalizes what the practitioner's intuition already holds: two employees with very different understanding may produce identical traces on the ordinary run of work, and differ entirely when something unprecedented occurs. The mapping from competence to trace is many-to-one, so it has no inverse, and the part of competence that is lost under the mapping is not random. It is concentrated in rare, high-consequence circumstances, because those are the circumstances in which the difference between understanding a procedure and merely executing it becomes visible. The bound is informative to the extent that the two competences differ in corrective behaviour on the rare circumstances, and the corrective cases are by definition those in which they do. It concerns estimation from a fixed distribution of circumstances, and it is distinct from the further problem that deployment alters the distribution of circumstances the system meets. The insufficiency of observable execution as a guarantee of semantic adequacy has the same form in program specialization \cite{flyxion-partial}. Table~\ref{tab:trace} contrasts what a trace records with what competence comprises. The tacit component is not uniform. Collins distinguishes relational tacit knowledge, which is tacit only because of contingent circumstances of organization or teaching, somatic tacit knowledge, which resides in the body and its skills, and collective tacit knowledge, which depends on participation in a social practice \cite{collins}. Recordings of screen interaction can in principle capture residues of the first kind, since what was contingently unstated can sometimes be reconstructed, and are least adequate to the third, which is exercised in judging what a situation calls for.
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{p{0.44\textwidth}p{0.44\textwidth}}
+\toprule
+\textbf{Recorded in the trace} & \textbf{Constitutive of competence but absent} \\
+\midrule
+The action taken at each recorded step & The alternatives considered and rejected \\
+The screen contents at each step & The background knowledge that made those contents interpretable \\
+The sequence and timing of actions & The reasons for the sequence, including the goal it served \\
+Behaviour in circumstances that occurred & Behaviour in circumstances that would have been inappropriate for the procedure \\
+Completed tasks & Abandoned lines of work and the grounds for abandoning them \\
+\bottomrule
+\end{tabular}
+\caption{The observable trace and the competence that generated it.}
+\label{tab:trace}
+\end{table}
+
+A further difficulty arises from the dynamics of learned imitation. A model trained by behavioural cloning on demonstrations is evaluated under its own state distribution, which differs from the demonstrator's as soon as it makes an error, and the demonstrations contain nothing about the states reached after the error. The resulting loss can grow quadratically with the length of the task horizon, even when the per-step error on the demonstrated distribution is small \cite{ross}. The two results compound. The estimator is uninformed about rare circumstances by Proposition~\ref{prop:nonid}, and deployment pushes the system toward exactly the unfamiliar states in which that ignorance matters. Observational data of the kind collected by monitoring programs also contains the demonstrator's occasional departures from routine, but these appear in the corpus without a label distinguishing a skilled intervention from a mistake, so they cannot be treated as reliable examples of correction.
+
+\section{Practice and the Maintenance of Correction}
+
+The capability that repairs a failing process is maintained by practice. The point is familiar from the study of automation, where improving the reliability of a system reduces the opportunities operators have to exercise the skills that they are nonetheless expected to deploy when the system fails \cite{bainbridge}, and the displacement of tasks by automation sustains employment only to the extent that new tasks are created that rebuild skill \cite{acemoglu}. A simple dynamic model makes the dependence explicit without importing any measured quantities. Let $H(t)$ be the stock of corrective capital in an organization, let $u(t) \in [0,1]$ be the share of routine task execution that remains with human workers, and let $\alpha > 0$ and $\delta > 0$ be the rates at which practice builds and disuse erodes capability. Then
+\begin{equation}
+  \dot H = \alpha\,u(t) - \delta H, \qquad H^{*} = \frac{\alpha\,u}{\delta}
+\end{equation}
+at a constant share $u$. Failures of the automated process that exceed its learned envelope arrive at a rate $\nu$ that depends on the environment and, in the simplest case, not on $u$, and each such failure costs an amount $r(H)$ that does not increase with $H$. The expected cost per unit time is $\nu\, r(H^{*}(u))$, which does not fall as $u$ falls and rises wherever $r$ is strictly decreasing. The model is deliberately schematic, and its content is qualitative: delegation lowers the stock of capability needed for repair while leaving the demand for repair unchanged.
+
+Two further dependencies close the loop. The first is that a distilled model is calibrated to the software, the procedures and the customers of the period in which the traces were collected. Interfaces change, policies change and the population served changes, so the corpus requires continual renewal. Renewal can also come from simulation, controlled interventions, synthetic demonstrations and automated experimentation, but the adequacy of such renewal cannot be established by reproducing the existing behavioural distribution, and the principal source of fresh demonstrations of correct practice remains the continued practice of people performing the work. The flow of fresh traces then depends on a stock of practitioners that deployment of the model depletes. The second is that corrective capacity is held in part by apprenticeship, in which novices acquire judgment by working beside people who can explain departures from routine, and this transmission stops when routine work no longer passes through human hands. Earlier analyses of the conditions under which corrective processes remain available to institutions \cite{flyxion-corrective}, and of the attrition of human capability when frontier systems absorb entry-level tasks \cite{flyxion-attrition}, apply here in a concrete form.
+
+The consequence is a dissociation between two quantities that are usually assumed to move together. The volume and resolution of the organization's records about how work is performed grow as monitoring expands. The organization's capacity to understand, correct and adapt the work shrinks as the work is delegated. These are different quantities, and nothing in the logic of accumulation prevents the first from rising while the second falls. The organization comes to hold an increasingly detailed description of a practice it can no longer sustain.
+
+The dissociation is a possible outcome and not a necessary one. It holds under three conditions: the failure rate $\nu$ does not fall as delegation rises, practice is the principal source of corrective capital, and the organization does not notice the decline and reinvest. Automation that makes routine execution more reliable may lower $\nu$ and so offset the loss of capital in expected cost, though not in the capacity available for the failures that remain. Deliberate maintenance of practice is the remedy that the argument recommends, and its availability is the reason the outcome is not necessary.
+
+\section{Proxies and Contaminated Training Data}
+
+Measurement regimes applied to the same workers introduce a separate failure. The principle that a measure ceases to be a good measure once it becomes a target has been stated in several forms \cite{goodhart,campbell,strathern}, and later work has distinguished the distinct mechanisms by which proxy optimization departs from its purpose \cite{manheim}. The documentary on the Meta program \cite{mpu} supplies instances. A journalist who installed productivity-monitoring software on her own machine reportedly received a score of sixty-five percent, in part because the software classified reading relevant articles, attending research webinars and making calls as unproductive, though these activities served the purpose of her work. In the second instance, nurses at Kaiser Permanente who staff advice lines describe pressure to keep calls short. The documentary reports a thirteen-minute target, while investigative reporting by CalMatters and The Markup records a fifteen-minute threshold beyond which calls draw criticism or evaluation meetings, and reports that Kaiser denies using average handle time to assess performance \cite{calmatters}. The discrepancy in the figures does not alter the structural point, and the company's denial is preserved here as a qualification. The same reporting notes that the nurses cannot observe whether shortened calls lead to adverse outcomes, because contact with the patient ends when the call ends. A metric whose consequences are invisible to those who bear them is particularly resistant to correction.
+
+The distinctive danger arises when recordings serve both to evaluate employees and to train their replacements. Let $b$ denote an employee's behaviour, $V(b)$ the contribution of that behaviour to the actual purpose of the work, $\varphi(b)$ the observable features the monitor records, and $S$ a scoring function applied to those features. An employee subject to a scoring weight $\beta \ge 0$ selects behaviour approximately maximizing
+\begin{equation}
+  V(b) + \beta\, S\big(\varphi(b)\big),
+\end{equation}
+and the distribution of recorded behaviour is the distribution generated by this choice. A model distilled from that distribution reproduces the behaviour of an employee optimizing the combined objective, and therefore inherits whatever distortion the proxy introduced. The artificial behaviour that satisfies the scoring system becomes the training distribution for subsequent automation, and the model learns to do work in the manner the defective measurement rewards. When $\beta = 0$ the distortion from scoring vanishes. The assertion that monitoring data is not used for evaluation \cite{entrepreneur} is exactly the claim that this condition holds, and it is a claim about institutional practice that outside observers cannot verify. Even then, the knowledge that screens are being recorded for training may alter behaviour, and employees reportedly raised concerns about accidental capture of passwords and personal information in the recordings \cite{rte}, which indicates that the presence of the recorder is not neutral to what is recorded. An employer that notices the distortion has an incentive to correct it, and correction is possible in principle, but detection requires a measure of the true purpose $V$ that is independent of the proxy, which the record cannot supply when $V$ is itself assessed through $S$, and the underperformance of the distilled model appears chiefly in circumstances absent from the training distribution and with delay. The contamination result is therefore conditional on the scoring remaining uncorrected.
+
+\section{Incentives to Preserve the Appearance of Difficulty}
+
+An organization that compensates visible duration and effort and does not compensate accomplished outcomes creates an economic incentive for workers to preserve the appearance of difficulty. The classic statement is that rewarding behaviour A while hoping for behaviour B yields A \cite{kerr}, and the multitask analysis of incentives shows that when some dimensions of work are measured and others are not, effort moves toward the measured ones \cite{holmstrom}. The mechanism does not require dishonesty. Workers can simply stop investing in improvements from which they receive no benefit, decline to develop more efficient techniques, or adopt the slower procedures that management already recognizes as legitimate. Documentation of output restriction in industrial settings found that workers regulated their pace in response to rate revision and did so as a collective norm and not as an individual calculation \cite{roy,mathewson}. A skilled technician asked whether the job should be dragged out for hours in order to resemble a normal worker is describing the incentive accurately, and the question is a diagnosis of the pay structure and not a proposal.
+
+The organizational consequence is selection against the capacity that the organization states it wants. Competence that cannot be rewarded is not cultivated, and competence that has been cultivated is not disclosed. The organization thereby loses the learning that would have lowered its costs through shorter methods, and retains in its records a picture of its work as uniformly easy. Visible effort is an unreliable proxy for the value of an intellectual product, a point developed in earlier work on concealed effort and screening \cite{flyxion-effort}, and the repair case adds to it that the proxy also fails in the opposite direction, since invisible efficiency is read as evidence of low demand. The occupational literature on field service technicians documents that much of their expertise consists of diagnostic narrative and the exchange of accounts of difficult cases, in a body of practice that the formal organization neither measures nor rewards \cite{orr}. Where such practice is invisible to the ledger, the incentives described here have full effect.
+
+Legibility is the common feature. A system that renders work visible to administration by reducing it to a few measurable quantities loses the local knowledge that made the work succeed \cite{scott}, and the loss is largest where the work is skilled.
+
+The treatment of productivity improvements differs according to who produces them. Technology firms invest very large sums to develop systems that reduce the time required to solve problems, and the resulting reductions in time are counted as gains and capitalized. When a person develops an analogous capacity through decades of education and practice, the reduction in completion time may become a ground for paying that person less per task. The distinction is not one of intelligence or efficiency. It is a distinction in who captures the surplus that intelligence and efficiency generate. Under human capital theory the worker bears the cost of acquiring general skill and is expected to receive its return \cite{becker}, and a pricing system that revises standards from observed durations removes that return from the worker while leaving the cost in place.
+
+Related analyses examine employment structures in which obligations for the maintenance of workers' continuity are shifted onto workers themselves \cite{flyxion-abolition}, and occupational conditions that technological priorities leave unaddressed \cite{flyxion-suffering}. Where an organization is at once pricing labour from duration records and acquiring the procedural knowledge of its workforce for use in automated systems, workers are compensated at declining effective rates for acquired skill and are, in addition, the source of the data from which the skill is distilled.
+
+An accounting system that registers what is performed cannot register what is not performed. The highest manifestation of expertise is often the elimination of work that a less competent person would have considered indispensable, and because eliminated work has no entry in the ledger, the competence that eliminated it has none either. A system of this kind cannot recognize the intelligence on which it depends.
+
+\section{Consent, Compensation, and Participation}
+
+The legal and ethical status of the arrangement turns on consent and compensation, and both are weak under the reported conditions. Staff in the United States reportedly cannot opt out of the program \cite{rte}. One legal commentator observed that employees cannot meaningfully refuse when an employer decides to log keystrokes, so that any notion of consent is largely symbolic, and that existing law in the United States is inadequate for the present period \cite{fastcompany}. Jurisdictional differences are substantial: in Italy the logging of employee actions is reported to be explicitly forbidden, and in Germany keyboard recording is permitted only in exceptional circumstances \cite{heise}. The documentary also reports that the program was subsequently paused after opposition from employees. That report has not been verified here, but if accurate it shows that collective organization can restore a bargaining position that individual employees lack, and it qualifies the picture of an arrangement that is irreversible once adopted, without affecting the point that a recording cannot be withdrawn once a model has been distilled from it. Scholarship on limitless worker surveillance had already identified the weakness of notice-and-consent doctrines against employers' informational power \cite{ajunwa}, and the concept of behavioural surplus, meaning behavioural data collected in excess of what is needed to improve a service and applied to other ends \cite{zuboff}, describes the present case with some precision, since the same recording that might support the function of a tool is repurposed to produce a replacement for the person recorded.
+
+Against this arrangement stands a different economy of the same raw material. Ordinary human activity generates information of scientific and commercial value, and the question is how ownership, consent, compensation, interpretive authority and subsequent benefit are distributed. A participatory economy of observation, developed elsewhere \cite{flyxion-participatory}, treats contribution as deliberate and priced, verification as transparent, and the continued competence of contributors as an object of protection. Table~\ref{tab:contrast} places the extractive pattern beside it.
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{p{0.28\textwidth}p{0.29\textwidth}p{0.29\textwidth}}
+\toprule
+\textbf{Dimension} & \textbf{Participatory arrangement} & \textbf{Extractive arrangement} \\
+\midrule
+Entry & Deliberate contribution & Compulsory observation \\
+Pricing of knowledge & Compensation for epistemic value & Incidental appropriation as by-product of wages \\
+Evaluation & Transparent verification & Opaque productivity scoring \\
+Effect on competence & Preservation of human competence & Potential displacement of competence \\
+Interpretive authority & Distributed among contributors & Centralized in management \\
+Status of participation & An opportunity & A condition of employment \\
+\bottomrule
+\end{tabular}
+\caption{Participatory and extractive arrangements for information generated by ordinary activity.}
+\label{tab:contrast}
+\end{table}
+
+The contrast shows that the objection is not to the use of ordinary activity as a source of knowledge, which can be a legitimate and productive arrangement, but to the combination of compulsion, bundled pricing, opaque evaluation and the loss of corrective capacity. A participatory version of the Meta program would differ in each of these respects: contribution would be elective, the training value would be priced apart from the wage, the uses of the data would be auditable, and the organization would carry an explicit obligation to maintain the human practice from which the data derives. The dimensions of the contrast are normative in their terms, since they encode a preference for elective, priced and auditable contribution, and each admits operationalization, for example by the rate of elective participation, the share of value priced separately from wages, and the auditability of uses.
+
+\section{Limits of the Evidence}
+
+The evidence is of three kinds and carries different weight. The account of the Meta program rests on press reports of internal memoranda \cite{computerworld}, together with the company's statement that the data is collected to train models and not to evaluate performance \cite{entrepreneur}, a statement to be tested by practice and not assumed false. The documentary \cite{mpu} is strongest where it describes concrete monitoring practices and the reported capture program, and it is less conclusive where it extrapolates from the existence of monitoring data to its eventual use in replacement systems. The journalist who presents the nursing material acknowledges having no proof that the recorded calls are being used to train replacement agents, and that acknowledgment sets the evidentiary standard for the nursing case. The documentary also attributes to the chief executive of Meta the view that its employees are more capable than its existing contract trainers and that their computer interactions are therefore more valuable training data. That attribution rests on the documentary's account and is used only as a conditional premise, and the allegations in the documentary have not been independently verified. Press reports record that the program was announced in the same period as large staff reductions \cite{techtarget}, which supports the reading that employees draw but does not establish a causal connection.
+
+The accounts of telephone service work, bicycle assembly and field installation are reports from workers and have not been verified against any employer's records. The recurrence of such patterns in the literature on service work \cite{taylor-bain,fernie,frenkel} supports their plausibility without establishing their prevalence. The prices, times and break-even rates in the tables are arithmetic illustrations of formulas and are not data from any employer. The pricing results are conditional on the stated regimes: some dispatching and assembly organizations pay for all time on site and for travel, and some contracts compensate documentation, so the overhead formula applies only to the extent that overhead is unrecorded or unpaid, and the ratchet results apply only where standards or prices are revised from observed durations. Organizations also have defensible reasons for requiring photographs, signatures and logs, including billing disputes, quality assurance and legal liability, and the argument concerns the omission of their cost from the ledger and not their existence.
+
+The formal results do not depend on these questions. The non-identifiability of difficulty from duration, the non-identifiability of competence from traces, the dependence of corrective capital on practice, the pooling of standards and the contamination of training distributions by scoring hold of any arrangement that has the stated structure, whether or not a given company operates it in the manner alleged. The empirical questions determine where the argument applies, and the structural argument determines what follows where it does.
+
+\section{Conclusion}
+
+An economic system that infers the value of labour from a recorded trace, without independently accounting for task difficulty, accumulated expertise and the labour outside the trace, systematically undervalues the acquisition of competence. Duration does not identify difficulty, so the jobs of the most skilled workers are classified as easy. Standards revised from observed durations, or drawn from the fastest performer under the most favourable conditions, transfer the return on skill to the purchaser and turn each worker's speed into pressure on every other worker. Unrecorded overhead makes each increment of speed a smaller share of compensated labour. When the trace is extended to keystrokes and screens and used to train automated systems, the same errors acquire a new form: the trace underdetermines the competence behind it, with the greatest shortfall in the rare circumstances that call for correction, the practice that maintains the capacity to correct is the practice that automation displaces, and measurement regimes applied to the same workers deform the behaviour that is recorded and so the model that learns from it. An organization that proceeds on these terms can acquire more information about how its work is performed while losing the ability to perform it competently. The remedies follow from the diagnosis and are modest in form: compensation for the whole of the labour a job requires, including inspection, preparation and complication; standards drawn from the distribution of workers under field conditions and not from its extreme; difficulty assessed by methods that do not rely on completion time alone; recognition of eliminated and absorbed work as products of skill; and, where recorded work is used to train automated systems, contribution that is elective, separately priced and open to audit. The highest manifestation of expertise is often the elimination of work that a less competent person would have considered indispensable, and an accounting system that cannot register eliminated work cannot register the intelligence on which it depends.
+
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{0.35em}
+
+\bibitem{acemoglu}
+Acemoglu, D., and Restrepo, P. 2019. Automation and New Tasks: How Technology Displaces and Reinstates Labor. \textit{Journal of Economic Perspectives} 33(2): 3--30.
+
+\bibitem{ajunwa}
+Ajunwa, I., Crawford, K., and Schultz, J. 2017. Limitless Worker Surveillance. \textit{California Law Review} 105(3): 735--776.
+
+\bibitem{autor}
+Autor, D. H. 2014. Polanyi's Paradox and the Shape of Employment Growth. NBER Working Paper 20485. National Bureau of Economic Research.
+
+\bibitem{bainbridge}
+Bainbridge, L. 1983. Ironies of Automation. \textit{Automatica} 19(6): 775--779.
+
+\bibitem{baker}
+Baker, G. P. 1992. Incentive Contracts and Performance Measurement. \textit{Journal of Political Economy} 100(3): 598--614.
+
+\bibitem{becker}
+Becker, G. S. 1962. Investment in Human Capital: A Theoretical Analysis. \textit{Journal of Political Economy} 70(5, Part 2): 9--49.
+
+\bibitem{campbell}
+Campbell, D. T. 1979. Assessing the Impact of Planned Social Change. \textit{Evaluation and Program Planning} 2(1): 67--90.
+
+\bibitem{collins}
+Collins, H. 2010. \textit{Tacit and Explicit Knowledge}. Chicago: University of Chicago Press.
+
+\bibitem{computerworld}
+Computerworld. 2026. Meta to Track Employee Keystrokes, Screen Activity to Train AI Agents. 22 April 2026, reporting Reuters.
+
+\bibitem{entrepreneur}
+Entrepreneur. 2026. Meta's Plan to Track Employees' Every Click and Keystroke Sparks Backlash. Entrepreneur, April 2026.
+
+\bibitem{eweek}
+eWeek. 2026. Meta to Track Employee Keystrokes, Mouse Movements for AI Training. April 2026.
+
+\bibitem{fastcompany}
+Fast Company. 2026. Meta Tracking Employee Keystrokes to Train AI Is Probably Legal. Experts Say That Does Not Make It Ethical. April 2026.
+
+\bibitem{fernie}
+Fernie, S., and Metcalf, D. 1998. (Not) Hanging on the Telephone: Payment Systems in the New Sweatshops. Centre for Economic Performance Discussion Paper. London School of Economics.
+
+\bibitem{flyxion-effort}
+Flyxion. 2026.
+\textit{Effort as Evidence}.
+\url{https://standardgalactic.github.io/research/working/Effort-as-Evidence.pdf}.
+
+\bibitem{flyxion-suffering}
+Flyxion. 2026.
+\textit{Occupational Suffering and the Priorities of Technological Innovation}.
+\url{https://standardgalactic.github.io/research/occupational-suffering.pdf}.
+
+\bibitem{flyxion-abolition}
+Flyxion. 2026.
+\textit{The Abolition of Employment Without the Abolition of Work}.
+\url{https://standardgalactic.github.io/antivenom/economics/abolition-of-employment.pdf}.
+
+\bibitem{flyxion-attrition}
+Flyxion. 2026.
+\textit{The Attrition of Human Capability}.
+\url{https://standardgalactic.github.io/research/attrition-of-human-capability.pdf}.
+
+\bibitem{flyxion-partial}
+Flyxion. 2026.
+\textit{Partial Evaluation Without Semantic Guarantees}.
+\url{https://standardgalactic.github.io/admissibility-lab/partial-evaluation-without-semantic-guarantees.pdf}.
+
+\bibitem{flyxion-participatory}
+Flyxion. 2026.
+\textit{Participatory Economies at Scale}.
+\url{https://standardgalactic.github.io/antivenom/economics/participatory-economies-at-scale.pdf}.
+
+\bibitem{flyxion-corrective}
+Flyxion. 2026.
+\textit{The Preservation of Corrective Processes}.
+\url{https://standardgalactic.github.io/alignment/corrective-processes.pdf}.
+
+\bibitem{frenkel}
+Frenkel, S., Korczynski, M., Shire, K., and Tam, M. 1999. \textit{On the Front Line: Organization of Work in the Information Economy}. Ithaca, NY: Cornell University Press.
+
+\bibitem{gibbons}
+Gibbons, R. 1987. Piece-Rate Incentive Schemes. \textit{Journal of Labor Economics} 5(4): 413--429.
+
+\bibitem{goodhart}
+Goodhart, C. A. E. 1984. Problems of Monetary Management: The U.K. Experience. In \textit{Monetary Theory and Practice}, 91--121. London: Macmillan.
+
+\bibitem{gumbel}
+Gumbel, E. J. 1958. \textit{Statistics of Extremes}. New York: Columbia University Press.
+
+\bibitem{hayek}
+Hayek, F. A. 1945. The Use of Knowledge in Society. \textit{American Economic Review} 35(4): 519--530.
+
+\bibitem{heise}
+Heise Online. 2026. Meta Records Employee Mouse Movements and Keystrokes for AI Training. April 2026.
+
+\bibitem{holmstrom}
+Holmstrom, B., and Milgrom, P. 1991. Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design. \textit{Journal of Law, Economics, and Organization} 7: 24--52.
+
+\bibitem{calmatters}
+Johnson, K. 2026. Kaiser Permanente Nurses Say Technology Is Making Their Jobs and Patient Care Worse. CalMatters and The Markup, 9 July 2026.
+
+\bibitem{kerr}
+Kerr, S. 1975. On the Folly of Rewarding A, While Hoping for B. \textit{Academy of Management Journal} 18(4): 769--783.
+
+\bibitem{manheim}
+Manheim, D., and Garrabrant, S. 2019. Categorizing Variants of Goodhart's Law. arXiv:1803.04585.
+
+\bibitem{mathewson}
+Mathewson, S. B. 1931. \textit{Restriction of Output Among Unorganized Workers}. New York: Viking Press.
+
+\bibitem{mpu}
+More Perfect Union. 2026. ``I Work for Psychopaths'': Meta Workers Expose AI Surveillance. Documentary video.
+
+\bibitem{newell}
+Newell, A., and Rosenbloom, P. S. 1981. Mechanisms of Skill Acquisition and the Law of Practice. In J. R. Anderson (ed.), \textit{Cognitive Skills and Their Acquisition}, 1--55. Hillsdale, NJ: Erlbaum.
+
+\bibitem{orr}
+Orr, J. E. 1996. \textit{Talking About Machines: An Ethnography of a Modern Job}. Ithaca, NY: Cornell University ILR Press.
+
+\bibitem{polanyi}
+Polanyi, M. 1966. \textit{The Tacit Dimension}. Garden City, NY: Doubleday.
+
+\bibitem{ross}
+Ross, S., Gordon, G., and Bagnell, D. 2011. A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning. In \textit{Proceedings of the Fourteenth International Conference on Artificial Intelligence and Statistics}, PMLR 15: 627--635.
+
+\bibitem{roy}
+Roy, D. 1952. Quota Restriction and Goldbricking in a Machine Shop. \textit{American Journal of Sociology} 57(5): 427--442.
+
+\bibitem{rte}
+RT\'E. 2026. Workplace Surveillance and the Training of AI Agents. RT\'E Brainstorm, 2026.
+
+\bibitem{ryle}
+Ryle, G. 1949. \textit{The Concept of Mind}. London: Hutchinson.
+
+\bibitem{scott}
+Scott, J. C. 1998. \textit{Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed}. New Haven, CT: Yale University Press.
+
+\bibitem{strathern}
+Strathern, M. 1997. Improving Ratings: Audit in the British University System. \textit{European Review} 5(3): 305--321.
+
+\bibitem{taylor-bain}
+Taylor, P., and Bain, P. 1999. An Assembly Line in the Head: Work and Employee Relations in the Call Centre. \textit{Industrial Relations Journal} 30(2): 101--117.
+
+\bibitem{techtarget}
+TechTarget. 2026. Meta's AI Training with Keystrokes: Progress or Privacy Issue. April 2026.
+
+\bibitem{weitzman}
+Weitzman, M. L. 1980. The ``Ratchet Principle'' and Performance Incentives. \textit{Bell Journal of Economics} 11(1): 302--308.
+
+\bibitem{wright}
+Wright, T. P. 1936. Factors Affecting the Cost of Airplanes. \textit{Journal of the Aeronautical Sciences} 3(4): 122--128.
+
+\bibitem{zuboff}
+Zuboff, S. 2019. \textit{The Age of Surveillance Capitalism}. New York: PublicAffairs.
+
+\end{thebibliography}
+
+\end{document}
