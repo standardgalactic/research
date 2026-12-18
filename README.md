@@ -1,5 +1,9 @@
 # Research
 
+[Context Replacement in Feed Media](https://standardgalactic.github.io/research/context-replacement.pdf)
+
+* [How Digital Feeds Dismantle Your Memory](https://standardgalactic.github.io/research/context-replacement-oscilloscope.html)
+
 [The Expropriation of Procedural Knowledge](https://standardgalactic.github.io/research/Expropriation-of-Procedural-Knowledge.pdf)
 
 * [Your Keystrokes Are Training Your Replacement](https://standardgalactic.github.io/research/expropriation-oscilloscope.html)

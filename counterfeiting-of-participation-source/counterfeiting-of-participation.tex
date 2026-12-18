@@ -28,7 +28,7 @@
 \vspace{1.5em}
 \begin{abstract}
 \noindent
-Digital platforms rely upon observable residues of human activity as proxies for expertise, credibility, social recognition and professional participation. Contribution histories, repository ownership, interpersonal connections, biographical descriptions and achievement badges together form a reputational apparatus through which users infer the existence and competence of other participants. These representations can nevertheless be generated independently of the activities they conventionally signify. A set of suspicious software-development profiles is examined as an observational case: eight accounts encountered consecutively in a follower list, with synchronized initialization, tightly constrained contribution statistics, formulaic biographies, recurrent technical vocabulary and apparently coordinated social-network traversal, together with earlier examples that show different temporal distributions of activity but similar linguistic and organizational characteristics. The observations motivate a distinction between representational differentiation and causal independence. A population of ostensibly distinct participants may originate from a much smaller number of generative processes, which inflates the apparent diversity, productivity and social recognition of a community. The resulting phenomenon is called the counterfeiting of participation: the production of mutually reinforcing evidence of human agency without establishing the independent existence of the agency represented. The difficulty lies not in automation as such but in the substitution of replicated processes for independently constituted participants within systems whose informational value depends upon that distinction.
+Digital platforms rely upon observable residues of human activity as proxies for expertise, credibility, social recognition and professional participation. Contribution histories, repository ownership, interpersonal connections, biographical descriptions and achievement badges together form a reputational apparatus through which users infer the existence and competence of other participants. These representations can nevertheless be generated independently of the activities they conventionally signify. A set of suspicious software-development profiles is examined as an observational case: eight accounts encountered consecutively in a follower list, with synchronized initialization, tightly constrained contribution statistics, formulaic biographies, recurrent technical vocabulary and apparently coordinated social-network traversal, together with earlier examples that show different temporal distributions of activity but similar linguistic and organizational characteristics, and with two later cohorts of three and five accounts that differ in scale and naming while retaining the same biographical template and a nearly constant ratio of commits to repositories, and all sixteen documented accounts occur in the follower list of one unrelated account, in blocks ordered by date of initialization. The observations motivate a distinction between representational differentiation and causal independence. A population of ostensibly distinct participants may originate from a much smaller number of generative processes, which inflates the apparent diversity, productivity and social recognition of a community. The resulting phenomenon is called the counterfeiting of participation: the production of mutually reinforcing evidence of human agency without establishing the independent existence of the agency represented. The difficulty lies not in automation as such but in the substitution of replicated processes for independently constituted participants within systems whose informational value depends upon that distinction.
 
 \vspace{2.5em}
 \noindent\textbf{Keywords:} synthetic identity, reputation systems, Sybil attacks, contribution histories, provenance, effective independence, platform epistemics
@@ -77,6 +77,43 @@ All eight displayed approximately 7,700 followed accounts, follower counts betwe
 
 The case is therefore treated as an exploratory observational study of suspicious account configurations and not as a confirmed identification of a coordinated operation. The visible representations are shown to coexist, and the argument concerns why such representations are insufficient to determine their provenance. That insufficiency is itself part of the argument. These observations do not establish the identities of the operators, the provenance of the source code or the mechanism by which historical contributions were produced. They do motivate the hypothesis that the accounts originated from a common or closely related production procedure. The pattern is also continuous with a wider body of work on inauthentic accounts, which documents the progressive evolution of automated accounts toward configurations that imitate ordinary users more closely \cite{ferrara2016,cresci2017}, and with recent measurement of purchased and manufactured popularity signals on the same platform \cite{he2024}.
 
+\subsection{Two Later Cohorts}
+
+On December 20, 2026, eight further profiles were captured between 8:20 and 8:22 in the evening by the device clock. They appeared close together in a single listing of another account's connections, interleaved with a small number of accounts that were not examined. Three recorded December 19 as the date of their first repository and five recorded December 20. All eight describe a full-stack or open-source developer, seven mention coffee, and all eight display membership in the GitHub Developer Program and four achievement badges, the same four in each account although in a different order in the two later cohorts. Counting the first cohort, fourteen of the sixteen examined accounts mention coffee. Table~\ref{tab:later} gives their contribution statistics, and the captures are reproduced in the appendix.
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{Contribution statistics for the eight profiles captured on December 20, 2026. Commits per repository is the ratio of the third column to the second.}
+\label{tab:later}
+\begin{tabular}{llrrrr}
+\toprule
+Account & First repository & Repositories & \begin{tabular}[b]{@{}r@{}}December\\commits\end{tabular} & \begin{tabular}[b]{@{}r@{}}Annual\\contributions\end{tabular} & \begin{tabular}[b]{@{}r@{}}Commits per\\repository\end{tabular} \\
+\midrule
+Marindra2001     & Dec.\ 19 & 47  & 387   & 809   & 8.23 \\
+ritanurwahyuni   & Dec.\ 19 & 40  & 334   & 739   & 8.35 \\
+TOMY433-MAKKE    & Dec.\ 19 & 42  & 359   & 750   & 8.55 \\
+\addlinespace
+agenciabesouro   & Dec.\ 20 & 54  & 445   & 707   & 8.24 \\
+joestarChan      & Dec.\ 20 & 54  & 444   & 699   & 8.22 \\
+matrizsistemas18 & Dec.\ 20 & 53  & 429   & 680   & 8.09 \\
+pivotecia        & Dec.\ 20 & 54  & 440   & 707   & 8.15 \\
+fernandorototech & Dec.\ 20 & 53  & 433   & 695   & 8.17 \\
+\midrule
+Total            &          & 397 & 3{,}271 & 5{,}786 & 8.24 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The later cohorts are larger and differently organized. Each account displays between 40 and 54 repositories and between 334 and 445 December commits, against eight repositories and 71 to 84 commits in the first cohort, and the recorded first-repository date lay within the calendar day or two before the capture. Followers numbered 357 to 378 in the December 19 accounts and 107 to 115 in the December 20 accounts, with about 7,700 and about 3,000 accounts followed respectively, so that the earlier figure of roughly 7,700 followed accounts recurs in one of the two. The December 19 calendars are nearly saturated, whereas the December 20 calendars are sparser, and the annual contribution counts exceed the December commit counts by 250 to 420 in every account, which places a visible history before the date of the first repository. Repository count, scale, network size and calendar density have therefore changed between cohorts, and each is close to constant within a cohort.
+
+One quantity survives the changes. Dividing December commits by repositories gives between 8.09 and 8.55 for all eight later accounts, 8.37 in aggregate for the December 19 accounts and 8.18 for the December 20 accounts. In the first cohort the same ratio lay between 8.9 and 10.5, with an aggregate of 9.67. Across all sixteen accounts the number of repositories varies by a factor of almost seven, from 8 to 54, while commits per repository stay within a factor of 1.3. A procedure that produces a repository together with a roughly fixed number of commits would yield this regularity, and the observation is consistent with that reading without establishing it. Both quantities depend on how projects are begun, abandoned and maintained, so a ratio held within a narrow band across accounts of very different size is not what a sample of working programmers would be expected to produce, although that expectation is a judgment and not a measured baseline.
+
+A second regularity concerns the portfolios. The six repository cards displayed by each of the five December 20 accounts list the same programming languages in the same positional order: Python, JavaScript, TypeScript, JavaScript, PHP, JavaScript. The repository names and descriptions differ completely between accounts, and the stated professional interests range from kernel modules to creator tools, so the shared ordering is a property of the slots in which repositories were produced and not of the interests the biographies describe. None of the thirty repository cards of the December 20 accounts displays a star, whereas fifteen of the eighteen cards of the December 19 accounts display at least one, which is consistent with, but does not show, mutual starring among accounts of one population, and bears on the circularity discussed below. One of the December 19 accounts also displays a paid-subscription badge. The captures establish these coexisting regularities. They do not establish common ownership, the mechanism by which the repositories and commits were produced, whether the earlier contributions were backdated or imported, or the purpose of the accounts.
+
+What appears to be produced in these cohorts is not only a body of code or a set of contributions. The visible record of a software developer comprises a name, an employer, a location, a portfolio, a contribution history, achievements and a network of social relationships, and each of these elements is supplied as a parameter of one procedure. The counterfeit object is accordingly the contributor, and the contribution is only one of the traces through which the contributor is represented.
+
 \section{Parameterized Individuality}
 
 The production of an apparently independent person does not require the simulation of a coherent individual history. It requires only the satisfaction of a collection of recognizable categorical expectations. A name establishes nominal individuality. A location establishes geographical situatedness. An employer establishes occupational legitimacy. An avatar supplies visual differentiation. A reference to coffee, recreational programming or late-night debugging supplies an ornament of ordinary human personality.
@@ -95,7 +132,7 @@ Later work on defence against Sybil attacks used the structure of social graphs 
 
 \subsection{Persistent Generative Residues}
 
-Successive populations of synthetic identities need not preserve the same visible organizational structure. Repository counts, contribution schedules, achievement badges and network traversal strategies may change while the underlying vocabulary of identity production remains comparatively stable. The recurrence of personal names, occupational descriptions, recreational interests and technical terminology across temporally separated populations may therefore provide evidence of continuity that is not apparent from any single account. The earlier profiles in the documentary record differ from the December cohort in the temporal distribution of their activity, yet three of the four mention coffee, late-night debugging or chai in a short biographical line, and the same three display a follower count exactly one greater than the number of accounts followed (141 and 140, 142 and 141, 150 and 149). Such recurrence does not establish common ownership, since independent generators may draw from similar linguistic distributions. It identifies a class of persistent generative residues through which apparently distinct populations can be compared.
+Successive populations of synthetic identities need not preserve the same visible organizational structure. Repository counts, contribution schedules, achievement badges and network traversal strategies may change while the underlying vocabulary of identity production remains comparatively stable. The recurrence of personal names, occupational descriptions, recreational interests and technical terminology across temporally separated populations may therefore provide evidence of continuity that is not apparent from any single account. The earlier profiles in the documentary record differ from the December cohort in the temporal distribution of their activity, yet three of the four mention coffee, late-night debugging or chai in a short biographical line, and the same three display a follower count exactly one greater than the number of accounts followed (141 and 140, 142 and 141, 150 and 149). Such recurrence does not establish common ownership, since independent generators may draw from similar linguistic distributions. It identifies a class of persistent generative residues through which apparently distinct populations can be compared. The two later cohorts supply the clearest instance, since they differ from the first in repository count, scale, number of followed accounts and naming scheme while preserving the biographical template, the coffee ornament, the badge set and a nearly constant ratio of commits to repositories.
 
 \section{The Retrospective Manufacture of History}
 
@@ -105,7 +142,7 @@ Yet the timestamps attached to Git commits are fields that the author of a commi
 
 The mundane explanations deserve weight. A first-repository date records when a public repository was created, which need not coincide with the beginning of an account's activity, and a calendar can include contributions made elsewhere, including to other repositories and, where the setting is enabled, to private ones. An account that had been active for a year and began publishing on December 12 would show the observed combination. Several features of the cohort nevertheless make eight independent mundane histories hard to sustain. The coincidence is not of one date but of two milestones, a first repository and a first pull request, falling on the same day for all eight accounts, together with near-equal annual totals and near-equal December totals. A single mundane mechanism applied to all eight, such as a common import procedure, would remove the independence among the accounts without removing the common cause. The distinction between manufactured history and imported history therefore matters less for the central argument than it first appears. Both are produced by a shared procedure, and in both the calendar fails to attest to eight independently lived years.
 
-Earlier suspicious profiles displayed different temporal signatures. Some showed hundreds of contributions concentrated into two active days. Another showed almost uninterrupted activity for several months followed by an abrupt cessation. The December cohort instead exhibits interspersed active and inactive days across an extended period while preserving remarkably similar aggregate counts. These observations are consistent with different methods of activity generation, although they do not establish any historical relationship between the operators.
+Earlier suspicious profiles displayed different temporal signatures. Some showed hundreds of contributions concentrated into two active days. Another showed almost uninterrupted activity for several months followed by an abrupt cessation. The December cohort instead exhibits interspersed active and inactive days across an extended period while preserving remarkably similar aggregate counts. The later cohorts add two further signatures, nearly saturated calendars in the December 19 accounts and sparser ones in the December 20 accounts, each with a first repository dated within a day or two of the capture. These observations are consistent with different methods of activity generation, although they do not establish any historical relationship between the operators.
 
 Variation in the occurrence of activity differs from variation in its magnitude. Let $X_t$ be the number of contributions on day $t$, and write
 \begin{equation}
@@ -121,11 +158,17 @@ The repositories associated with the observed accounts repeatedly employed names
 
 A claim of optimization becomes technically meaningful when an objective, a feasible domain and an evaluation procedure are specified. A claim of scalability requires an account of how resource consumption changes with workload. A claim of high performance requires a comparative baseline. Without such qualifications these expressions function primarily as signals of technical sophistication. A positive criterion follows. A technical claim is substantively specified when it names an objective, a domain over which it applies and an evaluation condition or comparative baseline, so that a reader could in principle show it false. A description such as real-time processing with auto-scaling on high-performance processors names none of these, whereas a description stating the throughput achieved, on which workload and against which alternative, names all three. The resulting language may be called promissory technicality: the invocation of computational capabilities through terminology whose evidentiary force exceeds the specification supplied.
 
+The later cohorts make the combinatorial character of the naming explicit. The twenty-one legible repository names of the three December 19 accounts all have the form of a prefix, the fixed component NFT and a suffix. The prefixes are Block, Token, Crypto, Neural, Chain and AI, and the suffixes include Bridge, Engine, Hub, Router, Identity, Mesh, Link, Flow, Gateway, Lab and Sync, so that a small stock of morphemes yields a large number of apparently distinct projects. The December 20 accounts use thirty lowercase compound names such as datapipeline, vectorsearchservice and imagegenerationstudio, and nine of their descriptions follow a single frame, a simple followed by the repository name, a generic noun such as Engine, Framework, Library or Platform, and a purpose introduced by for. The repository name is thereby inserted verbatim into its own description, so that description and name are two outputs of one template and not two independent acts of writing.
+
 This does not establish that the repositories lack functional implementations, since their source code was not evaluated. It identifies the extent to which the public representation of a project can communicate an impression of significance independently of demonstrated functionality. The vocabulary also has a practical function in the larger configuration, because names drawn from fashionable domains attract the attention of readers who are searching for exactly those domains, and a repository that is found through such search acquires visitors whose first impression is formed by the name and description alone.
 
 \section{The Counterfeiting of Social Selection}
 
 The appearance of the eight profiles consecutively within a follower list introduces a further dimension. If the ordering reflects the chronology of following events, their adjacency is consistent with a coordinated operation in which several accounts follow the same target in succession. The accounts might traverse a shared list, imitate the connections of another account or receive instructions from a common controller. Under ordinary circumstances, eight independently established social connections represent eight acts of selection. Under centralized replication, the same observable configuration may represent only one.
+
+The later cohorts allow this adjacency to be examined more directly. The follower lists of two unrelated accounts, captured on December 20, show cohort accounts in consecutive rows, and six of them occur in the same order in both lists, reading downward from the most recent follower: contatosolario, fernandorototech, matrizsistemas18, joestarChan, agenciabesouro and pivotecia (Figure~\ref{fig:order}). A longer capture of the first of these lists shows all sixteen documented accounts in that single list, in three blocks: the December 20 accounts first, then those of December 19, then, after one account that was not examined, the eight accounts of December 12, with a few accounts that do not resemble the cohorts between the blocks. If the lists are ordered by recency, as follower lists ordinarily are, this is the order that the dates of initialization would produce, and it implies that the three cohorts followed the same target in turn, the oldest first. The first two of these accounts, contatosolario and fernandorototech, also display about three thousand followed accounts each, and the first thirteen rows of their lists of followed accounts are identical in content and in order. Thirteen rows are a small part of three thousand and the remaining entries were not captured, but two independently conducted selections would not be expected to agree in thirteen consecutive positions. The agreement is what a shared source sequence, traversed by separate accounts at about the same time, would produce, and it is the observation that the hypothesis of a shared traversal predicts. At least one of the followed accounts states in its biography that it follows back and stars back, which would make such accounts likely to reciprocate, and a reciprocated follow is the point at which a counterfeit connection acquires a genuine counterpart.
+
+Two cautions apply. The capturing account follows all thirteen of the accounts in the shared sequence, so some of the overlap with that account's own network may result from the route by which the cohorts were found, since the lists were reached through accounts connected with it. And contatosolario, although its sidebar shows 52 repositories, about three thousand followed accounts, four achievement badges and membership in the Developer Program, like the December 20 accounts, was not captured with its commit record and is excluded from the counts above. Follower counts were also still changing, since fernandorototech displayed 115 followers at 8:22 and 123 at 8:44 in the evening.
 
 Let $A_{ij}\in\{0,1\}$ denote the existence of a directed connection from account $i$ to account $j$. The conventional follower count of account $j$ is
 \begin{equation}
@@ -246,7 +289,7 @@ A community cannot reliably infer its own composition from the enumeration of re
 
 \section{Documentary Record}
 
-The captures reproduced here were made on a phone on December 13, 2026, and are presented as observational records. The times shown by the device clock were 8:01 to 8:04 in the evening for the eight December profiles and 8:12 to 8:13 for the four earlier profiles. Avatars have been masked, since they may depict uninvolved persons or third-party artwork, and the interface of the capturing device and account has been cropped or removed. Names, employers and locations are reproduced as displayed by the accounts and have not been independently verified. The captures show that the visible representations coexist. They do not establish operators, mechanisms or ownership.
+The captures reproduced here were made on a phone and are presented as observational records. The first twelve were made on December 13, 2026, at the times shown by the device clock of 8:01 to 8:04 in the evening for the eight December profiles and 8:12 to 8:13 for the four earlier profiles. The last eight were made on December 20, 2026, between 8:20 and 8:22 in the evening. Avatars that are photographs or artwork have been masked, since they may depict uninvolved persons or third-party artwork, and the geometric avatars that the platform assigns by default have been left visible. The interface of the capturing device and account has been cropped or removed. Names, employers and locations are reproduced as displayed by the accounts and have not been independently verified. The captures show that the visible representations coexist. They do not establish operators, mechanisms or ownership.
 
 \begin{figure}[H]
 \centering
@@ -276,6 +319,43 @@ Of the four earlier profiles, the first shows 1,353 contributions in the last ye
 \end{tabular}
 \caption{The four earlier profiles: EthanWalters, anamendocoder, khaledalhdo and khalilamina.}
 \label{fig:earlier}
+\end{figure}
+
+The eight later profiles are reproduced in two figures, the December 19 accounts first and the December 20 accounts second. A further figure reproduces only the rows of cohort accounts from two follower lists captured at 8:41 and 8:43 in the evening, with the rest of each list cropped out because it shows uninvolved persons. A longer capture of the first list, made at 8:49 and showing all sixteen documented accounts, is described in the text and is not reproduced for the same reason. Two captures of lists of followed accounts, made at 8:43 and 8:44, are described in the text and are not reproduced for the same reason.
+
+\begin{figure}[H]
+\centering
+\begin{tabular}{@{}ccc@{}}
+\includegraphics[width=0.22\textwidth]{p13.jpg} &
+\includegraphics[width=0.22\textwidth]{p14.jpg} &
+\includegraphics[width=0.22\textwidth]{p15.jpg} \\
+\end{tabular}
+\caption{The three December 19 profiles, in the order of Table~\ref{tab:later}: Marindra2001, ritanurwahyuni and TOMY433-MAKKE.}
+\label{fig:dec19}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}ccccc@{}}
+\includegraphics[width=0.175\textwidth]{p16.jpg} &
+\includegraphics[width=0.175\textwidth]{p17.jpg} &
+\includegraphics[width=0.175\textwidth]{p18.jpg} &
+\includegraphics[width=0.175\textwidth]{p19.jpg} &
+\includegraphics[width=0.175\textwidth]{p20.jpg} \\
+\end{tabular}
+\caption{The five December 20 profiles, in the order of Table~\ref{tab:later}: agenciabesouro, joestarChan, matrizsistemas18, pivotecia and fernandorototech.}
+\label{fig:dec20}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.46\textwidth]{p21.jpg} &
+\includegraphics[width=0.46\textwidth]{p22.jpg} \\
+\end{tabular}
+\caption{Rows of cohort accounts from the follower lists of two unrelated accounts, in the order displayed. The six accounts occur in the same order in both lists.}
+\label{fig:order}
 \end{figure}
 
 \begin{thebibliography}{99}
