@@ -1,5 +1,9 @@
 # Research
 
+[The Non-Identifiability of Textual Identity](https://standardgalactic.github.io/research/Non-Identifiability-of-Textual-Identity.pdf)
+
+* [When Tiny Watermarks Break Plagiarism Scores](https://standardgalactic.github.io/research/non-identifiability-oscilloscope.html)
+
 [Context Replacement in Feed Media](https://standardgalactic.github.io/research/context-replacement.pdf)
 
 * [How Digital Feeds Dismantle Your Memory](https://standardgalactic.github.io/research/context-replacement-oscilloscope.html)

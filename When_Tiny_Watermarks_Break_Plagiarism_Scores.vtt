@@ -1,0 +1,2474 @@
+WEBVTT
+
+00:00.000 --> 00:07.040
+You know, when we try to identify something in the physical world, we have this really deeply
+
+00:07.040 --> 00:13.460
+ingrained expectation of just absolute visual precision. Oh, absolutely. Like, think about a
+
+00:13.460 --> 00:18.640
+fingerprint, right? Right. You leave a thumbprint on a glass, the crime scene investigators dust it,
+
+00:18.720 --> 00:23.420
+they lift it, they run it through some automated database, and the computer just flashes this
+
+00:23.420 --> 00:29.900
+giant green match. It is the ultimate binary, isn't it? We love a clean binary. We really
+
+00:29.900 --> 00:35.940
+do. It is either your physical fingerprint or it's not your fingerprint. There's just no gray area
+
+00:35.940 --> 00:42.180
+when you are looking at the literal friction ridges of human skin. Yeah, it's clean, it's
+
+00:42.180 --> 00:47.880
+comforting, and it gives us this illusion that identity is always visible. Like, we want things
+
+00:47.880 --> 00:53.580
+to be perfectly categorized by how they look. Exactly. But then you step away from physical
+
+00:53.580 --> 00:59.600
+forensics, you step into the world of digital documents and text and information history and
+
+00:59.600 --> 01:04.740
+data pipelines. And that is where the trouble starts. Yeah, suddenly that pristine fingerprint
+
+01:04.740 --> 01:09.960
+scanner is just completely hopelessly broken. It shatters. I mean, the moment you move away from
+
+01:09.960 --> 01:17.140
+simple mechanical copies and enter the realm of human information, visual similarity becomes a
+
+01:17.140 --> 01:25.080
+profoundly dangerous metric to rely on. Yeah. And yet it is the exact metric that almost our entire
+
+01:25.080 --> 01:30.100
+digital infrastructure is built upon. Which brings us to the core mission for this deep dive,
+
+01:30.220 --> 01:34.540
+because today we are exploring a completely counterintuitive problem in how we measure
+
+01:34.540 --> 01:41.820
+the identity of information. Right. And this all comes from a December 2026 paper by an independent
+
+01:41.820 --> 01:47.440
+researcher named Flyxion. It's titled The Non-Identifiability of Textual Identity.
+
+01:47.440 --> 01:54.200
+A very academic title for a very wild concept. Right. And the central question is really going
+
+01:54.200 --> 01:58.460
+to bend your mind a little bit. I want you to imagine looking at two documents on your screen.
+
+01:58.620 --> 02:03.120
+Okay. They seem completely different. The words are different. The length is different. The formatting
+
+02:03.120 --> 02:08.440
+is totally alien. How can you be absolutely sure they aren't actually the exact same work?
+
+02:08.580 --> 02:13.520
+And, you know, we have to flip that around too. Right. If you look at two documents and they seem
+
+02:13.520 --> 02:19.220
+virtually identical, like matching word for word, page for page, are they actually the same?
+
+02:20.480 --> 02:24.520
+It sounds like, I don't know, it sounds like a philosophical riddle you'd hear in a freshman
+
+02:24.520 --> 02:30.180
+dorm room at 2 a.m. It really does. But the stakes here are massive. This isn't just theory.
+
+02:30.840 --> 02:35.240
+Okay. Let's unpack this. Because reading through this source material felt like watching a master
+
+02:35.240 --> 02:39.840
+illusionist explain a magic trick. Yeah. And the explanation is somehow more terrifying than
+
+02:39.840 --> 02:45.880
+the trick itself. I mean, archives, universities running plagiarism software, massive tech companies,
+
+02:45.980 --> 02:50.160
+they all rely on this stuff. Think about deduplication pipelines for a second.
+
+02:50.420 --> 02:55.520
+Okay. If you are a major search engine or an organization like the Internet Archive,
+
+02:55.940 --> 03:00.400
+you are scraping billions of web pages every single day. Just a massive amount of data.
+
+03:00.400 --> 03:06.780
+Huge. So if 50,000 different websites all syndicate or scrape the exact same Newswire article,
+
+03:07.040 --> 03:10.320
+you do not want to store 50,000 identical copies on your servers.
+
+03:10.620 --> 03:12.980
+Right. Because that would cost millions in wasted storage.
+
+03:13.200 --> 03:18.460
+Exactly. You want to store it once and just have the system point all those other URLs to the one
+
+03:18.460 --> 03:20.040
+master copy. That makes sense.
+
+03:20.360 --> 03:25.740
+That is deduplication. But to do that, your software has to confidently look at two files and declare
+
+03:25.740 --> 03:27.100
+these are the same.
+
+03:27.100 --> 03:28.700
+And if it gets it wrong?
+
+03:29.060 --> 03:32.960
+Well, if the algorithm is too loose, you accidentally merge two different documents
+
+03:32.960 --> 03:36.060
+and you permanently erase unique human history from your database.
+
+03:36.160 --> 03:36.500
+Oh, wow.
+
+03:37.220 --> 03:40.080
+But if it's too strict, your servers catch fire from data bloat.
+
+03:40.760 --> 03:44.080
+So we rely on similarity scores, usually a percentage.
+
+03:44.300 --> 03:44.600
+Right.
+
+03:45.080 --> 03:48.760
+And we just assume that if the score is high enough, the texts share an identity.
+
+03:49.240 --> 03:52.780
+Right. So we have this massive tacit assumption.
+
+03:52.780 --> 03:58.020
+The idea that things that look alike are related and things that look different are not.
+
+03:58.460 --> 03:58.940
+Exactly.
+
+03:59.420 --> 04:04.720
+Like if I photocopy a document and there's a stray hair on the scanner glass, a computer can still look
+
+04:04.720 --> 04:10.080
+at the digital scan, see the black line from the hair and say with, you know, 99.9% certainty,
+
+04:10.340 --> 04:13.660
+this is still the same document just with a tiny visual artifact.
+
+04:14.240 --> 04:16.300
+And for mechanical duplication, that works beautifully.
+
+04:16.420 --> 04:16.600
+Right.
+
+04:16.600 --> 04:19.460
+The printing press stamps out 10,000 copies of a book.
+
+04:19.780 --> 04:22.100
+One of them has a smudge of ink on page 42.
+
+04:22.560 --> 04:26.540
+The visual resemblance is incredibly high, so the algorithm catches it easily.
+
+04:27.500 --> 04:27.900
+But...
+
+04:27.900 --> 04:32.680
+But Flyxion's paper attacks what happens when you introduce human transformation into the mix.
+
+04:33.500 --> 04:37.240
+Deliberate revision, translation, compilation, adaptation.
+
+04:37.500 --> 04:41.600
+Or even just like systematic formatting changes across a massive organization.
+
+04:41.900 --> 04:42.140
+Right.
+
+04:42.140 --> 04:46.500
+When a text undergoes those kinds of human or programmatic transformations,
+
+04:46.980 --> 04:51.360
+the observable resemblance of the end products, how the text actually looks to the algorithm,
+
+04:51.760 --> 04:54.680
+is a consequence of the transformation process itself.
+
+04:55.320 --> 04:55.980
+Okay, I see.
+
+04:56.200 --> 05:01.160
+The final look of the text is no longer a direct, reliable measure of the historical relationship
+
+05:01.160 --> 05:03.460
+that produced those documents in the first place.
+
+05:03.600 --> 05:08.860
+So if visual similarity is a broken metric, we really need to know exactly how badly it's broken.
+
+05:09.040 --> 05:09.680
+Oh, it's bad.
+
+05:09.680 --> 05:15.700
+And what makes this paper so compelling is that Flyxion didn't just theorize about this in some ivory tower.
+
+05:15.820 --> 05:21.040
+They reconstructed a real-world corpus of LaTeX manuscripts to actually audit.
+
+05:21.520 --> 05:27.060
+I want to linger on that methodology for a moment, because it's the bedrock of why this paper is so disruptive.
+
+05:27.120 --> 05:27.900
+Yeah, please do.
+
+05:27.900 --> 05:34.000
+So LaTeX, for those who might not live in academia or computer science, is a document preparation system.
+
+05:34.160 --> 05:36.880
+You don't write in it like you write in Microsoft Word.
+
+05:36.960 --> 05:40.180
+Right, where you highlight a word, click B, and it just turns bold on your screen.
+
+05:40.340 --> 05:40.740
+Exactly.
+
+05:40.960 --> 05:41.100
+Yeah.
+
+05:41.300 --> 05:46.280
+In LaTeX, you write in plain text using markup tags, almost like coding a website in HTML.
+
+05:46.580 --> 05:47.340
+Like writing code.
+
+05:47.540 --> 05:51.860
+You tell the system the structure, and it compiles it into a beautifully formatted PDF later.
+
+05:51.860 --> 05:55.460
+So the author is essentially writing code that generates a document.
+
+05:55.620 --> 05:55.800
+Yes.
+
+05:56.220 --> 06:00.740
+And because of that underlying code structure, the version history is incredibly explicit.
+
+06:01.200 --> 06:01.540
+Right.
+
+06:01.800 --> 06:10.200
+Usually, when developers build plagiarism detectors or similarity algorithms, they test them on data sets where human beings guessed the ground truth.
+
+06:10.420 --> 06:10.900
+Guessed it.
+
+06:10.900 --> 06:11.220
+Yeah.
+
+06:11.520 --> 06:14.420
+A group of humans looked at a bunch of texts and said, yeah, these look related.
+
+06:14.660 --> 06:19.400
+Which means the testing data is already contaminated by human visual bias.
+
+06:19.580 --> 06:20.020
+Precisely.
+
+06:20.240 --> 06:23.700
+We are training machines to mimic our own flawed visual assumptions.
+
+06:23.860 --> 06:24.780
+That's, wow.
+
+06:25.260 --> 06:31.560
+But by using this highly controlled LaTeX corpus, Flyxion removes the subjective human element entirely.
+
+06:31.800 --> 06:37.360
+The actual literal history of how these files were created is known with 100% certainty.
+
+06:37.720 --> 06:38.820
+There is no guessing.
+
+06:39.120 --> 06:39.320
+None.
+
+06:39.320 --> 06:39.760
+None.
+
+06:39.760 --> 06:42.180
+The causal history is the ground truth.
+
+06:43.100 --> 06:43.120
+Okay.
+
+06:43.200 --> 06:48.220
+So out of this massive audit, the researcher pulled three highly specific pairs of documents.
+
+06:48.480 --> 06:48.680
+Yes.
+
+06:48.720 --> 06:49.940
+The three calibration cases.
+
+06:50.180 --> 06:50.340
+Right.
+
+06:50.460 --> 06:53.580
+These three cases act as calibration points for the whole study.
+
+06:54.040 --> 07:01.600
+And honestly, they completely shatter the idea that you can just set a similarity threshold and let a software program do its job.
+
+07:01.780 --> 07:02.380
+They really do.
+
+07:02.920 --> 07:07.660
+And the paper measures these cases using something called Word 5-gram similarity.
+
+07:07.660 --> 07:08.620
+Okay.
+
+07:08.680 --> 07:10.580
+Let's define that so we're all on the same page.
+
+07:10.680 --> 07:10.860
+Sure.
+
+07:10.860 --> 07:16.260
+A Word 5-gram is simply any contiguous chunk of five words in a text.
+
+07:16.480 --> 07:17.820
+Like a sliding window.
+
+07:18.180 --> 07:18.540
+Exactly.
+
+07:19.140 --> 07:25.640
+The algorithm takes document A, slices it into every possible overlapping five-word phrase, and throws them in a bucket.
+
+07:25.900 --> 07:26.160
+Okay.
+
+07:26.160 --> 07:28.480
+It does the same for document B.
+
+07:28.920 --> 07:32.780
+Then it looks at the two buckets to see what percentage of phrases they actually share.
+
+07:33.000 --> 07:34.660
+So it's not looking at sentences.
+
+07:34.980 --> 07:35.880
+It's not looking at meaning.
+
+07:36.020 --> 07:38.220
+It's just looking at overlapping five-word chunks.
+
+07:38.440 --> 07:39.000
+Just chunks.
+
+07:39.000 --> 07:40.300
+Okay.
+
+07:40.720 --> 07:43.720
+Keeping that in mind, let's look at case number one from the audit.
+
+07:43.940 --> 07:44.240
+All right.
+
+07:44.480 --> 07:45.680
+This is a pair of documents.
+
+07:46.300 --> 07:50.720
+One is an initial software design specification for something called AutoMap.
+
+07:51.060 --> 07:56.340
+And the second document is the fully developed essay that was later written to explain that exact specification.
+
+07:56.340 --> 08:00.540
+So we have the architectural blueprint and then the guided tour of the finished house.
+
+08:00.680 --> 08:01.440
+I love that.
+
+08:01.520 --> 08:01.900
+Yes.
+
+08:02.300 --> 08:05.440
+The historical relation here is developmental continuity.
+
+08:05.920 --> 08:08.960
+The essay was born directly from the bullet points of the specification.
+
+08:09.420 --> 08:09.500
+Right.
+
+08:09.880 --> 08:14.180
+They are fundamentally the same intellectual work, just at different stages of life.
+
+08:14.700 --> 08:19.740
+But when you run the word 5-gram similarity, 0%.
+
+08:19.740 --> 08:22.720
+They share absolutely zero five-word phrases.
+
+08:22.980 --> 08:23.240
+Okay.
+
+08:23.240 --> 08:27.600
+I'm playing devil's advocate here because if I'm a programmer building a similarity tool
+
+08:27.600 --> 08:33.220
+and two documents share literally zero phrases, why shouldn't my system flag them as totally unrelated?
+
+08:33.540 --> 08:35.600
+It feels like the computer is making a fair assumption.
+
+08:36.620 --> 08:39.700
+It's an understandable assumption, yes, but it is historically false.
+
+08:40.460 --> 08:43.380
+The algorithm is entirely blind to development.
+
+08:43.720 --> 08:45.600
+It makes me think of caterpillars and butterflies.
+
+08:45.860 --> 08:46.440
+Oh, I like that.
+
+08:46.620 --> 08:46.840
+Right.
+
+08:47.240 --> 08:53.220
+If you were an alien biologist or like a computer algorithm and you only looked at the physical traits,
+
+08:53.240 --> 08:57.920
+the number of legs, the presence of wings, the color palette, the diet, and you compared
+
+08:57.920 --> 09:01.880
+a caterpillar to a butterfly, your similarity score would be basically zero.
+
+09:02.100 --> 09:02.400
+It would be.
+
+09:02.820 --> 09:06.460
+You would look at the data and declare these are two completely unrelated organisms.
+
+09:06.720 --> 09:11.780
+You would never know that one developmentally birthed the other because the biological transformation
+
+09:11.780 --> 09:14.700
+process completely replaced the outward representation.
+
+09:15.180 --> 09:17.340
+That is a phenomenal way to visualize it.
+
+09:17.340 --> 09:21.760
+The terminal artifact, you know, the butterfly flying in the garden or the final formatted
+
+09:21.760 --> 09:25.240
+essay on the hard drive, looks absolutely nothing like the source.
+
+09:25.540 --> 09:26.000
+Nothing at all.
+
+09:26.140 --> 09:29.520
+But their history is a direct, unbroken, causal line.
+
+09:30.420 --> 09:34.580
+A similarity score of zero completely misses the reality of that developmental continuity.
+
+09:35.160 --> 09:35.400
+Okay.
+
+09:35.640 --> 09:36.980
+So that's case one.
+
+09:37.640 --> 09:40.960
+Zero percent similarity, but directly causally related.
+
+09:41.300 --> 09:42.380
+Let's move to case two.
+
+09:42.760 --> 09:44.080
+Case two is fascinating.
+
+09:44.080 --> 09:44.520
+Yeah.
+
+09:44.880 --> 09:46.800
+This one looks at two fictional treatises.
+
+09:47.300 --> 09:51.640
+And what really jumps out is that both texts carry the exact same declared title.
+
+09:52.140 --> 09:55.460
+They are both titled as Treatises on the Eloi.
+
+09:55.900 --> 09:59.580
+Which, if you know H.G. Wells and the Time Machine, gives you a strong hint about the subject
+
+09:59.580 --> 09:59.820
+matter.
+
+10:00.160 --> 10:00.400
+Right.
+
+10:01.080 --> 10:06.740
+But more importantly, from an archival perspective, sharing an identical, highly specific title
+
+10:06.740 --> 10:08.500
+is a massive metadata signal.
+
+10:08.740 --> 10:09.180
+Huge.
+
+10:09.180 --> 10:13.420
+An automated cataloging system would look at those titles and almost certainly group them
+
+10:13.420 --> 10:14.640
+together as the same work.
+
+10:14.880 --> 10:19.680
+But when you actually crunch the text inside those documents, the word five-gram similarity
+
+10:19.680 --> 10:21.960
+is only 2.32 percent.
+
+10:22.320 --> 10:23.320
+And here is the kicker.
+
+10:24.040 --> 10:29.540
+The available historical evidence from the corpus indicates these were entirely independent
+
+10:29.540 --> 10:30.260
+compositions.
+
+10:30.620 --> 10:31.080
+Wait, really?
+
+10:31.480 --> 10:31.800
+Yes.
+
+10:31.960 --> 10:35.820
+They were conceived and written separately by different authors, who just happened to be
+
+10:35.820 --> 10:37.600
+writing about the same fictional society.
+
+10:37.600 --> 10:40.640
+So where does the 2.3 percent overlap come from?
+
+10:40.840 --> 10:43.340
+I mean, if they're independent, shouldn't it be exactly zero?
+
+10:44.160 --> 10:48.200
+The overlap is just the residue of them sharing a common genre vocabulary.
+
+10:48.540 --> 10:48.980
+Oh, I see.
+
+10:49.420 --> 10:53.740
+If you and I both sit down in separate rooms to write a sci-fi story about space travel,
+
+10:54.400 --> 10:59.780
+we are both going to use five-word phrases that include words like trajectory or hyperdrive
+
+10:59.780 --> 11:01.340
+or atmospheric re-entry.
+
+11:01.560 --> 11:01.820
+Right.
+
+11:01.900 --> 11:02.620
+You can't avoid it.
+
+11:02.620 --> 11:06.620
+That tiny 2.3 percent overlap isn’t proof of copying.
+
+11:06.840 --> 11:10.460
+It's just the statistical noise of sharing a language and a topic.
+
+11:10.960 --> 11:12.940
+This is where the numbers really start to make my head spin.
+
+11:13.420 --> 11:17.660
+Case one was 0 percent similarity, but they were directly related.
+
+11:17.920 --> 11:18.020
+Yep.
+
+11:18.420 --> 11:25.160
+Case two is 2.32 percent, which is mathematically higher, but they are historically unrelated,
+
+11:25.780 --> 11:26.500
+independent works.
+
+11:26.500 --> 11:30.960
+The numbers are starting to feel less like a reliable measurement and more like just
+
+11:30.960 --> 11:32.580
+a random number generator.
+
+11:33.080 --> 11:36.500
+The visual proxy is completely decoupling from the historical reality.
+
+11:37.620 --> 11:43.620
+But case three, case three is where the whole concept of algorithmic thresholds truly collapses
+
+11:43.620 --> 11:44.280
+in on itself.
+
+11:44.700 --> 11:44.980
+Okay.
+
+11:45.480 --> 11:47.080
+Case three is the watermark?
+
+11:47.400 --> 11:47.640
+Yes.
+
+11:48.600 --> 11:52.920
+Case three involves a clean original essay and a copy of that exact same essay that has
+
+11:52.920 --> 11:55.980
+been passed through a controlled deterministic watermark.
+
+11:55.980 --> 12:01.480
+The historical relation here is unequivocally a controlled representational transformation.
+
+12:02.480 --> 12:07.500
+It is a direct, mechanical copy of the essay, just with a specific pattern of formatting
+
+12:07.500 --> 12:09.000
+and spelling changes applied to it.
+
+12:09.180 --> 12:14.100
+And the algorithmic similarity score for this direct, literal copy?
+
+12:14.740 --> 12:16.460
+24.54 percent.
+
+12:17.060 --> 12:17.360
+Okay.
+
+12:17.520 --> 12:20.340
+Let's take a breath and look at these three numbers laid out on the table.
+
+12:20.540 --> 12:24.760
+We have 0, 2.32, and 24.54.
+
+12:24.760 --> 12:27.340
+Imagine you are that programmer again.
+
+12:27.820 --> 12:31.800
+You're tasked with setting the master threshold for your company's deduplication software.
+
+12:31.960 --> 12:32.260
+Okay.
+
+12:32.420 --> 12:33.120
+I'm the programmer.
+
+12:33.720 --> 12:34.580
+You need to pick a number.
+
+12:35.260 --> 12:36.720
+A horizontal line on a graph.
+
+12:37.260 --> 12:40.740
+Everything above the line is categorized as the same work.
+
+12:41.380 --> 12:43.500
+Everything below the line is different works.
+
+12:44.180 --> 12:45.180
+Where do you put the line?
+
+12:45.180 --> 12:47.160
+Well, I want to be thorough.
+
+12:47.320 --> 12:53.820
+Let's say I set the threshold really, really low at like 0.01 percent, just to make sure
+
+12:53.820 --> 12:57.400
+I catch that 0 percent AutoMap specification from case one.
+
+12:57.600 --> 13:03.380
+If you set it at 0.01 percent, your net is so wide that you accidentally scoop up the two
+
+13:03.380 --> 13:04.880
+Eloi treatises from case two.
+
+13:05.040 --> 13:05.700
+Oh, right.
+
+13:06.060 --> 13:08.120
+Because they scored 2.32 percent.
+
+13:08.120 --> 13:08.680
+Exactly.
+
+13:09.100 --> 13:14.260
+Your software will confidently declare them the same work, even though we know for a fact
+
+13:14.260 --> 13:15.560
+they are independent compositions.
+
+13:16.360 --> 13:18.860
+You have created a massive false positive.
+
+13:19.120 --> 13:19.340
+Okay.
+
+13:19.360 --> 13:19.960
+I see the problem.
+
+13:20.080 --> 13:22.240
+I want to exclude those unrelated treatises.
+
+13:22.640 --> 13:23.740
+So I adjust.
+
+13:23.860 --> 13:25.080
+I set my threshold higher.
+
+13:25.300 --> 13:26.680
+Let's put it at 5 percent.
+
+13:27.040 --> 13:29.740
+Now you've successfully filtered out the unrelated treatises.
+
+13:30.020 --> 13:30.480
+Great.
+
+13:30.480 --> 13:33.000
+But you've completely lost the AutoMap specification.
+
+13:33.740 --> 13:37.100
+You just orphaned a deeply related developmental document.
+
+13:37.380 --> 13:37.700
+Ugh.
+
+13:38.020 --> 13:38.380
+Right.
+
+13:39.140 --> 13:42.840
+And let's say you are building a plagiarism detector for a university.
+
+13:43.300 --> 13:45.680
+You only want to catch heavy, egregious copying.
+
+13:46.360 --> 13:48.440
+You set the threshold at a strict 50 percent.
+
+13:49.000 --> 13:52.680
+If I set it at 50 percent, I completely missed case three, the watermarked essay.
+
+13:52.820 --> 13:53.120
+Yes.
+
+13:53.120 --> 13:59.780
+It only scored 24.54 percent, even though it is quite literally a direct, deterministic,
+
+13:59.920 --> 14:01.900
+mechanical copy of the original text.
+
+14:02.040 --> 14:04.220
+There is no single number that works.
+
+14:04.680 --> 14:07.200
+A threshold classifier simply cannot solve this problem.
+
+14:07.920 --> 14:11.760
+The math proves that you cannot draw a line that successfully separates the pairs that are
+
+14:11.760 --> 14:13.820
+related from the pairs that are independent.
+
+14:14.160 --> 14:14.800
+It's wild.
+
+14:15.360 --> 14:19.820
+But honestly, the most mind-bending of these three cases is that third one, the watermark.
+
+14:19.940 --> 14:20.700
+It really is.
+
+14:20.700 --> 14:25.660
+Because when I hear the word watermark, I think of a faint gray logo diagonally stretched
+
+14:25.660 --> 14:27.640
+across the background of a PDF document.
+
+14:27.880 --> 14:28.600
+Like a stock photo.
+
+14:28.820 --> 14:29.140
+Exactly.
+
+14:29.400 --> 14:35.460
+Or maybe in text, someone subtly changing a single word in a 50-page report to track who
+
+14:35.460 --> 14:36.300
+leaks it to the press.
+
+14:36.420 --> 14:36.600
+Right.
+
+14:37.200 --> 14:43.480
+To understand how a text can be a direct, mechanical copy, yet only score a 24 percent similarity
+
+14:43.480 --> 14:47.820
+on a word level, we really need to zoom in on the exact characters.
+
+14:48.240 --> 14:48.900
+We absolutely do.
+
+14:48.900 --> 14:53.860
+The details of this specific watermark experiment are what expose the mathematical mechanics
+
+14:53.860 --> 14:56.480
+of why these algorithms fail so spectacularly.
+
+14:56.660 --> 14:58.100
+It pulls the curtain back on the illusion.
+
+14:58.820 --> 15:01.880
+Okay, let's lay out the exact parameters of this test.
+
+15:02.560 --> 15:06.300
+The essay used in the experiment is titled, Provenance Without Ownership.
+
+15:06.460 --> 15:06.700
+Yes.
+
+15:06.700 --> 15:12.040
+The researcher, Flyxion, took this essay and used a short computer program with a fixed
+
+15:12.040 --> 15:13.640
+seed to apply the watermark.
+
+15:14.240 --> 15:16.140
+The seed was the number 1729.
+
+15:17.020 --> 15:18.260
+I want to pause on that.
+
+15:18.360 --> 15:21.640
+What exactly does a fixed seed mean in this context?
+
+15:22.040 --> 15:25.620
+If you've ever played a video game like Minecraft, you might be familiar with world
+
+15:25.620 --> 15:26.100
+seeds.
+
+15:26.240 --> 15:26.540
+Oh, yeah.
+
+15:26.540 --> 15:31.060
+You type in a specific string of numbers, and the game generates a specific landscape
+
+15:31.060 --> 15:32.260
+with mountains and rivers.
+
+15:32.500 --> 15:36.460
+If your friend types in that exact same string of numbers on their computer, they get the
+
+15:36.460 --> 15:37.760
+exact same mountains and rivers.
+
+15:37.980 --> 15:38.160
+Right.
+
+15:38.260 --> 15:39.900
+So it looks random, but it's not.
+
+15:40.140 --> 15:40.500
+Exactly.
+
+15:41.180 --> 15:44.460
+The generation feels random, but it's actually completely deterministic.
+
+15:44.680 --> 15:48.360
+It's following a strict mathematical recipe dictated by that seed.
+
+15:48.360 --> 15:55.520
+So applying that to text, the program uses the seed 1729 to make a very precise, predictable
+
+15:55.520 --> 15:56.560
+pattern of changes.
+
+15:57.180 --> 15:57.280
+Right.
+
+15:57.640 --> 16:00.680
+It applies orthographic and typographic substitutions.
+
+16:01.240 --> 16:07.460
+It might swap a standard letter A for a visually identical Cyrillic A that has a different
+
+16:07.460 --> 16:08.700
+character code in the computer.
+
+16:09.520 --> 16:10.040
+Sneaky.
+
+16:10.440 --> 16:10.720
+Very.
+
+16:11.460 --> 16:16.320
+Or it might inject an invisible formatting command that doesn't change how the text looks to a
+
+16:16.320 --> 16:20.080
+human reader, but completely alters the underlying code.
+
+16:20.860 --> 16:24.940
+But the researcher didn't just leave those invisible codes in to trick the algorithm, right?
+
+16:25.240 --> 16:29.040
+They actually normalized the text before running the similarity score.
+
+16:29.340 --> 16:30.160
+Yes, that's crucial.
+
+16:30.480 --> 16:34.980
+Meaning they stripped away the invisible software wrapper and just looked at the raw, visible
+
+16:34.980 --> 16:35.900
+textual content.
+
+16:35.900 --> 16:40.200
+And the data from that raw text is just staggering.
+
+16:41.120 --> 16:44.120
+What's fascinating here is that it really is the fulcrum of the whole paper.
+
+16:44.900 --> 16:46.200
+I have the numbers right here.
+
+16:46.320 --> 16:53.260
+Both texts, the clean original essay and the newly watermarked copy, have exactly 30,906
+
+16:53.260 --> 16:53.760
+characters.
+
+16:54.480 --> 16:57.320
+They are identical in length, down to the final period.
+
+16:58.020 --> 17:04.940
+Out of those 30,906 characters, only 554 characters differ between the two documents.
+
+17:05.660 --> 17:09.420
+Which means they have a positional identity of 98.2%.
+
+17:09.420 --> 17:10.860
+98.2%.
+
+17:10.860 --> 17:15.700
+If you printed them out on actual paper and handed them to a room full of editors, they
+
+17:15.700 --> 17:17.300
+would look like identical twins.
+
+17:17.300 --> 17:17.920
+They would.
+
+17:17.920 --> 17:23.240
+The perturbation rate, which is the actual amount of the text that was changed, is a microscopic
+
+17:23.240 --> 17:24.860
+1.79%.
+
+17:24.860 --> 17:27.620
+And this is where we hit the wall of intuition.
+
+17:27.620 --> 17:28.460
+Seriously.
+
+17:28.460 --> 17:37.400
+How does a text that is nearly 99% identical on a character level plummet to a 24.54% similarity
+
+17:37.400 --> 17:39.660
+score on a word 5 gram level?
+
+17:40.120 --> 17:47.220
+How does a 1.7% structural change cause a 75% collapse in algorithmic recognition?
+
+17:47.220 --> 17:51.820
+How does a tiny, barely noticeable tweak destroy the entire system?
+
+17:52.480 --> 17:56.680
+To understand the destruction, we have to talk about how these algorithms actually read.
+
+17:57.080 --> 17:57.320
+Okay.
+
+17:57.640 --> 17:58.920
+They don't read the way you and I read.
+
+17:59.260 --> 18:01.840
+They don't process narrative or meaning or context.
+
+18:02.300 --> 18:04.760
+They use a technique called shingling.
+
+18:05.160 --> 18:05.700
+Shingling.
+
+18:06.020 --> 18:06.240
+Yes.
+
+18:06.540 --> 18:10.380
+And to compare those shingles, they use a mathematical formula called the Jaccard
+
+18:10.380 --> 18:10.860
+Index.
+
+18:11.460 --> 18:14.800
+This isn't just some obscure academic tool, by the way.
+
+18:14.800 --> 18:19.680
+So, algorithms like Broder’s, which are the industry standard for detecting near-duplicate
+
+18:19.680 --> 18:23.780
+documents across the entire web, rely heavily on this exact math.
+
+18:24.400 --> 18:25.540
+Okay, let's take our time here.
+
+18:25.960 --> 18:26.440
+Shingling.
+
+18:27.100 --> 18:29.680
+Let's break that down for you listening because it's so important.
+
+18:29.980 --> 18:32.960
+A shingle is just a contiguous sequence of units from a document.
+
+18:33.560 --> 18:38.240
+You can have character shingles, where the units are individual letters and spaces, or
+
+18:38.240 --> 18:39.620
+you can have word shingles.
+
+18:40.360 --> 18:40.640
+Right.
+
+18:40.640 --> 18:45.360
+The order of the shingle simply refers to how many units long it is.
+
+18:45.760 --> 18:49.540
+So, a character 3 gram is a shingle made of three letters.
+
+18:50.420 --> 18:53.560
+A word 5 gram is a shingle made of five words.
+
+18:54.320 --> 19:01.260
+So, if my sentence is, the quick brown fox jumps, my word 5 gram is just that exact phrase.
+
+19:01.420 --> 19:01.880
+Precisely.
+
+19:01.880 --> 19:08.760
+To compare two documents, the algorithm takes document A and slices it into every single
+
+19:08.760 --> 19:10.300
+possible overlapping shingle.
+
+19:10.740 --> 19:16.180
+It slides a window across the text one unit at a time, generating a massive list of chunks.
+
+19:17.000 --> 19:19.620
+Then it takes document B and does the exact same thing.
+
+19:19.960 --> 19:22.440
+Now we have two massive buckets of shingles.
+
+19:22.580 --> 19:24.960
+How does the Jaccard Index actually compare them?
+
+19:24.960 --> 19:29.880
+The Jaccard Index is fundamentally just a ratio, a fraction.
+
+19:30.440 --> 19:35.480
+On the top of the fraction, the numerator, you have the intersection, the number of exact
+
+19:35.480 --> 19:37.540
+shingles that are shared between both buckets.
+
+19:37.980 --> 19:38.900
+The matches.
+
+19:39.240 --> 19:39.500
+Right.
+
+19:40.000 --> 19:45.300
+On the bottom of the fraction, the denominator, you have the union, the total number of unique
+
+19:45.300 --> 19:47.320
+shingles across both buckets combined.
+
+19:48.300 --> 19:49.680
+Intersection divided by union.
+
+19:49.880 --> 19:50.100
+Okay.
+
+19:50.180 --> 19:53.660
+I want to use a physical analogy here because I need to see this in my head.
+
+19:53.760 --> 19:54.180
+Go for it.
+
+19:54.960 --> 19:56.740
+Let's think of the text as a brick wall.
+
+19:57.220 --> 20:01.160
+When a mason builds a brick wall, they don't just stack the bricks in straight vertical columns.
+
+20:01.520 --> 20:02.340
+No, they'd fall over.
+
+20:02.640 --> 20:02.880
+Right.
+
+20:03.060 --> 20:03.960
+They overlap them.
+
+20:04.080 --> 20:06.860
+The middle of one brick rests on the seam of the two bricks below it.
+
+20:06.920 --> 20:08.360
+It creates structural integrity.
+
+20:08.720 --> 20:10.920
+That is exactly how shingling works.
+
+20:11.620 --> 20:14.360
+The algorithm isn't looking at individual isolated bricks.
+
+20:14.980 --> 20:19.440
+It's looking at overlapping structural sections of, say, five bricks at a time.
+
+20:19.440 --> 20:24.400
+So if I go in with a chisel and a hammer and I knock out just one single brick in the middle
+
+20:24.400 --> 20:28.680
+of that wall and replace it with a slightly different colored brick, I haven't just changed
+
+20:28.680 --> 20:29.420
+that one brick.
+
+20:29.680 --> 20:30.360
+No, you haven't.
+
+20:30.600 --> 20:35.020
+Because of the overlap, I have structurally destabilized every single section of the wall
+
+20:35.020 --> 20:36.220
+that relied on that brick.
+
+20:36.220 --> 20:38.300
+That is a brilliant visualization.
+
+20:38.780 --> 20:39.120
+Mm-hmm.
+
+20:39.120 --> 20:43.860
+If your software is looking at chunks of five words and you change the third word in a
+
+20:43.860 --> 20:47.080
+sentence, you haven't just altered one discrete chunk of data.
+
+20:47.280 --> 20:47.500
+Right.
+
+20:47.880 --> 20:51.700
+You've altered the chunk that ends with that word, the chunk that starts with that word,
+
+20:51.800 --> 20:55.160
+and the three chunks in the middle where that word serves as a structural bridge.
+
+20:55.840 --> 20:58.480
+A single point of perturbation doesn't stay contained.
+
+20:58.840 --> 20:59.820
+It radiates outward.
+
+21:00.260 --> 21:06.240
+And because it radiates, a tiny 1.7% change to the individual bricks causes a massive section
+
+21:06.240 --> 21:08.940
+of the overlapping structures to register as broken.
+
+21:09.440 --> 21:13.460
+And the formal mathematics behind this radiation of destruction is what Flyxion outlines
+
+21:13.460 --> 21:15.320
+as perturbation amplification.
+
+21:16.300 --> 21:17.780
+Perturbation amplification.
+
+21:17.920 --> 21:19.440
+It sounds like a sci-fi weapon.
+
+21:19.780 --> 21:21.240
+The math of destruction.
+
+21:21.760 --> 21:24.080
+It acts like one on similarity scores, honestly.
+
+21:24.620 --> 21:27.340
+The paper defines something called the amplification coefficient.
+
+21:27.920 --> 21:32.580
+We can call it A_n, where the little n stands for the order or the size of the shingle.
+
+21:32.800 --> 21:33.100
+Okay.
+
+21:33.100 --> 21:39.920
+This coefficient measures exactly how many units of observed dissimilarity are produced
+
+21:39.920 --> 21:41.800
+by a single unit of perturbation.
+
+21:42.020 --> 21:44.500
+It tells you the blast radius of the single typo.
+
+21:44.780 --> 21:49.920
+Let's look at the blast radius on the paper's data table because the scale collapse is just
+
+21:49.920 --> 21:50.800
+breathtaking.
+
+21:51.180 --> 21:51.760
+It really is.
+
+21:51.900 --> 21:53.700
+I'm looking at table two from the source.
+
+21:54.260 --> 21:59.240
+The positional character identity of the watermarked text is 98.2%.
+
+21:59.240 --> 22:02.800
+The perturbation is just 1.8%.
+
+22:02.800 --> 22:05.960
+So at a base level, the texts are nearly identical.
+
+22:06.060 --> 22:11.380
+But watch what happens to the similarity score as the algorithm looks at larger and larger
+
+22:11.380 --> 22:11.880
+shingles.
+
+22:11.880 --> 22:18.100
+If the algorithm is set to look at character 3 grams, chunks of just three letters, the similarity
+
+22:18.100 --> 22:20.800
+drops to 76.9%.
+
+22:20.800 --> 22:27.740
+Already a 1.8% change to the text has caused a 23% drop in algorithmic similarity.
+
+22:28.280 --> 22:29.760
+The blast radius is expanding.
+
+22:29.760 --> 22:37.660
+Then if it looks at character 10 grams, chunks of 10 letters, the similarity plunges to 69.1%.
+
+22:37.660 --> 22:43.340
+And if the algorithm is set to look for larger contextual chunks, say character 40 grams,
+
+22:43.700 --> 22:49.100
+chunks of 40 letters, which is maybe a short sentence, the similarity completely collapses
+
+22:49.100 --> 22:50.880
+down to 16.4%.
+
+22:50.880 --> 22:53.800
+That is perturbation amplification in full effect.
+
+22:54.300 --> 23:00.180
+At 40 character shingles, the amplification coefficient is 46.6.
+
+23:00.600 --> 23:01.440
+Wait, what does that mean?
+
+23:01.440 --> 23:09.160
+That means that every single individual character you change effectively destroys over 46 structural
+
+23:09.160 --> 23:09.720
+shingles.
+
+23:10.060 --> 23:11.360
+That is insane.
+
+23:12.020 --> 23:16.340
+Well, let's unpack Proposition 1 from the text, because Flyxion actually maps out the
+
+23:16.340 --> 23:18.320
+exact math for this blast radius.
+
+23:18.480 --> 23:18.720
+Yes.
+
+23:18.720 --> 23:24.500
+The paper states that in a sparse regime, meaning the changes or typos are spread out and relatively
+
+23:24.500 --> 23:28.680
+infrequent, the amplification grows as twice the shingle order.
+
+23:29.220 --> 23:30.600
+Mathematically, it's 2n.
+
+23:30.600 --> 23:32.700
+This is a crucial mechanic to understand.
+
+23:33.540 --> 23:34.220
+Why twice?
+
+23:34.640 --> 23:35.600
+Why 2n?
+
+23:36.260 --> 23:39.520
+It goes back to that Jaccard index fraction we talked about earlier.
+
+23:39.860 --> 23:41.360
+The intersection divided by the union?
+
+23:41.560 --> 23:41.920
+Exactly.
+
+23:42.520 --> 23:47.500
+When you change one character, you might instinctively think you are only destroying the shingles that
+
+23:47.500 --> 23:48.620
+contain that character.
+
+23:48.900 --> 23:53.680
+But mathematically, two distinct things are happening to that ratio simultaneously.
+
+23:54.120 --> 23:55.100
+Okay, walk me through it.
+
+23:55.500 --> 23:59.620
+First, you remove a valid shingle from the intersection, the numerator on top.
+
+23:59.620 --> 24:02.280
+Because that sequence of letters has been altered.
+
+24:02.780 --> 24:04.420
+It no longer matches the original document.
+
+24:04.860 --> 24:07.100
+It gets subtracted from the top of the fraction.
+
+24:07.840 --> 24:08.940
+That makes perfect sense.
+
+24:09.180 --> 24:10.480
+It's a penalty for a mismatch.
+
+24:10.640 --> 24:16.180
+But second, and this is the part that blindsides people, by changing that letter, you haven't
+
+24:16.180 --> 24:17.500
+just created a blank space.
+
+24:18.060 --> 24:22.980
+You have simultaneously created a brand new mutated shingle that literally did not exist
+
+24:22.980 --> 24:23.420
+before.
+
+24:23.560 --> 24:23.700
+Oh.
+
+24:24.260 --> 24:28.560
+And this new fake shingle gets added to the union, the denominator on the bottom.
+
+24:28.920 --> 24:33.320
+The total pool of unique shingles across both texts just got bigger.
+
+24:33.520 --> 24:33.960
+Oh, wow.
+
+24:34.040 --> 24:34.420
+Okay, wait.
+
+24:34.560 --> 24:35.880
+I need to visualize this again.
+
+24:36.020 --> 24:36.240
+Go ahead.
+
+24:36.240 --> 24:37.400
+Let's say I have a document.
+
+24:37.880 --> 24:40.200
+I change exactly one word in a sentence.
+
+24:40.840 --> 24:44.700
+And my university's plagiarism detector is set to look at five word chunks.
+
+24:45.020 --> 24:47.360
+You're saying, I haven't just changed one chunk.
+
+24:47.580 --> 24:47.740
+Nope.
+
+24:47.840 --> 24:50.320
+I've destroyed five of the original matching chunks.
+
+24:50.520 --> 24:56.220
+And I've magically generated five brand new fake chunks that the algorithm now has to count
+
+24:56.220 --> 24:57.780
+as part of the total length of the document.
+
+24:58.080 --> 24:59.640
+That is exactly what happens.
+
+25:00.040 --> 25:02.660
+You've destroyed five and you've created five.
+
+25:02.660 --> 25:06.340
+The dissimilarity is amplified by twice the shingle order.
+
+25:06.680 --> 25:08.060
+Two times five is ten.
+
+25:08.460 --> 25:09.640
+That's a massive shift.
+
+25:10.200 --> 25:16.160
+One single changed word has shifted the mathematical balance of the algorithm by a weight of ten.
+
+25:16.640 --> 25:21.020
+You are penalizing the top of the fraction and you are artificially bloating the bottom
+
+25:21.020 --> 25:21.540
+of the fraction.
+
+25:22.060 --> 25:22.380
+Wow.
+
+25:22.380 --> 25:26.000
+This factor of two is why the similarity collapses so aggressively.
+
+25:26.560 --> 25:28.080
+It's not just that you broke a match.
+
+25:28.080 --> 25:33.080
+It's that you introduced noise that the algorithm blindly assumes is original content.
+
+25:33.460 --> 25:38.860
+That is incredibly elegant math, but it is completely terrifying if you are a scholar
+
+25:38.860 --> 25:42.440
+or a database manager relying on these algorithms to be accurate.
+
+25:42.780 --> 25:48.980
+And it gets even more complicated because this 2n mathematical model assumes that the changes
+
+25:48.980 --> 25:50.720
+are in a sparse regime.
+
+25:51.300 --> 25:53.260
+It assumes the distinctness of the shingles.
+
+25:54.320 --> 25:57.640
+But Flyxion asks a phenomenal follow-up question.
+
+25:57.640 --> 25:58.140
+Which is?
+
+25:58.580 --> 26:04.040
+What happens if those changes, those typos or substitutions, happen randomly throughout
+
+26:04.040 --> 26:08.580
+the text versus happening deliberately at perfectly even intervals?
+
+26:09.320 --> 26:14.400
+And this brings us to random chaos versus deliberate evenness, the geometry of substitution.
+
+26:15.220 --> 26:17.580
+This part of the paper completely upended my intuition.
+
+26:17.920 --> 26:19.480
+It is deeply counterintuitive.
+
+26:19.760 --> 26:20.020
+Totally.
+
+26:20.140 --> 26:25.320
+Because if you asked me on the street, I would assume that random chaotic errors like a sloppy
+
+26:25.320 --> 26:31.320
+typist just smashing keys unpredictably would destroy a document's similarity far more than
+
+26:31.320 --> 26:34.780
+a highly controlled, predictable, mathematical watermark.
+
+26:35.100 --> 26:36.040
+It feels like it should.
+
+26:36.400 --> 26:36.600
+Right.
+
+26:36.940 --> 26:38.160
+Chaos should equal destruction.
+
+26:38.720 --> 26:43.700
+But the data shows that the algorithm is actually vastly more blinded by order than by
+
+26:43.700 --> 26:44.080
+chaos.
+
+26:44.560 --> 26:46.140
+Here's where it gets really interesting.
+
+26:46.140 --> 26:50.260
+Let's look at the two theoretical models Flyxion contrasts to prove this.
+
+26:50.580 --> 26:53.140
+First, we have the independent placement model.
+
+26:53.560 --> 26:55.160
+This represents random chaos.
+
+26:55.720 --> 26:56.280
+Okay.
+
+26:56.560 --> 27:01.140
+Imagine going through a document and rolling a many-sided die for every single character.
+
+27:01.640 --> 27:03.620
+If you roll a one, you make a typo.
+
+27:04.280 --> 27:07.120
+The substitutions are scattered completely randomly across the text.
+
+27:07.400 --> 27:07.740
+Okay.
+
+27:08.080 --> 27:09.460
+A random spray of typos.
+
+27:09.460 --> 27:12.140
+Second, we have the mean spacing model.
+
+27:12.800 --> 27:15.780
+This represents the deterministic watermark from our case study.
+
+27:16.560 --> 27:20.760
+The program SEED 1729 didn't scatter its substitutions randomly.
+
+27:21.020 --> 27:21.240
+No.
+
+27:21.360 --> 27:23.440
+It spaced them out with mathematical precision.
+
+27:24.080 --> 27:28.360
+On average, it made one substitution exactly every 55.79 characters.
+
+27:28.840 --> 27:30.340
+It is highly orderly.
+
+27:30.700 --> 27:35.600
+And the math shows that the orderly, evenly spaced changes are vastly more destructive to the
+
+27:35.600 --> 27:35.940
+algorithm.
+
+27:36.260 --> 27:36.640
+Yes.
+
+27:36.640 --> 27:42.040
+The paper explains this using a mathematical concept called Jensen's inequality, which
+
+27:42.040 --> 27:43.940
+deals with the convexity of functions.
+
+27:45.160 --> 27:45.180
+Okay.
+
+27:45.220 --> 27:46.040
+That sounds intense.
+
+27:46.400 --> 27:49.300
+But we don't need to get bogged down in geometric proofs.
+
+27:49.420 --> 27:52.100
+We can understand it purely by looking at human behavior.
+
+27:52.900 --> 27:55.520
+Think about how randomness actually behaves in the real world.
+
+27:56.280 --> 27:58.800
+Randomness does not mean evenly spread out.
+
+27:59.180 --> 28:00.520
+Randomness means clumping.
+
+28:01.180 --> 28:01.700
+Right.
+
+28:01.960 --> 28:06.520
+Like if you drop a handful of marbles on the floor, they don't land in a perfect grid.
+
+28:06.640 --> 28:09.120
+Some clump together, some roll far away.
+
+28:09.620 --> 28:10.000
+Exactly.
+
+28:10.320 --> 28:12.800
+When typos happen randomly, they tend to cluster.
+
+28:13.600 --> 28:16.340
+You might get three typos in a single frantic sentence.
+
+28:17.000 --> 28:20.700
+Then the author slows down, and there are no typos for the next three paragraphs.
+
+28:21.120 --> 28:21.760
+I see.
+
+28:22.020 --> 28:27.420
+Because the random errors clump together in tight spaces, they leave behind long, untouched
+
+28:27.420 --> 28:29.520
+runs of pure original text.
+
+28:30.240 --> 28:35.160
+And inside those long, pristine runs of text, large shingles, like those 40-character chunks,
+
+28:35.260 --> 28:36.720
+can survive perfectly intact.
+
+28:37.020 --> 28:37.320
+Yes.
+
+28:37.680 --> 28:43.120
+The algorithm scans those untouched paragraphs, finds dozens of surviving 40-character shingles,
+
+28:43.200 --> 28:44.920
+and says, aha, I found a match.
+
+28:45.580 --> 28:48.640
+The clumping of the chaos actually saves the algorithm.
+
+28:48.640 --> 28:51.960
+But the deterministic watermark doesn't clump.
+
+28:52.480 --> 28:53.000
+No.
+
+28:53.500 --> 28:55.080
+The watermark is completely ruthless.
+
+28:55.780 --> 28:59.500
+It places a substitution roughly every 55 characters, without fail.
+
+29:00.040 --> 29:04.460
+It systematically chops every single long run of text into pieces.
+
+29:05.100 --> 29:08.340
+There are no safe havens left for large shingles to hide in.
+
+29:08.340 --> 29:10.540
+I'm trying to think of a good analogy for this.
+
+29:10.600 --> 29:16.120
+It's almost like law enforcement trying to catch a criminal using pattern recognition.
+
+29:16.500 --> 29:16.740
+Okay.
+
+29:16.740 --> 29:22.800
+If you have a string of random, chaotic, unconnected burglaries all over a city, they clump together
+
+29:22.800 --> 29:25.720
+in certain neighborhoods, but the police can still find safe zones.
+
+29:26.660 --> 29:33.020
+But if you have a methodical serial killer who strikes exactly every 50 miles, perfectly
+
+29:33.020 --> 29:36.980
+spaced out across a highway, they systematically fracture the entire map.
+
+29:36.980 --> 29:38.540
+There are no safe zones.
+
+29:39.240 --> 29:43.580
+The sheer evenness of the strikes completely blinds the predictive algorithm.
+
+29:44.340 --> 29:45.640
+The metronome of destruction.
+
+29:46.080 --> 29:46.400
+Yes.
+
+29:47.020 --> 29:51.640
+It operates with a cold mechanical evenness that algorithms simply cannot parse.
+
+29:52.200 --> 29:56.520
+Let me read the speculation and extrapolation from table four in the text, because seeing
+
+29:56.520 --> 29:58.340
+the numbers side by side really drives this home.
+
+29:58.540 --> 29:58.940
+Go for it.
+
+29:59.420 --> 30:06.840
+At 40-character shingles, if you apply 554 randomly placed typos, the independent placement
+
+30:06.840 --> 30:09.680
+model shows that 32% of the shingles still survive.
+
+30:10.380 --> 30:16.340
+But the deterministic watermark making the exact same number of edits was roughly twice
+
+30:16.340 --> 30:17.200
+as destructive.
+
+30:17.480 --> 30:19.940
+Only 16.4% survived.
+
+30:20.480 --> 30:22.880
+The exact same amount of ink was changed on the page.
+
+30:23.220 --> 30:25.480
+The exact same amount of effort was expended.
+
+30:25.480 --> 30:31.120
+But how you spaced your edits completely dictated how much you fooled the algorithm.
+
+30:31.840 --> 30:34.620
+An algorithm is fundamentally blinded by evenness.
+
+30:35.300 --> 30:42.660
+But wait, if algorithms can be so easily blinded by a simple, evenly spaced 1.7% change, what
+
+30:42.660 --> 30:47.280
+does this mean for our ability to actually prove any historical relationship between digital
+
+30:47.280 --> 30:47.840
+documents?
+
+30:48.280 --> 30:49.380
+It's a profound problem.
+
+30:49.380 --> 30:54.340
+If I am an archivist, and I'm staring at my screen, and the software gives me a similarity
+
+30:54.340 --> 31:01.180
+score of 16%, how do I know if I'm looking at a heavily rewritten early draft, or a nearly
+
+31:01.180 --> 31:06.080
+identical final text that just has a subtle, evenly spaced watermark applied to it?
+
+31:06.520 --> 31:08.580
+The short answer is, you don't.
+
+31:08.900 --> 31:10.420
+And more importantly, you can't.
+
+31:11.000 --> 31:13.300
+That is the inescapable conclusion of this paper.
+
+31:13.860 --> 31:17.460
+And it leads us to the inverse problem, and the fundamental limits of inference.
+
+31:17.460 --> 31:19.360
+The inverse problem.
+
+31:19.780 --> 31:20.700
+I like that phrasing.
+
+31:21.420 --> 31:26.160
+Meaning you cannot work backward from the final score to figure out what actually happened
+
+31:26.160 --> 31:26.860
+to the document.
+
+31:27.360 --> 31:27.760
+Precisely.
+
+31:27.920 --> 31:32.500
+Flyxion outlines Propositions 4 and 5 to mathematically prove the limits of this inference.
+
+31:33.260 --> 31:37.580
+No matter how advanced your algorithm is, you simply cannot reverse-engineer a document's
+
+31:37.580 --> 31:40.300
+historical creation from its final similarity score.
+
+31:40.700 --> 31:44.960
+Let's break down Proposition 4, the idea of equal scores for different relations.
+
+31:44.960 --> 31:50.400
+This proposition proves, mathematically, that the historical relation between two texts
+
+31:50.400 --> 31:52.980
+is not constant on the observation map.
+
+31:53.640 --> 31:54.480
+Okay, what does that look like?
+
+31:54.700 --> 31:55.640
+Let's do a thought experiment.
+
+31:56.160 --> 31:58.640
+Let's take a similarity score of absolute zero.
+
+31:59.220 --> 32:04.140
+Based on what we've discussed so far, what historical realities could a score of zero represent?
+
+32:04.860 --> 32:09.500
+Well, it could mean the two texts were completely independently written, like the two fictional
+
+32:09.500 --> 32:10.700
+treatises on the Eloi.
+
+32:10.700 --> 32:14.200
+Or just grabbing two completely random books off a shelf in a library.
+
+32:14.500 --> 32:14.580
+Right.
+
+32:15.680 --> 32:21.820
+But it could also mean that one text is a direct, painstaking translation of the other into a
+
+32:21.820 --> 32:22.360
+new language.
+
+32:22.560 --> 32:22.800
+Yes.
+
+32:23.240 --> 32:28.140
+If I take a manuscript in English and translate it perfectly into French, the word five gram
+
+32:28.140 --> 32:32.480
+similarity is going to drop to absolute zero because the vocabularies are completely
+
+32:32.480 --> 32:32.960
+disjointed.
+
+32:33.320 --> 32:33.700
+Exactly.
+
+32:33.700 --> 32:35.700
+Think about the profound difference there.
+
+32:36.460 --> 32:40.880
+The historical relation of the first pair is independent, random composition.
+
+32:41.720 --> 32:45.380
+The historical relation of the second pair is direct, highly correlated translation.
+
+32:45.740 --> 32:46.220
+Night and day.
+
+32:46.720 --> 32:49.160
+They represent vastly different historical realities.
+
+32:49.840 --> 32:52.540
+One is unrelated, one is intimately connected.
+
+32:53.480 --> 32:58.180
+But the observable algorithmic score for both pairs is exactly the same, zero.
+
+32:58.820 --> 33:02.720
+Therefore, the score tells you absolutely nothing about the actual relationship.
+
+33:02.720 --> 33:07.000
+It's like, imagine two identical cakes sitting on a kitchen table.
+
+33:07.100 --> 33:07.320
+Okay.
+
+33:07.660 --> 33:08.040
+I'm with you.
+
+33:08.200 --> 33:10.660
+Same white frosting, same size, same smell.
+
+33:11.480 --> 33:17.320
+One of those cakes was made painstakingly over four hours by a baker who copied a centuries
+
+33:17.320 --> 33:19.640
+old family recipe step by step.
+
+33:19.880 --> 33:20.180
+Right.
+
+33:20.580 --> 33:25.340
+The other cake was bought at a grocery store for $10 and pulled out of a cardboard box five
+
+33:25.340 --> 33:25.780
+minutes ago.
+
+33:25.780 --> 33:30.060
+That is a perfect, tangible analogy for Proposition 5.
+
+33:30.260 --> 33:30.460
+Right.
+
+33:30.980 --> 33:34.900
+Because just looking at the final cakes on the table, what the paper calls the terminal
+
+33:34.900 --> 33:39.200
+artifact, tells you absolutely nothing about the process of how they got there.
+
+33:39.660 --> 33:41.460
+You can analyze the frosting all you want.
+
+33:41.840 --> 33:43.780
+Frosting doesn't remember the bakery.
+
+33:43.780 --> 33:46.400
+Proposition 5 argues exactly that.
+
+33:46.660 --> 33:49.560
+Terminal artifacts do not determine their histories.
+
+33:50.280 --> 33:51.720
+And Flyxion takes this a step further.
+
+33:52.420 --> 33:57.660
+Even if you don't compress the documents into a flawed similarity score, even if you retain
+
+33:57.660 --> 34:02.980
+the complete perfect text of both files with zero loss of information, you still cannot
+
+34:02.980 --> 34:06.420
+identify the historical relation just by looking at them.
+
+34:06.960 --> 34:08.620
+Let's ground that in a digital example.
+
+34:08.780 --> 34:12.020
+Give me the document version of the identical cakes.
+
+34:12.020 --> 34:15.400
+Okay, let's say you have two entirely identical digital files.
+
+34:15.800 --> 34:16.900
+They match byte for byte.
+
+34:17.940 --> 34:21.760
+Relation A, one file is a direct mechanical copy of the other.
+
+34:22.440 --> 34:26.200
+I wrote a report, I emailed it to you, and you saved it to your desktop.
+
+34:26.480 --> 34:27.240
+Simple enough.
+
+34:27.640 --> 34:32.460
+Relation B, they were independently generated by two different people on two different computers
+
+34:32.460 --> 34:37.960
+who just happened to run the same software with the same input seed or typed from the
+
+34:37.960 --> 34:41.140
+same incredibly strict structural specification.
+
+34:41.140 --> 34:43.860
+So in timeline A, it's a direct copy.
+
+34:44.060 --> 34:47.300
+In timeline B, it's an independent parallel discovery.
+
+34:47.700 --> 34:47.940
+Yes.
+
+34:48.580 --> 34:53.520
+But the files themselves, the terminal artifacts, are 100% identical in both timelines.
+
+34:54.020 --> 34:58.260
+You cannot open the file, look at the text, and know which timeline you are living in.
+
+34:58.860 --> 35:01.620
+The artifact has lost the information of its own creation.
+
+35:01.620 --> 35:04.900
+Okay, this feels like we are hitting an epistemological brick wall.
+
+35:05.340 --> 35:05.940
+It really does.
+
+35:06.420 --> 35:11.800
+If looking at the final documents is useless, and running similarity algorithms is fundamentally
+
+35:11.800 --> 35:17.540
+mathematically flawed, how do archives and scholars and computer scientists actually fix
+
+35:17.540 --> 35:17.840
+this?
+
+35:17.900 --> 35:22.060
+Are we just doomed to never know the truth about any piece of digital information?
+
+35:22.060 --> 35:23.100
+We aren't doomed.
+
+35:23.680 --> 35:27.500
+But it requires a complete paradigm shift in how we handle data and evidence.
+
+35:27.980 --> 35:31.860
+We have to separate the concept of discovery from the concept of proof.
+
+35:32.100 --> 35:32.400
+Okay.
+
+35:32.660 --> 35:37.720
+We have to stop treating algorithms as judges and start treating them as metal detectors.
+
+35:38.240 --> 35:40.520
+And that brings us to the solution proposed by the paper.
+
+35:41.200 --> 35:42.960
+Provenance is the ultimate evidence.
+
+35:43.220 --> 35:45.300
+Let's walk through this new archival practice.
+
+35:45.460 --> 35:47.920
+What does Flyxion propose we actually do?
+
+35:47.920 --> 35:52.540
+The paper proposes separating the archival workflow into three distinct activities that
+
+35:52.540 --> 35:56.700
+are currently and very dangerously conflated by most software systems today.
+
+35:57.080 --> 35:57.820
+Activity 1.
+
+35:58.140 --> 36:00.020
+Activity 1 is candidate discovery.
+
+36:00.900 --> 36:05.560
+This is the only place where you are allowed to use those cheap, fast similarity algorithms.
+
+36:06.260 --> 36:09.980
+You run the Jaccard Index just to flag things across massive databases.
+
+36:10.760 --> 36:14.140
+You say, hey, these two documents have a 24% similarity.
+
+36:14.720 --> 36:15.880
+Maybe we should look closer.
+
+36:15.880 --> 36:16.280
+Right.
+
+36:16.440 --> 36:19.580
+So the algorithm is just a metal detector sweeping the beach.
+
+36:19.740 --> 36:23.860
+It beeps, but it doesn't tell you if you found a gold coin or a rusty tin can.
+
+36:24.220 --> 36:24.540
+Precisely.
+
+36:24.880 --> 36:28.260
+The beep merely authorizes Activity 2, adjudication.
+
+36:28.980 --> 36:30.360
+This is the critical shift.
+
+36:30.880 --> 36:33.820
+During adjudication, you stop looking at the final text entirely.
+
+36:34.580 --> 36:35.340
+Wait, entirely?
+
+36:35.620 --> 36:35.840
+Yes.
+
+36:36.500 --> 36:38.660
+Instead, you examine the actual production history.
+
+36:39.120 --> 36:42.440
+You look for the evidence of how the artifacts were produced.
+
+36:43.200 --> 36:44.520
+And Activity 3 is correction.
+
+36:44.920 --> 36:45.180
+Yes.
+
+36:45.180 --> 36:50.200
+Once you have adjudicated the history, you update the catalog based on that causal truth.
+
+36:50.840 --> 36:56.940
+And you usually do this in separate overlays without destroying the original records, preserving the full epistemic journey.
+
+36:57.580 --> 37:02.240
+Let's connect this back to our watermark experiment because this is a really profound realization.
+
+37:02.520 --> 37:03.040
+Yeah, let's do that.
+
+37:03.040 --> 37:15.440
+The paper points out that the fixed seed, that number 1729 that ran the watermark program, is an infinitely better witness to the relationship between those two documents than any algorithm could ever be.
+
+37:15.440 --> 37:16.240
+Why?
+
+37:16.240 --> 37:21.200
+Because the program seed is the literal cause of the resemblance.
+
+37:21.200 --> 37:26.120
+If we connect this to the bigger picture, that is the philosophical core of the entire paper.
+
+37:26.620 --> 37:29.500
+We need to measure the cause, not the symptom.
+
+37:30.000 --> 37:31.300
+The text is just a symptom.
+
+37:31.760 --> 37:32.080
+Exactly.
+
+37:32.500 --> 37:36.740
+The terminal artifact, the final text, is just a symptom of a process.
+
+37:36.740 --> 37:46.520
+If you want to prove a document's identity, you need version control histories, you need software build logs, you need translation records, you need editorial correspondence.
+
+37:47.220 --> 37:49.140
+You need to preserve the causal chain.
+
+37:49.140 --> 38:00.360
+I want to look at table five from the text because Flyxion extrapolates this failure of the observable proxy to other domains beyond just document similarity, and it is so revealing.
+
+38:00.620 --> 38:01.080
+It really is.
+
+38:01.320 --> 38:07.320
+We constantly try to judge latent historical properties by looking at terminal artifacts, and we get it wrong everywhere.
+
+38:07.880 --> 38:11.460
+Walk us through a few of those domains because the pattern is ubiquitous.
+
+38:11.780 --> 38:13.720
+Okay, domain one, authorship.
+
+38:13.940 --> 38:15.500
+This is a big one for historians.
+
+38:15.500 --> 38:21.140
+The latent historical property we actually want to know is who physically produced this text.
+
+38:21.660 --> 38:25.800
+But the observable proxy we rely on is stylistic resemblance.
+
+38:25.980 --> 38:33.480
+We look at the vocabulary and the sentence structure and say, well, it uses iambic pentameter and sounds like Shakespeare, so Shakespeare must have written it.
+
+38:34.040 --> 38:43.820
+But as we've seen, deliberate imitation or stylistic homage can produce a perfect stylistic resemblance without any actual production by the original author.
+
+38:44.200 --> 38:44.660
+Exactly.
+
+38:44.660 --> 38:47.460
+The proxy can be effortlessly counterfeited.
+
+38:48.020 --> 38:50.100
+Domain two, software participation.
+
+38:50.660 --> 38:55.140
+If you manage a team of coders, the property you want to measure is substantive activity.
+
+38:55.360 --> 38:58.220
+Who is actually doing the hard work of solving problems?
+
+38:58.360 --> 38:58.460
+Yeah.
+
+38:58.700 --> 39:02.860
+But the observable proxy managers use is the contribution history on platforms like GitHub.
+
+39:03.360 --> 39:04.400
+They look at the commit logs.
+
+39:04.820 --> 39:06.040
+Who pushed the most code today?
+
+39:06.040 --> 39:12.440
+But anyone can automate a script to make a thousand trivial one-line formatting commits a day just to look busy.
+
+39:12.760 --> 39:13.720
+The proxy fails.
+
+39:14.280 --> 39:19.420
+Or look at domain three, intellectual effort, which is incredibly relevant right now.
+
+39:19.520 --> 39:20.100
+Oh, absolutely.
+
+39:20.100 --> 39:27.380
+The historical property we want to reward in schools and universities is the actual expenditure of cognitive effort.
+
+39:27.380 --> 39:30.820
+The late night's reading, the research, the critical thinking.
+
+39:30.820 --> 39:36.560
+But the observable proxy we use to grade that effort is the finished output, the 10-page essay.
+
+39:36.560 --> 39:48.880
+And in an era where you can give a prompt to a large-language model and generate a perfectly formatted 10-page essay in five seconds, the finished output no longer guarantees the expenditure of effort.
+
+39:48.880 --> 39:52.240
+The artifact has been completely divorced from the labor.
+
+39:52.760 --> 39:55.180
+Which brings us to the ultimate warning of the paper.
+
+39:55.720 --> 40:03.800
+Any feature of a final artifact that can be produced cheaply without the actual activity it is meant to evidence cannot be used to certify that activity.
+
+40:04.220 --> 40:06.540
+That is a terrifying thought for archivists.
+
+40:06.540 --> 40:24.100
+If a final artifact can be counterfeited so easily, if I can generate an essay with zero effort, or run a mathematical watermark to make a direct copy look 75% different to a computer, does keeping a record of just the final artifacts expose our archives to total failure?
+
+40:24.640 --> 40:25.620
+It absolutely does.
+
+40:26.420 --> 40:32.340
+An archive that retains only final artifacts is defenseless against this kind of epistemic collapse.
+
+40:32.340 --> 40:39.740
+You must preserve the provenance, the messy, complex record of the process, right alongside the artifact.
+
+40:40.440 --> 40:41.980
+Okay, but let's talk practically.
+
+40:42.280 --> 40:46.720
+We can't throw away deduplication software or plagiarism detectors entirely.
+
+40:46.880 --> 40:48.560
+We still need them to sweep the beach.
+
+40:48.640 --> 40:48.800
+True.
+
+40:49.280 --> 40:53.620
+But right now, the companies building these tools are just kind of guessing at where to set their thresholds, right?
+
+40:53.760 --> 40:54.100
+Yes.
+
+40:54.100 --> 41:04.880
+The paper references extensive surveys by researchers like Foltýnek and Stamatatos, which show that developers often pick similarity thresholds completely blind.
+
+41:05.060 --> 41:05.500
+Blind.
+
+41:05.780 --> 41:10.560
+They don't actually know what specific historical transformations their algorithms must tolerate.
+
+41:11.160 --> 41:19.380
+They just test their software on a dataset where humans guessed the relationships, tweak the dial until it looks okay, and ship it.
+
+41:19.960 --> 41:21.700
+So how do we fix the testing ground?
+
+41:21.700 --> 41:23.760
+How do we calibrate these tools properly?
+
+41:24.640 --> 41:28.160
+Flyxion proposes a totally new way to benchmark document relationships.
+
+41:28.720 --> 41:35.060
+Instead of humans looking at texts and subjectively guessing if they are similar, you create a deterministic benchmark.
+
+41:35.500 --> 41:35.840
+Okay.
+
+41:35.840 --> 41:42.800
+You take dozens of original, verified manuscripts, and you run them through graded, mechanical transformations.
+
+41:43.440 --> 41:45.640
+What kind of transformations are we talking about?
+
+41:45.960 --> 41:52.360
+You apply orthographic substitution, like our SEED 1729 watermark, at strictly specified rates.
+
+41:52.360 --> 41:57.440
+You apply paragraph permutation to test the algorithm's sensitivity to structural order.
+
+41:57.700 --> 41:58.360
+Oh, that's smart.
+
+41:58.580 --> 42:02.180
+You make massive formatting and markup changes to test non-content features.
+
+42:02.640 --> 42:07.740
+You run abbreviations and expansions to alter the length of the document without changing its core meaning.
+
+42:07.980 --> 42:12.760
+You even apply mechanical translation to replace the vocabulary entirely.
+
+42:12.760 --> 42:20.140
+And because you are the one mathematically applying these transformations, you have absolute, unshakable certainty about the history of the documents.
+
+42:20.440 --> 42:20.860
+Exactly.
+
+42:21.640 --> 42:25.380
+The pairings in the testing dataset are labeled by the exact transformation applied to them.
+
+42:25.380 --> 42:32.900
+The ground truth is mathematically guaranteed by the history of construction, not by human judgment, and certainly not by a secondary algorithm.
+
+42:33.460 --> 42:38.480
+So what does this all mean for the software developers building the future of our digital infrastructure?
+
+42:38.700 --> 42:43.660
+It means they would finally have a way to test their algorithms against known, mathematically proven histories.
+
+42:43.660 --> 42:57.380
+You can run your brand new plagiarism detector against this benchmark and see exactly at what intensity of paragraph permutation or what level of vocabulary expansion your algorithm breaks down and ceases to identify the pair as related.
+
+42:57.960 --> 42:59.040
+So it takes the guesswork out.
+
+42:59.440 --> 43:02.900
+It replaces blind guessing with empirical causal calibration.
+
+43:03.260 --> 43:10.180
+It turns textual analysis from a subjective guessing game into an actual calibrated science based on causal history.
+
+43:10.460 --> 43:10.920
+Precisely.
+
+43:10.920 --> 43:13.020
+This has been a massive journey today.
+
+43:13.360 --> 43:17.220
+Let me briefly recap what we've unpacked because we have covered a lot of ground.
+
+43:17.740 --> 43:22.320
+We started by attacking a tacit assumption, the idea that documents that look similar are related.
+
+43:22.740 --> 43:32.620
+We shattered that by looking at LaTeX calibration cases where texts with zero similarity were deeply developmentally related, and texts with high similarity were completely independent.
+
+43:32.960 --> 43:37.240
+We learned the mechanics of the illusion, delving into shingling and the Jaccard Index.
+
+43:37.720 --> 43:38.000
+Right.
+
+43:38.000 --> 43:50.900
+We visualized the overlapping brick wall and saw how a microscopic 1.7% structural change can mathematically amplify to destroy 75% of a text's algorithmic similarity.
+
+43:51.560 --> 44:02.060
+We discovered the incredibly counterintuitive truth that orderly, evenly spaced edits, the metronome of destruction, blinds an algorithm far more effectively than random chaotic typos.
+
+44:02.060 --> 44:06.140
+And ultimately, we learned the severe limits of our own inference.
+
+44:06.840 --> 44:07.920
+We cannot work backward.
+
+44:08.820 --> 44:14.480
+The final form of a document, the terminal artifact, the cake on the table, cannot tell you its own history.
+
+44:15.000 --> 44:25.360
+The only true way to know a text's identity is to record its provenance, the causal chain of its creation, and to build benchmarks that test our software against mathematical reality, not human guesswork.
+
+44:25.360 --> 44:31.480
+Which brings us to a final and, frankly, somewhat unsettling thought to mull over as we close.
+
+44:31.720 --> 44:32.120
+Oh, boy.
+
+44:32.700 --> 44:45.240
+If we connect this paper's concepts of epistemic correction and terminal artifacts to the current reality of generative artificial intelligence, we are looking at a paradigm shift that could break our concept of history entirely.
+
+44:45.560 --> 44:48.060
+How so? Walk me down that road.
+
+44:48.060 --> 44:53.220
+We live in a world where AI can now generate infinite, instantaneous variations of text.
+
+44:53.820 --> 45:04.420
+It can take one single central idea and spawn 10,000 visually distinct essays that all score 0% similarity with one another, completely evading any algorithm.
+
+45:04.920 --> 45:05.000
+Right.
+
+45:05.000 --> 45:19.620
+Or, conversely, two different users on opposite sides of the world can enter the exact same prompt and the exact same seed into an image generator or a text model and produce two perfectly identical pixel-for-pixel files completely independently.
+
+45:19.920 --> 45:21.720
+It's the inverse problem on steroids.
+
+45:22.180 --> 45:24.780
+The digital identical cakes are multiplying by the billions.
+
+45:24.940 --> 45:25.380
+Exactly.
+
+45:25.380 --> 45:37.040
+We are rapidly entering an era where the final document, the text on the page, the image on the screen, is becoming completely meaningless as a certificate of identity or effort.
+
+45:37.760 --> 45:50.080
+If we lose the prompt, if we lose the generation seed, if we fail to record the version history and the causal chain of the AI's operations, does the very concept of an original work simply cease to exist?
+
+45:50.360 --> 45:50.640
+Wow.
+
+45:50.640 --> 45:55.980
+If the history is the only truth, and we throw away the history, what are we left with?
+
+45:56.280 --> 46:00.060
+That is a staggering thought to end on. It brings us right back to the beginning.
+
+46:00.560 --> 46:09.460
+We want the x-ray. We want the fingerprint. We want the computer to look at the text and give us a clean, comforting binary match or no match.
+
+46:09.960 --> 46:17.720
+But the x-ray machine is fundamentally broken. It can only see the surface. And in the digital age, the surface is nothing but an illusion.
+
+46:18.760 --> 46:19.080
+Truly.
+
+46:19.080 --> 46:23.260
+Thank you so much for joining us on this deep dive into the source material.
+
+46:24.000 --> 46:29.400
+Remember to look past the surface, demand the history, and keep questioning the information in front of you.
+
+46:29.820 --> 46:30.600
+Until next time.
+
+46:30.600 --> 46:31.020
+Thank you.
+
+46:31.100 --> 46:31.900
+.
+

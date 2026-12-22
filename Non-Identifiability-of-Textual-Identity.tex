@@ -7,6 +7,7 @@
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
 \usepackage{array}
+\usepackage{float}
 \usepackage{microtype}
 \usepackage[hidelinks]{hyperref}
 \usepackage{setspace}
@@ -31,11 +32,11 @@
 \vspace{1.5em}
 \begin{abstract}
 \noindent
-Lexical concordance is widely used to decide whether two documents are the same work, a revision of one another, or independent compositions. No such decision can be read off a similarity score alone, as measurements from a reconstruction of a single author's manuscript corpus show. Three pairs of documents with known histories span the range of observed similarity in a way that defeats any monotone threshold: a design specification and its developed exposition share no word five-grams, two independently conceived treatises under one title share 2.32 percent, and an essay and its deterministically watermarked copy share 24.54 percent. The watermark case is analysed in detail. After normalization the two copies contain exactly 30,906 characters, of which 554 differ, a perturbation rate of 1.7925 percent, yet the Jaccard similarity of their word five-grams is only 24.54 percent. A model of overlapping shingles reproduces the character-level decline in similarity from the perturbation rate and the positions of the substitutions, and yields a scale-dependent bound under which the amplification of a sparse perturbation grows as twice the shingle order until it saturates at the reciprocal of the perturbation rate. Historical identity is then treated as an inverse problem: a historical relation is identifiable from a measurement only if it is constant on every fibre of the observation map. A threshold classifier cannot separate same-work from different-work pairs on the observed data, and no classifier at all can recover the historical relation when histories of different relations produce equal scores or identical artifacts. Provenance must therefore be recorded as evidence of production, transformation and transmission, and a benchmark is possible in which ground truth is supplied by the transformation history itself.
+Lexical concordance is widely used to decide whether two documents are the same work, a revision of one another, or independent compositions. No such decision can be read off a similarity score alone, as measurements from a reconstruction of a single author's manuscript corpus show. Three pairs of documents with documented or adjudicated histories span the range of observed similarity in a way that defeats any monotone threshold: a design specification and its developed exposition share no word five-grams, two independently conceived treatises under one title share 2.32 percent, and an essay and its deterministically watermarked copy share 24.54 percent. The watermark case is analysed in detail. After normalization the two copies contain exactly 30,906 characters, of which 554 differ, a perturbation rate of 1.7925 percent, yet the Jaccard similarity of their word five-grams is only 24.54 percent. A model of overlapping shingles reproduces the character-level decline in similarity from the perturbation rate and the positions of the substitutions, and yields a scale-dependent bound on the amplification of a sparse perturbation, which is approximately twice the shingle order in the sparse regime and never exceeds the reciprocal of the perturbation rate. The converse situation arises when small deformations are applied to rendered glyphs and the encoded characters are left unchanged, so that copies with identical text remain individually distinguishable. Historical identity is then treated as an inverse problem: a historical relation is identifiable from a measurement only if it is constant on every fibre of the observation map. A threshold classifier cannot separate same-work from different-work pairs on the observed data, and no classifier at all can recover the historical relation when histories of different relations produce equal scores or identical artifacts. Provenance must therefore be recorded as evidence of production, transformation and transmission, and a benchmark is possible in which ground truth is supplied by the transformation history itself.
 \end{abstract}
 
 \vspace{1.5em}
-\noindent\textbf{Keywords:} textual identity, lexical concordance, shingling, provenance, document deduplication, manuscript continuity, perturbation amplification
+\noindent\textbf{Keywords:} textual identity, lexical concordance, shingling, provenance, document deduplication, manuscript continuity, perturbation amplification, typographic fingerprinting
 \end{titlepage}
 
 \section{Documentary Appearance and Historical Identity}
@@ -60,20 +61,20 @@ The complete observation map is $O = S \circ F : \Omega \to [0,1]$, which sends 
 \[
 O(\omega_1) = O(\omega_2) \;\Longrightarrow\; H(\omega_1) = H(\omega_2),
 \]
-that is, when $H$ is constant on every fibre of $O$, which holds if and only if there is a classifier $g : [0,1] \to \Hist$ with $H = g \circ O$. A weaker requirement restricts $g$ to threshold form and asks only that pairs constituting the same work be separated from pairs that do not. Both requirements are treated below, and the distinction matters, because the data presented in the next section refute the threshold form directly while the stronger claim requires an additional construction. A still stronger failure is considered at the end of Section~\ref{sec:ident}: it concerns the map $F$ itself, and shows that retaining the complete artifacts in place of a score does not by itself restore identifiability.
+that is, when $H$ is constant on every fibre of $O$, which holds if and only if there is a classifier $g : [0,1] \to \Hist$ with $H = g \circ O$. A weaker requirement restricts $g$ to threshold form and asks only that pairs constituting the same work be separated from pairs that do not. The distinction matters, because observed pairs can refute the threshold form directly, while refuting every classifier requires histories of different relations that yield the same score. A stronger failure still concerns the map $F$ itself: retaining the complete artifacts in place of a score does not by itself restore identifiability.
 
 \section{Three Calibration Cases}
 
-The corpus from which the cases are drawn consists of the author's LaTeX manuscripts together with a chronology of records describing them. An audit of 1,473 chronology records and 413 comparisons against alternative sources identified 88 low-overlap comparisons affecting 63 records, among them 78 pairs of structurally closed documents. These are candidates for adjudication and not findings of distinct works. Three pairs examined in detail illustrate three different mechanisms by which low overlap arises, and Table~\ref{tab:cases} gives their word five-gram Jaccard similarities.
+The corpus from which the cases are drawn consists of the author's LaTeX manuscripts together with a chronology of records describing them. An audit of 1,473 chronology records and 413 comparisons against alternative sources identified 88 low-overlap comparisons affecting 63 records, among them 78 pairs of structurally closed documents, meaning files whose document environment is both opened and closed, so that low overlap cannot be attributed to truncation. These are candidates for adjudication and not findings of distinct works. Three pairs examined in detail illustrate three different mechanisms by which low overlap arises, and Table~\ref{tab:cases} gives their word five-gram Jaccard similarities.
 
-\begin{table}[h]
+\begin{table}[H]
 \centering
 \begin{tabular}{p{4.6cm} r p{5.4cm}}
 \toprule
 Pair & Word 5-gram $\Jac_5$ & Historical relation \\
 \midrule
-Automap specification and its developed exposition & 0.00\% & Developmental continuity \\
-Two Eloi treatises under one title & 2.32\% & Probable independent compositions \\
+Design specification and its developed exposition & 0.00\% & Developmental continuity \\
+Two fictional treatises under one title & 2.32\% & Probable independent compositions \\
 Essay and watermarked copy of the essay & 24.54\% & Controlled representational transformation \\
 \bottomrule
 \end{tabular}
@@ -87,11 +88,11 @@ The second pair consists of two fictional treatises which carry the same declare
 
 The third pair is the watermark case, in which the transformation is known and the similarity is nonetheless low. It is the most informative of the three, because the transformation is sparse, mechanical and invertible, and regularly distributed substitutions are especially destructive to overlapping shingles. Revisions that preserve long contiguous passages leave many shingles intact, so the case marks one end of the range of transformations and is not a typical revision.
 
-The ordering of the three scores is the first result. The developmentally related pair has the lowest similarity, the pair of independent composition lies above it, and the pair related by a known transformation has the highest of the three but is still far below any threshold that would ordinarily certify a copy. Whatever the threshold, one of the three pairs is misclassified, provided that the pair of treatises is correctly adjudicated as independent compositions. That adjudication is probable and not certain, and the conclusion drawn from the threshold argument is conditional on it. The collision argument of Section~\ref{sec:ident} does not depend on it.
+The ordering of the three scores is the first result. The developmentally related pair has the lowest similarity, the pair of independent composition lies above it, and the pair related by a known transformation has the highest of the three but is still far below any threshold that would ordinarily certify a copy. Whatever the threshold, one of the three pairs is misclassified, provided that the pair of treatises is correctly adjudicated as independent compositions. That adjudication is probable and not certain, and the conclusion drawn from the threshold argument is conditional on it, although the failure of identifiability for arbitrary classifiers does not depend on it.
 
 \section{The Watermark Experiment}
 
-The watermarked manuscript is a version of the essay \emph{Provenance Without Ownership} \cite{flyxion2026pwo} produced by a deterministic transformation implemented in a short program with a fixed seed of 1729. The transformation substitutes selected characters with orthographic and typographic variants and wraps the result in typographic commands. After normalization and removal of the wrapper commands, the clean and watermarked representations each contain exactly 30,906 characters, which permits a one-to-one alignment. Of the aligned positions, 554 differ. The perturbation rate is therefore
+The watermarked manuscript is a version of the essay \emph{Provenance Without Ownership} \cite{flyxion2026pwo} produced by a deterministic transformation implemented in a short program with a fixed seed of 1729. The transformation substitutes selected characters with orthographic and typographic variants and wraps the result in typographic commands. The substitutions alter the encoded character sequence, and therefore the input to every comparison procedure applied to the text. After normalization and removal of the wrapper commands, the clean and watermarked representations each contain exactly 30,906 characters, which permits a one-to-one alignment. Of the aligned positions, 554 differ. The perturbation rate is therefore
 \[
 \epsilon \;=\; \frac{1}{N}\sum_{i=1}^{N}\mathbf{1}[a_i \neq b_i] \;=\; \frac{554}{30{,}906} \;=\; 0.017925,
 \]
@@ -99,7 +100,7 @@ and the positional identity is 98.2075 percent. Of the 553 intervals between suc
 
 A pair of representations that agree at 98.2075 percent of positions would ordinarily be regarded as the same text with trivial noise. The shingle similarities tell a different story, as Table~\ref{tab:scale} shows. Similarity falls from 78.79 percent at five-character shingles to 16.41 percent at forty-character shingles, and the word five-gram similarity is 24.54 percent.
 
-\begin{table}[h]
+\begin{table}[H]
 \centering
 \begin{tabular}{l r r r}
 \toprule
@@ -114,7 +115,7 @@ Character 40-grams & 16.41\% & 83.59\% & 46.63 \\
 Word 5-grams & 24.54\% & 75.46\% & 42.10 \\
 \bottomrule
 \end{tabular}
-\caption{Similarity of the clean and watermarked essay at several scales, with the amplification coefficient $A_n = \delta_n/\epsilon$ defined in Section~\ref{sec:amp}.}
+\caption{Similarity of the clean and watermarked essay at several scales, with the amplification coefficient $A_n = \delta_n/\epsilon$ defined as $\delta_n/\epsilon$, where $\delta_n = 1 - J_n$.}
 \label{tab:scale}
 \end{table}
 
@@ -154,7 +155,7 @@ The intersection of the two shingle sets contains the $W - m_n$ unchanged shingl
 
 The factor of two arises because a substitution removes a shingle from the intersection and simultaneously introduces a new shingle into the union. Since $2q/(1+q) < 1$ for $q < 1$, the scale-dependent bound lies below the universal ceiling $1/\epsilon$ at every order and approaches it as $q_n \to 1$. Table~\ref{tab:amp} compares the bound with the amplification observed in the watermark experiment.
 
-\begin{table}[h]
+\begin{table}[H]
 \centering
 \begin{tabular}{r r r r r}
 \toprule
@@ -171,7 +172,7 @@ Shingle order $n$ & $q_n$ & Sparse value $2n$ & Bound on $A_n$ & Observed $A_n$ 
 \label{tab:amp}
 \end{table}
 
-At order forty the bound equals the observed amplification to the precision reported, because substitutions are spaced widely enough that no two share a shingle and the distinctness assumption holds for nearly all long shingles. At orders ten and twenty the observed values exceed the bound by under one percent, and at orders three and five they exceed it by a wide margin. The excess has a definite cause. Short character shingles recur many times within a text, so that the set representation collapses repeated shingles, and each substitution can introduce a type absent from the original text, which changes the union by more than the positional count allows. The distinctness assumption therefore fails at small orders, and the bound should be read as a statement about the regime in which shingles are effectively unique. In that regime it explains the observed collapse of concordance without reference to the content of the text.
+At order forty the bound equals the observed amplification to the precision reported, because substitutions are spaced widely enough that no two share a shingle and the distinctness assumption holds for nearly all long shingles. At orders ten and twenty the dissimilarity observed exceeds the bound by less than half a percentage point, and at orders three and five they exceed it by a wide margin. The excess has a definite cause. Short character shingles recur many times within a text, so that the set representation collapses repeated shingles, and each substitution can introduce a type absent from the original text, which changes the union by more than the positional count allows. The distinctness assumption therefore fails at small orders, and the bound should be read as a statement about the regime in which shingles are effectively unique. In that regime it explains the observed collapse of concordance without reference to the content of the text.
 
 The mean spacing of substitutions, $g = N/k = 55.79$, can be replaced by the exact geometry. Let the substituted positions be $p_1 < p_2 < \cdots < p_k$ and define the lengths of the unchanged runs by $r_0 = p_1 - 1$, $r_i = p_{i+1} - p_i - 1$ for $1 \le i < k$, and $r_k = N - p_k$.
 
@@ -193,7 +194,7 @@ A shingle avoids every substituted position exactly when it lies wholly inside o
 
 The mean-spacing model used above is the special case in which all runs have the same length. Because $x \mapsto \max(0, x - n + 1)$ is convex, Jensen's inequality gives $U_n \ge (k+1)\max(0,\, \bar r - n + 1)$, where $\bar r$ is the mean run length, so unequal spacing can only increase the number of surviving shingles relative to the equal-spacing calculation. The exact formula separates three sources of disagreement between prediction and observation: the error from approximating the geometry by mean spacing, which vanishes when the actual positions are used; the error from repeated shingles; and the error from accidental matches between changed and unchanged shingles. The latter two together are the residual between the exact prediction and the measured similarity, and the residual is an empirical measure of how far the distinctness and noncollision assumptions fail. Table~\ref{tab:model} gives the mean-spacing prediction, which the exact formula refines when the substitution positions are supplied, together with an independent-placement baseline.
 
-\begin{table}[h]
+\begin{table}[H]
 \centering
 \begin{tabular}{r r r r}
 \toprule
@@ -213,18 +214,31 @@ Shingle order $n$ & Mean-spacing model & Independent-placement model & Observed 
 \label{tab:model}
 \end{table}
 
-For orders of ten and above up to forty the mean-spacing prediction agrees with observation to within a percentage point, using only the length of the text and the number of substitutions. The comparison with the independent-placement model is more instructive. That model treats each position as substituted independently with probability $\epsilon$, so that the survival of a shingle is $(1-\epsilon)^n$, and it describes the similarity expected if the same number of substitutions were scattered at random. It agrees with observation at the smallest orders and then departs from it: at order forty it predicts 32.02 percent against an observed 16.41 percent, and a direct simulation of random placement gives 31.93 percent. The deterministic watermark is therefore roughly twice as destructive at order forty as an equal number of randomly placed substitutions. The reason is the convexity noted above. Random placement produces clusters of substitutions that leave long unchanged runs between them, whereas nearly even spacing leaves every run only slightly longer than the mean, and for a fixed number of substitutions the surviving shingle count is smallest when the runs are equal.
+For orders of ten and above up to forty the mean-spacing prediction agrees with observation to within a percentage point, using only the length of the text and the number of substitutions. The comparison with the independent-placement model is more instructive. That model treats each position as substituted independently with probability $\epsilon$, so that the survival of a shingle is $(1-\epsilon)^n$, and it describes the similarity expected if the same number of substitutions were scattered at random. At orders three and five it nearly coincides with the mean-spacing model, and both overstate the observed similarity, at order three by about thirteen percentage points, for the reasons of repetition already given. At order ten it lies within three points of observation, and it then departs sharply: at order forty it predicts 32.02 percent against an observed 16.41 percent, and a direct simulation of random placement gives 31.93 percent. The deterministic watermark is therefore roughly twice as destructive at order forty as an equal number of randomly placed substitutions. The reason is the convexity noted above. Random placement produces clusters of substitutions that leave long unchanged runs between them, whereas nearly even spacing leaves every run only slightly longer than the mean, and for a fixed number of substitutions the surviving shingle count is smallest when the runs are equal.
 
 At orders sixty and above the mean-spacing model predicts that no shingle survives, because the mean spacing is shorter than the shingle. The observed similarities of 6.13, 4.85 and 3.94 percent show that some runs are longer than the mean, and the surviving shingles are those lying inside them. This is the regime in which the exact formula of Proposition~\ref{prop:exact} is required, and it is the regime in which the first-order model fails by construction. The collapse of similarity at scale is nonetheless not a property of the particular text but a combinatorial consequence of overlap: each substituted character is contained in $n$ distinct shingles, so a sparse perturbation contaminates a fraction of the shingles that grows linearly with $n$ until it saturates.
 
 The choice of comparison procedure matters in a second way. A sequence matcher that computes the longest matching blocks of two strings reports a ratio of 98.21 percent for the aligned texts when its heuristic for discarding frequently occurring elements is disabled, which agrees with the positional identity. With the heuristic enabled, as in the default configuration of the standard Python library routine, the same comparison reported 75.00 percent. The default behaviour is designed to bound running time on long inputs and is not an error, but it shows that even a measure of the alignment type, which is far less sensitive to scattered substitution than a shingle measure, reports a divergence of a quarter of the text under a configuration that appears routine.
 
-Word shingles are subject to the same mechanism with the word, rather than the character, as the unit of alteration. A substitution inside a word alters every word five-gram containing that word, so that a perturbation of one character in fifty-six is accompanied by the loss of three quarters of the word five-grams. The scale at which similarity is computed therefore determines the apparent relation between the documents, and no scale has a privileged claim to represent the relation of the works.
+Word shingles are subject to the same mechanism with the word, rather than the character, as the unit of alteration. A substitution inside a word alters every word five-gram containing that word, so that a perturbation of one character in fifty-six is accompanied by the loss of about sixty percent of the word five-grams. The figure follows from the Jaccard value: if the two texts contain equal numbers of distinct shingles and a fraction $u$ of each survives, then $J = u/(2-u)$, so $J_5 = 0.2454$ gives $u = 2J_5/(1+J_5) \approx 0.394$. The scale at which similarity is computed therefore determines the apparent relation between the documents, and no scale has a privileged claim to represent the relation of the works.
+
+\section{Typographic Individuation of Copies}
+\label{sec:typo}
+
+A character substitution changes what a text encodes. A mark can instead be placed in how the text is rendered. In a typographic watermark of this second kind, the characters remain those of the original, but at selected positions the glyph, meaning the drawn shape that displays a character, receives a slight wave, skew, displacement or other deformation, small enough to leave the prose readable. The interval between marked positions, the kind of deformation and its strength are parameters, and a particular assignment of them constitutes a signature. Where the rendering is under the control of a program, as in a web page, each session can be served its own signature. In print, digital or print-on-demand production can give each physical book a different one, whereas the sheets of a single offset run are intended to be alike.
+
+The effect on measurement is the reverse of the substitution experiment. If the deformations leave the character codes intact and the text is extracted faithfully, then $\epsilon = 0$ and $J_n = 1$ at every shingle order for any two issued copies, although the copies are distinct objects with distinct visual forms. Three identities therefore come apart: that of the work, that of its encoded text, and that of the individual rendered or printed item, which corresponds to the item as distinguished from the work, expression and manifestation in the bibliographic model \cite{ifla1998}. A score computed from extracted text is constant across the whole population of copies, while an observation of the rendered page can separate its members.
+
+The capacity required is modest. Distinguishing $c$ copies needs at least $\lceil \log_2 c \rceil$ binary choices, which is twenty for a million copies. A text of 30{,}906 characters marked at the mean spacing of the experiment above would offer 554 sites, so that even a binary choice at each site leaves wide margin for redundancy, by which the same identifier is repeated or protected by an error-correcting code and can be sought in a fragment of a page. The practical constraint is not the number of available signatures but whether a deformation that readers tolerate survives the capture of the page.
+
+A signature can be assigned at random before any reader is known. It then identifies a copy, and it persists through lending, resale and donation. An association between the copy and a purchaser, an account or a session exists only if a separate record is made and retained. A photograph or screenshot that preserves enough of the pattern could be matched against the register of issued signatures, establishing which copy or rendering was captured. It would not establish who captured or circulated it, and it would reveal an identifier without revealing any secret key used to generate the signatures. The mark is thus a designed exception to the general failure of finished artifacts to record their histories: the artifact carries a feature that, together with the register, constrains its own history. The feature has no evidential force apart from the record that explains it.
+
+The method has clear limits. Retyping the text, or passing it through optical character recognition and resetting it, removes the signature while preserving the words, so that the absence of a mark shows very little. Two holders who compare their copies can locate some of the places where the signatures differ and then erase, mix or imitate them, which is the problem of collusion studied for digital fingerprinting by Boneh and Shaw \cite{boneh1998}. Cropping, compression, low resolution and the unevenness of paper may destroy the signal. The embedding of information in documents by shifting lines and words \cite{brassil1995} and by perturbing glyph shapes \cite{xiao2018} is established, and its relevance here is to the question of identity: verbally identical copies can be given recoverable individual histories. No measurement of readability, persistence or recovery for any particular deformation scheme is reported here.
 
 \section{What Similarity Can and Cannot Establish}
 \label{sec:ident}
 
-Three results formalize the limits of inference from similarity to history. The first follows directly from Table~\ref{tab:cases}.
+The limits of inference from similarity to history can be stated exactly, beginning with what the three calibration pairs already exclude.
 
 \begin{proposition}[No threshold separates same-work pairs from different-work pairs]
 \label{prop:threshold}
@@ -246,7 +260,7 @@ For a similarity measure based on shingle overlap, there exist histories $\omega
 Let $a$ be a text and let $\omega_1$ be a history in which $b$ is a translation of $a$ into a language whose word sequences do not coincide with those of $a$. The word five-gram sets of $a$ and $b$ are disjoint, so $O(\omega_1) = \Jac_5(a,b) = 0$, while $H(\omega_1)$ is translation. Let $\omega_2$ be a history in which $c$ is composed independently of $a$ with a vocabulary chosen so that no word five-gram of $a$ recurs in it. Then $O(\omega_2) = \Jac_5(a,c) = 0$, while $H(\omega_2)$ is independent composition.
 \end{proof}
 
-The Automap specification and its exposition are a natural instance of the same phenomenon, since a score of zero is attained by pairs of every relation. The result extends to other overlap measures, because any measure that depends only on the multiset of shingles can be driven to a common value by a transformation of the representation that preserves the work while altering every shingle. Non-identifiability should not be confused with statistical independence. A score of zero does not determine the relation, but under a specified model of how documents are produced it may still be evidence for some relations over others, since unrelated texts of the same genre are far more common than translations of a given text. The claim established is that the score cannot certify the relation without such a model, and not that the score carries no information.
+The design specification and its exposition are a natural instance of the same phenomenon, since a score of zero is attained by pairs of every relation. The result extends to other overlap measures, because any measure that depends only on the multiset of shingles can be driven to a common value by a transformation of the representation that preserves the work while altering every shingle. Non-identifiability should not be confused with statistical independence. A score of zero does not determine the relation, but under a specified model of how documents are produced it may still be evidence for some relations over others, since unrelated texts of the same genre are far more common than translations of a given text. The claim established is that the score cannot certify the relation without such a model, and not that the score carries no information.
 
 The difficulty does not originate in the compression of artifacts into a score. It is present in the map $F$ itself.
 
@@ -267,13 +281,13 @@ The measurements imply that the terminal characteristics of a document, includin
 
 For archival practice the consequence is a separation of three activities that are often conflated. Candidate discovery uses similarity and other cheap signals to propose that a pair of records may need attention. Adjudication examines evidence of how the artifacts were produced and decides which of the historical relations holds. Correction applies the adjudicated relation to the catalogue. A discovery score authorizes the second activity and never the third, and the original records and artifacts are kept intact while proposed corrections are recorded in separate overlays. Under this discipline the 88 low-overlap comparisons in the audit are adjudication candidates and not findings, and each decision about chronology, separation of records or replacement of a source is made on evidence about production.
 
-Evidence of production includes the transformation history itself. A watermark produced by a program with a recorded seed is a better witness to the relation between two copies than any measurement of their resemblance, because the program is the cause of the resemblance. Version control histories, build logs, translation records and editorial correspondence play the same role for other relations. A provenance record that preserves these alongside the final artifacts allows the relation to be read from the causal chain and not inferred from the end of it. The same reasoning applies to the counterfeiting of observable proxies of activity: any feature of a final artifact that can be produced cheaply without the activity it is taken to evidence cannot certify the activity, and a record that retains only final artifacts is exposed to exactly this failure.
+Evidence of production includes the transformation history itself. A program with a recorded seed that reproduces a watermarked copy from its source is stronger evidence about the relation between the two than any measurement of their resemblance, because it exhibits a mechanism that accounts for every difference. It shows that the one can be generated from the other, and a further trustworthy record that the program was in fact run is needed to show that it was. Version control histories, build logs, translation records and editorial correspondence play the same role for other relations. A provenance record that preserves these alongside the final artifacts allows the relation to be read from the causal chain and not inferred from the end of it. The same reasoning applies to the counterfeiting of observable proxies of activity: any feature of a final artifact that can be produced cheaply without the activity it is taken to evidence cannot certify the activity, and a record that retains only final artifacts is exposed to exactly this failure.
 
 \section{A Common Structure}
 
 The same pattern recurs wherever a terminal observation is treated as a certificate of an antecedent process. In each case the observation map has equivalence classes that are not homogeneous in the property that the observer wishes to infer, and Table~\ref{tab:structure} lists several instances.
 
-\begin{table}[h]
+\begin{table}[H]
 \centering
 \begin{tabular}{p{3.8cm} p{4.2cm} p{4.6cm}}
 \toprule
@@ -290,19 +304,25 @@ Epistemic correction & Current conclusion & History of corrective operations \\
 \label{tab:structure}
 \end{table}
 
-The unifying principle is that an observational equivalence class need not be homogeneous with respect to the historical property to be inferred. The identity of a work is accordingly better understood through its admissible transformations and recorded developmental trajectory than through the resemblance of its terminal representations.
+In authorship, two writers or a writer and an imitator may produce prose that a stylistic measure cannot separate, and one writer may produce prose that it does. A software contribution history records dated changes attached to accounts, and scripted or trivial changes can fill it without the activity that a reader infers from its density. A finished piece of writing may have taken an afternoon or a year, and nothing in its wording need record which. A correct current conclusion may have been reached by detecting and repairing earlier errors or may have been copied from elsewhere, and only the first history shows a capacity to correct the next error. The unifying principle is that an observational equivalence class need not be homogeneous with respect to the historical property to be inferred. The identity of a work is accordingly better understood through its admissible transformations and recorded developmental trajectory than through the resemblance of its terminal representations.
 
 \section{A Controlled Benchmark}
 
 The three cases are calibrations and not a sample, and the claims above would be strengthened by a benchmark in which the historical relation is fixed by construction. The design takes several dozen manuscripts and applies to each a family of known transformations at graded intensities. Orthographic substitution at a specified rate extends the watermark experiment. Paragraph permutation tests sensitivity to order. Changes of formatting and markup test sensitivity to non-content features. Abbreviation and expansion alter length while preserving content, and translation replaces the vocabulary altogether. Each transformed document is paired with its source, and the pairing is labelled by the transformation applied, so that the ground truth is supplied by the history of construction and not by a second similarity algorithm or by a judgement of resemblance.
 
-Against these labelled pairs one can compare exact cryptographic hashes, word and character shingle similarities at several orders, edit distances, and measures of structural correspondence such as the alignment of section headings and equation skeletons. The quantities of interest are the dependence of each measure on transformation intensity, the intensity at which each measure ceases to identify the pair as related, and the extent to which a combination of measures separates the transformation classes that a single measure confounds. The experiment is deterministic once the transformations and seeds are fixed, inexpensive to run, and directly relevant to document deduplication, plagiarism detection, authorship attribution and archival description, where the choice of similarity measure and threshold is usually made without knowledge of the transformations the measure must tolerate \cite{stamatatos2009,foltynek2019}.
+Transformations of rendered appearance, such as glyph deformation at graded strength, form a separate class, and each comparison should state whether it operates on extracted characters, page images or the output of optical character recognition, since these observations preserve different features. Against these labelled pairs one can compare exact cryptographic hashes, word and character shingle similarities at several orders, edit distances, and measures of structural correspondence such as the alignment of section headings and equation skeletons. The quantities of interest are the dependence of each measure on transformation intensity, the intensity at which each measure ceases to identify the pair as related, and the extent to which a combination of measures separates the transformation classes that a single measure confounds. The experiment is deterministic once the transformations and seeds are fixed, inexpensive to run, and directly relevant to document deduplication, plagiarism detection, authorship attribution and archival description, where the choice of similarity measure and threshold is usually made without knowledge of the transformations the measure must tolerate \cite{stamatatos2009,foltynek2019}.
 
 \section{Conclusion}
 
-Observable similarity, titular identity and historical continuity are three distinct relations between documentary artifacts, and none of them determines the others. A sparse mechanical perturbation affecting under two percent of characters can reduce word five-gram concordance to under a quarter, a development of a specification can share no five-gram with its source, and two works that share a title can share almost nothing else. The amplification of perturbation by overlapping shingles grows as twice the shingle order in the sparse regime and is bounded above by the reciprocal of the perturbation rate, and for shingle orders of ten and above it is described by a model that uses only the length of the text and the positions of the changes. Historical identity is identifiable from a measurement only when the historical relation is constant on the fibres of the observation map, and neither a similarity score nor the complete artifacts guarantee this. The inference from similarity to history is therefore sound only when it is conditioned on knowledge of how the artifacts were made, and the appropriate object of preservation is the production history together with the artifacts it produced.
+Observable similarity, titular identity and historical continuity are three distinct relations between documentary artifacts, and none of them determines the others. A sparse mechanical perturbation affecting under two percent of characters can reduce word five-gram concordance to under a quarter, a development of a specification can share no five-gram with its source, and two works that share a title can share almost nothing else. The amplification of perturbation by overlapping shingles is approximately twice the shingle order in the sparse regime and is bounded above by the reciprocal of the perturbation rate, and for shingle orders of ten and above it is described by a model that uses only the length of the text and the positions of the changes. Conversely, deformations confined to the rendered glyphs can individuate copies whose extracted texts are identical. Historical identity is identifiable from a measurement only when the historical relation is constant on the fibres of the observation map, and neither a similarity score nor the complete artifacts guarantee this. The inference from similarity to history is therefore sound only when it is conditioned on knowledge of how the artifacts were made, and the appropriate object of preservation is the production history together with the artifacts it produced.
 
 \begin{thebibliography}{99}
+
+\bibitem{boneh1998}
+Boneh, D., and Shaw, J. (1998). Collusion-Secure Fingerprinting for Digital Data. \emph{IEEE Transactions on Information Theory}, 44(5), 1897--1905.
+
+\bibitem{brassil1995}
+Brassil, J.~T., Low, S.~H., Maxemchuk, N.~F., and O'Gorman, L. (1995). Electronic Marking and Identification Techniques to Discourage Document Copying. \emph{IEEE Journal on Selected Areas in Communications}, 13(8), 1495--1504.
 
 \bibitem{broder1997}
 Broder, A.~Z. (1997). On the Resemblance and Containment of Documents. In \emph{Proceedings of Compression and Complexity of Sequences 1997}, pp.~21--29. IEEE Computer Society.
@@ -330,6 +350,9 @@ Schleimer, S., Wilkerson, D.~S., and Aiken, A. (2003). Winnowing: Local Algorith
 
 \bibitem{stamatatos2009}
 Stamatatos, E. (2009). A Survey of Modern Authorship Attribution Methods. \emph{Journal of the American Society for Information Science and Technology}, 60(3), 538--556.
+
+\bibitem{xiao2018}
+Xiao, C., Zhang, C., and Zheng, C. (2018). FontCode: Embedding Information in Text Documents Using Glyph Perturbation. \emph{ACM Transactions on Graphics}, 37(2), Article 15.
 
 \end{thebibliography}
 
